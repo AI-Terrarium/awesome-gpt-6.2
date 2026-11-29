@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-11-28</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-11-29</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-69 条 GPT-6.2 案例（Astra 36 · Sol 26 · 混合 7） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+71 条 GPT-6.2 案例（Astra 37 · Sol 27 · 混合 7） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -114,6 +114,8 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <a href="https://Deathdadev.github.io/mossbound-giant/"><img src="https://raw.githubusercontent.com/Deathdadev/mossbound-giant/main/verification/lighting.jpg" alt="代码绘制的森林与苔藓巨人" width="330"></a>
 
 还可以看骑 BMX 的杂技狮子和用 SVG 绘制的肖像。[社区插画、动画与设计](COMMUNITY.zh-CN.md#插画动画与设计)
+
+还可以对照[两份鹈鹕骑车 SVG 动画](COMMUNITY.zh-CN.md#发布后案例)：在 Codex 中用同一提示词分别交给 Astra 和 Sol，两个版本都提供公开 HTML 源码与托管网页。
 
 ## 公开源码
 
