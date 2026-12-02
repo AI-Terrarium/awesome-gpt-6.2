@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-11-30</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-02</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-73 条 GPT-6.2 案例（Astra 38 · Sol 27 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+74 条 GPT-6.2 案例（Astra 39 · Sol 27 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -25,7 +25,7 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 
 ## 3D · Astra 6.2
 
-先从 Forest Walks 试玩。八款官方作品可直接体验并查看制作笔记，另有发布前的 RPG 录屏和发布后的弹珠台测试。
+可以先试玩 Forest Walks，也可以在 Meridian 的城市赛道中竞速。官方作品均附在线入口，其中八款还有制作笔记。另有发布前的 RPG 录屏和发布后的弹珠台测试。
 
 <table>
 <tr>
@@ -48,6 +48,10 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <td width="50%" valign="top"><a href="https://x.com/karanC_12/status/2116895719248536032"><img src="https://pbs.twimg.com/amplify_video_thumb/2116861535880667136/img/MDtD5GVn0iU5sbs4.jpg" alt="半开放式 3D RPG · @karanC_12" width="228"></a><br><b>半开放式 3D RPG</b><br><sub>@karanC_12</sub><br>据称由单条提示词生成的原型游戏实录。<br>作者称发布前使用 Astra<br><a href="https://x.com/karanC_12/status/2116895719248536032">录屏原帖</a></td>
 <td width="50%" valign="top"><a href="https://rutinelabo.com/gpt-6-2-astra/"><img src="https://rutinelabo.com/blog/wp-content/uploads/2026/11/gpt-6-2-astra-images6.webp" alt="NIGHT PORT 太空港弹珠台 · RutineLabo" width="228"></a><br><b>NIGHT PORT</b><br><sub>RutineLabo · 作者称使用 Astra xhigh</sub><br>11 月 18 日同题测试中的太空港弹珠台。作者指出挡板速度仍有问题；各模型使用的客户端不同。<br><a href="https://rutinelabo.com/gpt-6-2-astra/">录屏、预览与测试记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>Meridian Sound Racing</b><br><sub>OpenAI · 官方标注 Astra 6.2</sub><br>未来城市赛道，可选择赛车，参加短程赛或大奖赛，并用键盘驾驶。<br><a href="https://meridian-futuristic-race.openai.chatgpt.site/">体验</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/#computer-use-and-interactive-web-design">官方模型说明与录屏</a></td>
+</tr>
+
 </table>
 
 ## 3D · Sol 6.2

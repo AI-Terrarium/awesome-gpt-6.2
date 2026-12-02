@@ -61,6 +61,8 @@
 
 ## 3D 世界与程序化场景
 
+[Meridian Sound Racing](README.zh-CN.md#3d--astra-62) 是 OpenAI 标注由 Astra 6.2 制作的城市竞速游戏，可选择赛车和赛制。
+
 3D 作品预览已放进首页，按 [Astra 6.2](README.zh-CN.md#3d--astra-62) 和 [Sol 6.2](README.zh-CN.md#3d--sol-62) 浏览。
 
 ## 视觉模拟与动态效果

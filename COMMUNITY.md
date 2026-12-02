@@ -61,6 +61,8 @@ These recordings and images are creator-attributed or creator-reported compariso
 
 ## 3D worlds and procedural scenes
 
+[Meridian Sound Racing](README.md#3d--astra-62) is OpenAI’s Astra 6.2 city racer, with vehicle selection and sprint or Grand Prix events.
+
 Browse the full preview galleries on the homepage for [Astra 6.2](README.md#3d--astra-62) and [Sol 6.2](README.md#3d--sol-62).
 
 ## Visual simulation and motion

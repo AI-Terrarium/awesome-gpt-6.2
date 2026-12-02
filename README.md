@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-11-30</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-02</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-73 GPT-6.2 entries (38 Astra · 27 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+74 GPT-6.2 entries (39 Astra · 27 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -25,7 +25,7 @@ AA-3D Elo comes from blind comparisons on the same brief (95% confidence interva
 
 ## 3D · Astra 6.2
 
-Start with Forest Walks. Eight official projects have playable builds and notes. Community additions include a prelaunch RPG recording and a post-launch pinball test.
+Start with Forest Walks, or race through Meridian’s city circuit. Official entries link to playable builds; eight also have build notes. Community additions include a prelaunch RPG recording and a post-launch pinball test.
 
 <table>
 <tr>
@@ -48,6 +48,10 @@ Start with Forest Walks. Eight official projects have playable builds and notes.
 <td width="50%" valign="top"><a href="https://x.com/karanC_12/status/2116895719248536032"><img src="https://pbs.twimg.com/amplify_video_thumb/2116861535880667136/img/MDtD5GVn0iU5sbs4.jpg" alt="Semi-open 3D RPG · @karanC_12" width="228"></a><br><b>Semi-open 3D RPG</b><br><sub>@karanC_12</sub><br>Gameplay footage of a prototype attributed to one prompt.<br>Prelaunch Astra claim<br><a href="https://x.com/karanC_12/status/2116895719248536032">Creator recording</a></td>
 <td width="50%" valign="top"><a href="https://rutinelabo.com/gpt-6-2-astra/"><img src="https://rutinelabo.com/blog/wp-content/uploads/2026/11/gpt-6-2-astra-images6.webp" alt="NIGHT PORT pinball table · RutineLabo" width="228"></a><br><b>NIGHT PORT</b><br><sub>RutineLabo · Astra xhigh, creator-reported</sub><br>A spaceport pinball table from a November 18 same-brief test. The author reports a remaining flipper-speed issue; the models used different clients.<br><a href="https://rutinelabo.com/gpt-6-2-astra/">Recording, preview, and test notes</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>Meridian Sound Racing</b><br><sub>OpenAI · Astra 6.2, official</sub><br>A futuristic city circuit with vehicle selection, sprint and Grand Prix events, and keyboard driving controls.<br><a href="https://meridian-futuristic-race.openai.chatgpt.site/">Live</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/#computer-use-and-interactive-web-design">Official model credit and recording</a></td>
+</tr>
+
 </table>
 
 ## 3D · Sol 6.2
