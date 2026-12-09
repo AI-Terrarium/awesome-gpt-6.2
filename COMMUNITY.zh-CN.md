@@ -17,6 +17,7 @@
 | 代码绘制的咖啡因动画 · u/Fresh-Resolution182 | Astra 6.2 对比 Fable 5.2 · 作者报告 | 定时、可逐帧控制的 HTML 动画，解释咖啡因如何阻断腺苷受体。作者报告 Astra 单次运行成本为 $0.12；这是运行成本，不是 API 标准单价。[作者对照、提示词与录屏](https://www.reddit.com/r/ArtificialInteligence/comments/1y058uq/fable_52_vs_gpt62_astra_wrote_the_same_explainer/) |
 | 2.5D 无尽森林游戏 · u/FilipeDM | 混合流程：Astra 6.2 与 GPT Image 2.6 · 作者报告 | Astra 将作者用图像模型生成的精灵图组装成可玩的横向视角游戏。帖子称地图可以一直探索，并注明尚未加入敌人。[作者原帖与录屏](https://www.reddit.com/r/aigamedev/comments/1y0crgm/gpt_image_26_gpt_astra_62/) |
 | 100 个 HTML 视觉实验 · MiaAI Lab | Astra 6.2 · 仓库自述 | 可搜索的独立网页作品集，每项附提示词和渲染预览。[公开仓库与作品集](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files) · [作者制作的缩略图](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files/tree/main/thumbs) |
+| 100 份 Sol HTML 视觉作品 · MiaAI Lab | Sol 6.2 · 仓库标注 | 独立于上方 Astra 作品集的 100 个单文件作品，每项附提示词和预览。包含用可移动 UV 光圈显露虚构花朵纹路的 Night Pollinators。[作品集](https://MiaAI-Lab.github.io/GPT-6.2-Sol-100-HTML-Files/) · [源码与提示词](https://github.com/MiaAI-Lab/GPT-6.2-Sol-100-HTML-Files)。 |
 | Limon 动画对照 · Avenox | 混合流程：Astra 6.2 Extra High，分别使用纯代码和 ImageGen · 作者报告 | 11 月 17 日直播中的两段 30 秒无声工坊故事：一段采用 SVG/SMIL，另一段在 Canvas 中编排六张生成图。[制作说明](https://github.com/avenoxai/astra-notlari/tree/main/testler/03-limon-karsilastirmasi) · [SVG 源码](https://github.com/avenoxai/astra-notlari/blob/main/yayin-2026-11-17/09-limon-svg-kod/sonuc/limon.svg)。图像生成版本仅提供截图。 |
 | Necrolord 骷髅动画 · u/AC-Daniel | Codex 中的 Astra 6.2 · 作者报告 | 基于现有 Unity 骷髅预制体改进动画，以约 20 个精灵图切片和手工动画为上下文。[作者录屏与讨论](https://www.reddit.com/r/codex/comments/1y3dzx9/i_was_kind_of_disapointed_with_gpt_astra_62_but/)。作者称其他预制体的效果较差；模型归因仅指这次动画改进，不代表整款游戏。 |
 | 飞龙袭城：代码与视频模型对照 · u/Fresh-Resolution182 | Astra 6.2 · 作者报告 | Astra 编写了飞龙掠过城镇的单个 Three.js 文件，作者在 Chrome 中逐帧录制，再与使用相同场景和运镜要求的 Seedance 2.5 视频单独对照。[作者对照与录屏](https://www.reddit.com/r/ArtificialInteligence/comments/1y63o7y/can_a_language_model_make_a_better_video_than_a/)。帖中的 Astra 成本为估算值，未附公开代码或可玩版本。 |
@@ -26,6 +27,8 @@
 | 鹈鹕夜骑 · aufkrawall | Codex 中的 Sol 6.2 x-high · 作者报告 | 同一道鹈鹕骑车 SVG 题目的深青色夜景版本。[托管网页](https://aufkrawall.github.io/pelican/gpt62solxhighcodex.html) · [源码](https://github.com/aufkrawall/pelican/blob/main/gpt62solxhighcodex.html) · [其他模型的输出](https://github.com/aufkrawall/pelican)。各版本分别由不同模型生成，属于独立输出。 |
 | 带光照的 SVG 角色 · u/Desperate_Horror | Astra 6.2 · 作者报告 | 11 月 25 日分享的幻想 RPG 角色：用 Python 编写 SVG，在 Godot 中绑定骨架并制作待机、走路、奔跑和死亡动画，再沿 SVG 轮廓生成法线贴图以调整光照。[作者录屏、提示词与工具说明](https://www.reddit.com/r/aigamedev/comments/1y4ktnq/i_asked_for_some_vector_art_i_was_impressed_by/)。未附公开源码或试玩链接。 |
 | F-35B 飞行模拟原型 · u/L0rdCha0s | 混合流程：Astra 6.2，后续研究使用 GPT-6 Pro · 作者报告 | Three.js 飞行原型的录屏，后续演示加入座舱和发动机效果。作者注明地形来自 swisstopo，飞机由现有 FlightGear 模型修改而来；Blender 由 Codex 操作。[作者录屏与流程说明](https://www.reddit.com/r/vibecoding/comments/1y5xzhf/had_some_codex_credits_left_over_for_the_day_this/)。帖子尚未提供可核验的公开仓库或试玩链接。 |
+
+<a href="https://MiaAI-Lab.github.io/GPT-6.2-Sol-100-HTML-Files/"><img src="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.2-Sol-100-HTML-Files/5fc32da5b8700fe6e575657d4c37dd7359bd7218/thumbs/004-night-pollinators.jpg" alt="Night Pollinators：可移动光圈显露虚构花朵的 UV 纹路" width="480"></a>
 
 <a href="https://www.tomsguide.com/ai/chatgpt/i-tested-chatgpts-new-gpt-6-2-astra-with-one-prompt-and-built-a-website-id-actually-use"><img src="https://cdn.mos.cms.futurecdn.net/uZ7a46fApaQChpifaFz9k7.jpg" alt="Amanda Caswell 实测中的 Hearth 家庭事务面板" width="480"></a>
 
@@ -62,6 +65,8 @@
 ## 3D 世界与程序化场景
 
 [Meridian Sound Racing](README.zh-CN.md#3d--astra-62) 是 OpenAI 标注由 Astra 6.2 制作的城市竞速游戏，可选择赛车和赛制。
+
+[Fini 的《近日点》和《苍岚之境》](README.zh-CN.md#3d--astra-62) 附作者公开的提示词、源码和托管入口；《近日点》的 [Sol 版本](README.zh-CN.md#3d--sol-62) 可按同题对照。模型标签均为作者报告的发布前测试，路由未核实。
 
 3D 作品预览已放进首页，按 [Astra 6.2](README.zh-CN.md#3d--astra-62) 和 [Sol 6.2](README.zh-CN.md#3d--sol-62) 浏览。
 

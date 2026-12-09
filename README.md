@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-02</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-09</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-74 GPT-6.2 entries (39 Astra · 27 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+78 GPT-6.2 entries (41 Astra · 29 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -25,7 +25,7 @@ AA-3D Elo comes from blind comparisons on the same brief (95% confidence interva
 
 ## 3D · Astra 6.2
 
-Start with Forest Walks, or race through Meridian’s city circuit. Official entries link to playable builds; eight also have build notes. Community additions include a prelaunch RPG recording and a post-launch pinball test.
+Start with Forest Walks, or race through Meridian’s city circuit. Official entries link to playable builds; eight also have build notes. Community works include a source-available RPG and Perihelion, a pinball test, and a recorded streetball game.
 
 <table>
 <tr>
@@ -45,18 +45,21 @@ Start with Forest Walks, or race through Meridian’s city circuit. Official ent
 <td width="50%" valign="top"><a href="https://imac-g3-in-motion.openai.chatgpt.site/"><img src="https://developers.openai.com/showcase/imac-g3-in-motion/gallery-cover.webp" alt="iMac G3 in Motion · Dominik Kundel" width="228"></a><br><b>iMac G3 in Motion</b><br><sub>Dominik Kundel</sub><br>Scroll through the computer&#x27;s assembly and switch among shell colors.<br><a href="https://imac-g3-in-motion.openai.chatgpt.site/">Live</a> · <a href="https://developers.openai.com/showcase/imac-g3-in-motion">Build notes</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://x.com/karanC_12/status/2116895719248536032"><img src="https://pbs.twimg.com/amplify_video_thumb/2116861535880667136/img/MDtD5GVn0iU5sbs4.jpg" alt="Semi-open 3D RPG · @karanC_12" width="228"></a><br><b>Semi-open 3D RPG</b><br><sub>@karanC_12</sub><br>Gameplay footage of a prototype attributed to one prompt.<br>Prelaunch Astra claim<br><a href="https://x.com/karanC_12/status/2116895719248536032">Creator recording</a></td>
+<td width="50%" valign="top"><a href="https://finiking.github.io/model-lab/play/ashen-reach/"><img src="https://raw.githubusercontent.com/finiking/model-lab/71e379ca9c4f9c733d1b0b846d41aaf4ff68bbb8/play/ashen-reach/cover.jpg" alt="Ashen Reach · Fini Yang" width="228"></a><br><b>苍岚之境 · Ashen Reach</b><br><sub>Fini Yang · Astra, creator-reported prelaunch</sub><br>A third-person action RPG slice with melee, skills, and quest panels. Prelaunch model routing is unverified.<br><a href="https://finiking.github.io/model-lab/play/ashen-reach/">Live</a> · <a href="https://github.com/finiking/model-lab/tree/main/demos/ashen-reach">Source and creator notes</a></td>
 <td width="50%" valign="top"><a href="https://rutinelabo.com/gpt-6-2-astra/"><img src="https://rutinelabo.com/blog/wp-content/uploads/2026/11/gpt-6-2-astra-images6.webp" alt="NIGHT PORT pinball table · RutineLabo" width="228"></a><br><b>NIGHT PORT</b><br><sub>RutineLabo · Astra xhigh, creator-reported</sub><br>A spaceport pinball table from a November 18 same-brief test. The author reports a remaining flipper-speed issue; the models used different clients.<br><a href="https://rutinelabo.com/gpt-6-2-astra/">Recording, preview, and test notes</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><b>Meridian Sound Racing</b><br><sub>OpenAI · Astra 6.2, official</sub><br>A futuristic city circuit with vehicle selection, sprint and Grand Prix events, and keyboard driving controls.<br><a href="https://meridian-futuristic-race.openai.chatgpt.site/">Live</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/#computer-use-and-interactive-web-design">Official model credit and recording</a></td>
+<td width="50%" valign="top"><a href="https://finiking.github.io/model-lab/play/perihelion-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/71e379ca9c4f9c733d1b0b846d41aaf4ff68bbb8/play/perihelion-astra/cover.jpg" alt="Perihelion · Astra · Fini Yang" width="228"></a><br><b>近日点 · Perihelion</b><br><sub>Fini Yang · Astra, creator-reported prelaunch</sub><br>A cycling pelican loops upside down through an eclipse. Seek along the timeline or change cameras; model routing is unverified.<br><a href="https://finiking.github.io/model-lab/play/perihelion-astra/">Live</a> · <a href="https://github.com/finiking/model-lab/tree/main/demos/pelican-perihelion">Prompt, source, and model comparison</a></td>
 </tr>
-
+<tr>
+<td width="50%" valign="top"><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/"><img src="https://news.sulat.com/wp-content/uploads/2026/11/gpt-6-2-astra-one-shot-last-light-streetball-game.gif" alt="Last Light · 3-on-3 voxel streetball · Sulat" width="228"></a><br><b>Last Light streetball</b><br><sub>JP Caparas / Sulat · Astra 6.2, creator-reported</sub><br>Voxel 3-on-3 streetball on a dusk court, first to eleven. The link opens the creator’s recording.<br><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/">Creator recording and model notes</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
 
-Creators shared these 13 recordings before the public release. Model labels come from the original posts.
+These prelaunch works include creator recordings and a source-available Perihelion build. Model labels are creator-reported.
 
 <table>
 <tr>
@@ -85,6 +88,7 @@ Creators shared these 13 recordings before the public release. Model labels come
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://x.com/Thomas_jorgen/status/2119673965576655211"><img src="https://pbs.twimg.com/amplify_video_thumb/2119673512298487808/img/QIzbsMnZoa3KfSZh.jpg" alt="Space Pirate · @Thomas_jorgen" width="228"></a><br><b>Space Pirate</b><br><sub>@Thomas_jorgen</sub><br>A browser game prototype with a seamless universe, crews, trade, and resource management.<br>Sol via TesanaAI<br><a href="https://x.com/Thomas_jorgen/status/2119673965576655211">Creator recording</a></td>
+<td width="50%" valign="top"><a href="https://finiking.github.io/model-lab/play/perihelion-sol/"><img src="https://raw.githubusercontent.com/finiking/model-lab/71e379ca9c4f9c733d1b0b846d41aaf4ff68bbb8/play/perihelion-sol/cover.jpg" alt="Perihelion · Sol · Fini Yang" width="228"></a><br><b>近日点 · Perihelion</b><br><sub>Fini Yang · Sol, creator-reported prelaunch</sub><br>A cycling pelican loops upside down through an eclipse. Seek along the timeline or change cameras; model routing is unverified.<br><a href="https://finiking.github.io/model-lab/play/perihelion-sol/">Live</a> · <a href="https://github.com/finiking/model-lab/tree/main/demos/pelican-perihelion">Prompt, source, and model comparison</a></td>
 </tr>
 </table>
 
