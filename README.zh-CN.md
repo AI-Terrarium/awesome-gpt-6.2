@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-09</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-10</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-78 条 GPT-6.2 案例（Astra 41 · Sol 29 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+82 条 GPT-6.2 案例（Astra 43 · Sol 31 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -54,6 +54,7 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/"><img src="https://news.sulat.com/wp-content/uploads/2026/11/gpt-6-2-astra-one-shot-last-light-streetball-game.gif" alt="Last Light · 3-on-3 voxel streetball · Sulat" width="228"></a><br><b>Last Light 街球</b><br><sub>JP Caparas / Sulat · Astra 6.2，作者报告</sub><br>黄昏球场上的 3 对 3 体素街球，先得 11 分获胜。此处链接为作者录屏。<br><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/">作者录屏与模型说明</a></td>
+<td width="50%" valign="top"><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/card-poster.jpg" alt="Vesper：河流穿过黄铜框架中的微缩山地" width="228"></a><br><b>Vesper: The River Engine</b><br><sub>@notjazii · Astra 6.2，作者报告</sub><br>画一条路线，生成 3D 河流地景，再沿河飞行或保存制图作品。<br><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/">体验</a> · <a href="https://tests.jazii.dev/">作者 11 月 18 日测试与提示词</a></td>
 </tr>
 </table>
 
@@ -111,6 +112,8 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | 夜车纸雕灯箱 · 阿江 | Astra · 作者报告，发布前作品 | 用代码渲染分层剪影与柔和阴影，呈现纸雕灯箱。[提示词和迭代图](https://ajiang.me/en/toolbox/video-426-astra/#train) |
 | 昼夜城市 · AI/ML API | Astra · 作者报告 | 带车流和昼夜切换的 2D 动画城市。文章提供预览与 HTML 下载；Fable 对照使用了不同客户端。[作者对照文章](https://aimlapi.com/blog/gpt-6-2-astra-vs-claude-fable-5-2) |
 | The Mossbound Giant · Deathdadev | Astra Max · 作者自述 | 用代码绘制的 42 秒动画短片，可按章节跳转，配有合成音轨。作者公开了 Arena 记录，并注明后续修复了字体和视频资源。[观看](https://Deathdadev.github.io/mossbound-giant/) · [源码与来源说明](https://github.com/Deathdadev/mossbound-giant)。未找到项目自身的复用许可。 |
+| Signal Almanac: Second Light · @notjazii | Astra 6.2 · 作者报告 | 用 Canvas 绘制的 50 秒像素短片，配有合成音轨，可选择场景、拖动时间轴。[在线 HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [作者 11 月 19 日测试](https://tests.jazii.dev/)。 |
+| Stillpoint · @notjazii | Sol 6.2 · 作者报告 | 静止等待场景展开，再画出并放开一道光。[交互短片](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [作者 11 月 18 日测试与提示词](https://tests.jazii.dev/)。 |
 
 阿江将前三件作品的制作日期记为 11 月 11–12 日，早于正式发布，并称未调用图像模型。以下图片来自创作者的实际输出：
 
@@ -120,6 +123,9 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <a href="https://aimlapi.com/blog/gpt-6-2-astra-vs-claude-fable-5-2"><img src="https://cdn.prod.website-files.com/65b8f36fa600366bc7cf9a67/6afcd933ccd11fb0245e2a85_gpt62-astra-city-test-1200.webp" alt="Astra 的 2D 动画城市，窗户亮灯、车辆通行" width="240"></a>
 
 <a href="https://Deathdadev.github.io/mossbound-giant/"><img src="https://raw.githubusercontent.com/Deathdadev/mossbound-giant/main/verification/lighting.jpg" alt="代码绘制的森林与苔藓巨人" width="330"></a>
+
+<a href="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/card-poster.jpg" alt="Signal Almanac：像素灯塔与小船，下方为播放时间轴" width="330"></a>
+<a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint：金色和青色飘带围绕发光中心" width="330"></a>
 
 还可以看骑 BMX 的杂技狮子和用 SVG 绘制的肖像。[社区插画、动画与设计](COMMUNITY.zh-CN.md#插画动画与设计)
 

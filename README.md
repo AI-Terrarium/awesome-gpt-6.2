@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-09</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-10</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-78 GPT-6.2 entries (41 Astra · 29 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+82 GPT-6.2 entries (43 Astra · 31 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -54,6 +54,7 @@ Start with Forest Walks, or race through Meridian’s city circuit. Official ent
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/"><img src="https://news.sulat.com/wp-content/uploads/2026/11/gpt-6-2-astra-one-shot-last-light-streetball-game.gif" alt="Last Light · 3-on-3 voxel streetball · Sulat" width="228"></a><br><b>Last Light streetball</b><br><sub>JP Caparas / Sulat · Astra 6.2, creator-reported</sub><br>Voxel 3-on-3 streetball on a dusk court, first to eleven. The link opens the creator’s recording.<br><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/">Creator recording and model notes</a></td>
+<td width="50%" valign="top"><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/card-poster.jpg" alt="Vesper: a river winds through a miniature mountain landscape in a brass frame" width="228"></a><br><b>Vesper: The River Engine</b><br><sub>@notjazii · Astra 6.2, creator-reported</sub><br>Draw a route to shape a 3D river landscape, follow a survey flight, or save a cartographic print.<br><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/">Live</a> · <a href="https://tests.jazii.dev/">Creator’s November 18 test and prompt</a></td>
 </tr>
 </table>
 
@@ -111,6 +112,8 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | The Night Train · Ajiang | Astra · creator-reported prelaunch | A code-rendered paper lightbox with layered silhouettes and soft shadows. [Prompt and revision images](https://ajiang.me/en/toolbox/video-426-astra/#train) |
 | City, day and night · AI/ML API | Astra · creator-reported | An animated 2D city with traffic and a day/night switch. The article includes a preview and HTML download; the Fable comparison used a different client. [Creator's comparison](https://aimlapi.com/blog/gpt-6-2-astra-vs-claude-fable-5-2) |
 | The Mossbound Giant · Deathdadev | Astra Max · creator-reported | A 42-second anime short drawn in code, with chapter seeking and synthesized sound. The creator shares an Arena trace and notes later font and video repairs. [Live](https://Deathdadev.github.io/mossbound-giant/) · [Source and provenance](https://github.com/Deathdadev/mossbound-giant). No project reuse license was found. |
+| Signal Almanac: Second Light · @notjazii | Astra 6.2 · creator-reported | A 50-second Canvas pixel film with a synthesized score, scene selection, and timeline seeking. [Live HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [Creator’s November 19 test](https://tests.jazii.dev/). |
+| Stillpoint · @notjazii | Sol 6.2 · creator-reported | Hold still to unfold the scene, then draw and release a line of light. [Interactive short](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [Creator’s November 18 test and prompt](https://tests.jazii.dev/). |
 
 Ajiang dates the three renders November 11–12, before launch, and reports that no image model was used. These are the creator's output images:
 
@@ -120,6 +123,9 @@ Ajiang dates the three renders November 11–12, before launch, and reports that
 <a href="https://aimlapi.com/blog/gpt-6-2-astra-vs-claude-fable-5-2"><img src="https://cdn.prod.website-files.com/65b8f36fa600366bc7cf9a67/6afcd933ccd11fb0245e2a85_gpt62-astra-city-test-1200.webp" alt="Astra's animated 2D city with illuminated windows and traffic" width="240"></a>
 
 <a href="https://Deathdadev.github.io/mossbound-giant/"><img src="https://raw.githubusercontent.com/Deathdadev/mossbound-giant/main/verification/lighting.jpg" alt="Code-drawn forest and moss-covered giant" width="330"></a>
+
+<a href="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/card-poster.jpg" alt="Signal Almanac: a pixel-art lighthouse and boat above a playback timeline" width="330"></a>
+<a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint: curved gold and teal ribbons around a glowing center" width="330"></a>
 
 For a juggling lion on a bicycle and portraits drawn in code, see the [community art gallery](COMMUNITY.md#illustration-animation-and-design).
 

@@ -27,6 +27,9 @@
 | 鹈鹕夜骑 · aufkrawall | Codex 中的 Sol 6.2 x-high · 作者报告 | 同一道鹈鹕骑车 SVG 题目的深青色夜景版本。[托管网页](https://aufkrawall.github.io/pelican/gpt62solxhighcodex.html) · [源码](https://github.com/aufkrawall/pelican/blob/main/gpt62solxhighcodex.html) · [其他模型的输出](https://github.com/aufkrawall/pelican)。各版本分别由不同模型生成，属于独立输出。 |
 | 带光照的 SVG 角色 · u/Desperate_Horror | Astra 6.2 · 作者报告 | 11 月 25 日分享的幻想 RPG 角色：用 Python 编写 SVG，在 Godot 中绑定骨架并制作待机、走路、奔跑和死亡动画，再沿 SVG 轮廓生成法线贴图以调整光照。[作者录屏、提示词与工具说明](https://www.reddit.com/r/aigamedev/comments/1y4ktnq/i_asked_for_some_vector_art_i_was_impressed_by/)。未附公开源码或试玩链接。 |
 | F-35B 飞行模拟原型 · u/L0rdCha0s | 混合流程：Astra 6.2，后续研究使用 GPT-6 Pro · 作者报告 | Three.js 飞行原型的录屏，后续演示加入座舱和发动机效果。作者注明地形来自 swisstopo，飞机由现有 FlightGear 模型修改而来；Blender 由 Codex 操作。[作者录屏与流程说明](https://www.reddit.com/r/vibecoding/comments/1y5xzhf/had_some_codex_credits_left_over_for_the_day_this/)。帖子尚未提供可核验的公开仓库或试玩链接。 |
+| ViaX 安卓浏览器 · Wakab4 | Sol 6.2 · 仓库标注 | Kotlin WebView 浏览器，支持扫码缩放、嵌套网页中的用户脚本、站点数据管理和代理配置。[源码与作者模型标注](https://github.com/Wakab4/ViaX) · [功能和截图](https://github.com/Wakab4/ViaX/blob/main/README.en.md)。提供安卓项目源码，未找到项目复用许可证。 |
+
+<a href="https://github.com/Wakab4/ViaX"><img src="https://raw.githubusercontent.com/Wakab4/ViaX/8da14b7d8bdefe39f07dd0d0be1810c4a2d1d4d4/docs/images/settings-categories.png" alt="ViaX 作者提供的设置截图，含脚本、代理、隐私和数据分类" width="180"></a>
 
 <a href="https://MiaAI-Lab.github.io/GPT-6.2-Sol-100-HTML-Files/"><img src="https://raw.githubusercontent.com/MiaAI-Lab/GPT-6.2-Sol-100-HTML-Files/5fc32da5b8700fe6e575657d4c37dd7359bd7218/thumbs/004-night-pollinators.jpg" alt="Night Pollinators：可移动光圈显露虚构花朵的 UV 纹路" width="480"></a>
 
