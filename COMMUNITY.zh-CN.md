@@ -28,6 +28,7 @@
 | 带光照的 SVG 角色 · u/Desperate_Horror | Astra 6.2 · 作者报告 | 11 月 25 日分享的幻想 RPG 角色：用 Python 编写 SVG，在 Godot 中绑定骨架并制作待机、走路、奔跑和死亡动画，再沿 SVG 轮廓生成法线贴图以调整光照。[作者录屏、提示词与工具说明](https://www.reddit.com/r/aigamedev/comments/1y4ktnq/i_asked_for_some_vector_art_i_was_impressed_by/)。未附公开源码或试玩链接。 |
 | F-35B 飞行模拟原型 · u/L0rdCha0s | 混合流程：Astra 6.2，后续研究使用 GPT-6 Pro · 作者报告 | Three.js 飞行原型的录屏，后续演示加入座舱和发动机效果。作者注明地形来自 swisstopo，飞机由现有 FlightGear 模型修改而来；Blender 由 Codex 操作。[作者录屏与流程说明](https://www.reddit.com/r/vibecoding/comments/1y5xzhf/had_some_codex_credits_left_over_for_the_day_this/)。帖子尚未提供可核验的公开仓库或试玩链接。 |
 | ViaX 安卓浏览器 · Wakab4 | Sol 6.2 · 仓库标注 | Kotlin WebView 浏览器，支持扫码缩放、嵌套网页中的用户脚本、站点数据管理和代理配置。[源码与作者模型标注](https://github.com/Wakab4/ViaX) · [功能和截图](https://github.com/Wakab4/ViaX/blob/main/README.en.md)。提供安卓项目源码，未找到项目复用许可证。 |
+| Orlo R1 矢量设计 · u/aintnoplanetx | Sol 6.2 High · 作者报告 | Sol 为一款虚构的便携录音机兼四轨磁带合成器绘制了可编辑的 SVG 产品页。作者给 Sol、Opus 5.5 和 Gemini 4 Neon 发了相同的任务，自述没有手动修改结果。[Sol 画布与回放](https://pimvizo.com/canvas/?c=c0933e3e796e1e22bb39de72b2b28406) · [作者提示词、录屏与对照](https://www.reddit.com/r/OpenAI/comments/1yimbzo/blind_design_test_gpt62_sol_vs_opus_55_vs_gemini/) |
 
 <a href="https://github.com/Wakab4/ViaX"><img src="https://raw.githubusercontent.com/Wakab4/ViaX/8da14b7d8bdefe39f07dd0d0be1810c4a2d1d4d4/docs/images/settings-categories.png" alt="ViaX 作者提供的设置截图，含脚本、代理、隐私和数据分类" width="180"></a>
 

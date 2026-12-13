@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-10</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-13</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-82 条 GPT-6.2 案例（Astra 43 · Sol 31 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+84 条 GPT-6.2 案例（Astra 44 · Sol 32 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -156,8 +156,11 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | Verdant 花园模拟器 · Ramanpal Singh | 作者称使用 Sol 6.2 Ultra 编程，并用图像生成工具制作纹理与插画，计为混合流程。可种植、浇水和修剪，观察光照竞争、授粉及 SVG 生态图表。 | [11 月 19 日录屏、提示词与测试](https://promptslove.com/blog/gpt-6-2-sol-review/)。作者指出植物数量有上限，每次都从预设树木开始；测试浏览器中未能验证延时录像导出。 |
 | 两帧视频重建布景 | Astra 从两帧视频在 Blender 中重建房间，调整陈设与灯光，再将它做成可交互空间和虚拟摄像头背景。 | [OpenAI 11 月 17 日官方演示](https://www.youtube.com/watch?v=tKoDPOrLMX0)。仅有录屏，未找到公开体验地址或源码。 |
 | Eksen 地球模拟器 · Avenox | 旋转地球，探索季节、日照和延伸至 2100 年的三种排放情景。气候计算采用简化的教学模型。 | Sol 6.2 Medium，Ultra Fast · 作者报告的 11 月 18 日测试。[提示词、截图与说明](https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast) · [单文件 HTML 源码](https://github.com/avenoxai/astra-notlari/blob/main/testler/04-sol-ultrafast/sonuc/eksen-dunya-simulasyonu.html)。 |
+| ChemViz Studio · @DeryaTR_ | 一款 macOS 化学应用，可以导入分子并旋转查看三维构象。录屏中展示了丁烷的一种构象。 | Astra 6.2 · 作者报告。演示旁白使用 Higgsfield 制作。[作者原帖与录屏](https://x.com/DeryaTR_/status/2123140175807304163) |
 
 <a href="https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast"><img src="https://raw.githubusercontent.com/avenoxai/astra-notlari/main/testler/04-sol-ultrafast/sonuc/dunya-simulasyonu-klip-son.jpg" alt="Eksen 地球、日照控制与教学气候情景" width="480"></a>
+
+<a href="https://x.com/DeryaTR_/status/2123140175807304163"><img src="https://pbs.twimg.com/amplify_video_thumb/2123139873272221696/img/FsmL6BZ9w5NbRXxl.jpg" alt="ChemViz Studio 中的丁烷三维构象" width="480"></a>
 
 <a href="https://www.youtube.com/watch?v=tKoDPOrLMX0"><img src="https://i.ytimg.com/vi/tKoDPOrLMX0/hqdefault.jpg" alt="OpenAI 视频缩略图：演示者两侧分别呈现房间线框与渲染后的室内场景" width="480"></a>
 
