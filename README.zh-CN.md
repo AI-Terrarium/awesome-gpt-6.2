@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-13</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-14</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-84 条 GPT-6.2 案例（Astra 44 · Sol 32 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+88 条 GPT-6.2 案例（Astra 46 · Sol 34 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -114,6 +114,7 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | The Mossbound Giant · Deathdadev | Astra Max · 作者自述 | 用代码绘制的 42 秒动画短片，可按章节跳转，配有合成音轨。作者公开了 Arena 记录，并注明后续修复了字体和视频资源。[观看](https://Deathdadev.github.io/mossbound-giant/) · [源码与来源说明](https://github.com/Deathdadev/mossbound-giant)。未找到项目自身的复用许可。 |
 | Signal Almanac: Second Light · @notjazii | Astra 6.2 · 作者报告 | 用 Canvas 绘制的 50 秒像素短片，配有合成音轨，可选择场景、拖动时间轴。[在线 HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [作者 11 月 19 日测试](https://tests.jazii.dev/)。 |
 | Stillpoint · @notjazii | Sol 6.2 · 作者报告 | 静止等待场景展开，再画出并放开一道光。[交互短片](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [作者 11 月 18 日测试与提示词](https://tests.jazii.dev/)。 |
+| 动势图鉴 · Qi Chen | GitHub Copilot 中的 Sol 6.2 · 作者报告 | 四段可控制播放进度的代码动画。拖动时间轴，看纸艺山谷折叠、展开，或看 Canvas 2D 绘制的灯笼倒影掠过雨夜街道。[交互作品与制作说明](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
 
 阿江将前三件作品的制作日期记为 11 月 11–12 日，早于正式发布，并称未调用图像模型。以下图片来自创作者的实际输出：
 
@@ -126,6 +127,7 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 
 <a href="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/card-poster.jpg" alt="Signal Almanac：像素灯塔与小船，下方为播放时间轴" width="330"></a>
 <a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint：金色和青色飘带围绕发光中心" width="330"></a>
+<a href="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html"><img src="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/media/pixel-city.webp" alt="《动势图鉴》中的雨夜街道，橙黄色灯光映在紫色路面上" width="330"></a>
 
 还可以看骑 BMX 的杂技狮子和用 SVG 绘制的肖像。[社区插画、动画与设计](COMMUNITY.zh-CN.md#插画动画与设计)
 
@@ -141,8 +143,10 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | Ruby Kart | 同人卡丁车游戏，有多条赛道、多种模式和离线 HTML。 | Astra，作者称使用发布前的测试路由。原创代码按 MIT 授权，内嵌的第三方素材另计。作者说明在线版需要 GPT 账号。[仓库](https://github.com/vvvvvvvvvashhh/ruby-kart) · [试玩](https://ruby-kart-eight-circuits.vvvvvvvvvashhh.chatgpt.site/) |
 | 果冻实验室 · 亚里 | 彩虹果冻玩具，提供戳、拉扯、切开、扎钉子和加热的操作。 | 作者称使用 Sol xhigh。[公开源码](https://github.com/Yari-tuber/gpt62-vs-opus55-tests/tree/main/02_彩虹果冻/gpt-6.2-sol) · [共同提示词、其他模型版本与方法](https://github.com/Yari-tuber/gpt62-vs-opus55-tests)。MIT 许可。作者使用订阅，按 API 单价折算成本，所列金额并非实际 API 账单。 |
 | 飞龙飞行模拟 · zhzh2001 | 一款可玩的 C++20 飞行与战斗游戏。项目混合使用 Claude、Codex 和 Hunyuan 3D；有日期的项目记录具体说明 Astra 6.2 在 Codex 中参与了生物骨架绑定与修复。 | 作者记录的混合流程。[项目与渲染片段](https://github.com/zhzh2001/dragon) · [Astra 模型生成记录](https://github.com/zhzh2001/dragon/blob/main/docs/MODEL_GENERATION.md)。仓库说明飞龙模型由 Hunyuan 3D 生成；Astra 负责部分骨架绑定和修复，并非整款游戏。 |
+| Serra do Lume · ViktorKav | 驾驶一辆车顶绑着梯子的 Fiat Uno。一个 HTML 文件通过 WebGPU 生成赛车和场景。 | Astra 6.2 Ultra，作者报告。11 月 17 日的测试与 Fable、Opus 版本使用同一提示词。作者记录了 19 轮画面审查和后续的浏览器兼容性修复，按 API 单价估算这次运行花费 371.02 美元。采用 PolyForm Noncommercial 1.0.0 许可。[试玩](https://viktorkav.com.br/apoio/uno-com-escada/astra/) · [源码与共同提示词](https://github.com/viktorkav/uno-com-escada) · [运行记录](https://github.com/viktorkav/uno-com-escada/blob/main/astra/PROCESSO.md) |
 
 <a href="https://github.com/zhzh2001/dragon"><img src="https://raw.githubusercontent.com/zhzh2001/dragon/main/docs/media/roster.jpg" alt="飞行模拟项目中的六种飞龙" width="640"></a>
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/astra/"><img src="https://viktorkav.com.br/apoio/assets/uno-com-escada/astra-largada.webp" alt="Serra do Lume，一辆车顶绑着梯子的蓝色 Fiat Uno 停在维修区旁" width="350"></a>
 
 ## 科学与工程
 

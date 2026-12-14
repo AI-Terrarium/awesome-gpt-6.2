@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-13</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-14</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-84 GPT-6.2 entries (44 Astra · 32 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+88 GPT-6.2 entries (46 Astra · 34 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -114,6 +114,7 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | The Mossbound Giant · Deathdadev | Astra Max · creator-reported | A 42-second anime short drawn in code, with chapter seeking and synthesized sound. The creator shares an Arena trace and notes later font and video repairs. [Live](https://Deathdadev.github.io/mossbound-giant/) · [Source and provenance](https://github.com/Deathdadev/mossbound-giant). No project reuse license was found. |
 | Signal Almanac: Second Light · @notjazii | Astra 6.2 · creator-reported | A 50-second Canvas pixel film with a synthesized score, scene selection, and timeline seeking. [Live HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [Creator’s November 19 test](https://tests.jazii.dev/). |
 | Stillpoint · @notjazii | Sol 6.2 · creator-reported | Hold still to unfold the scene, then draw and release a line of light. [Interactive short](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [Creator’s November 18 test and prompt](https://tests.jazii.dev/). |
+| Motion Studies · Qi Chen | Sol 6.2 in GitHub Copilot · creator-reported | Four coded animations with playback controls. Scrub through a paper valley that folds and unfolds, or watch lantern reflections move across a rainy Canvas 2D street. [Interactive gallery and production credits](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
 
 Ajiang dates the three renders November 11–12, before launch, and reports that no image model was used. These are the creator's output images:
 
@@ -126,6 +127,7 @@ Ajiang dates the three renders November 11–12, before launch, and reports that
 
 <a href="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/card-poster.jpg" alt="Signal Almanac: a pixel-art lighthouse and boat above a playback timeline" width="330"></a>
 <a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint: curved gold and teal ribbons around a glowing center" width="330"></a>
+<a href="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html"><img src="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/media/pixel-city.webp" alt="Lantern Rain from Motion Studies, with amber lights reflected on a violet street" width="330"></a>
 
 For a juggling lion on a bicycle and portraits drawn in code, see the [community art gallery](COMMUNITY.md#illustration-animation-and-design).
 
@@ -141,8 +143,10 @@ New in the [community gallery](COMMUNITY.md#after-launch): SVG characters with n
 | Ruby Kart | A fan-made browser kart racer with multiple courses, modes, and an offline HTML build. | [Repository](https://github.com/vvvvvvvvvashhh/ruby-kart) · [Live](https://ruby-kart-eight-circuits.vvvvvvvvvashhh.chatgpt.site/). Astra, creator-reported prelaunch test route. The repository documents MIT for original code and exclusions for embedded third-party material. The creator says the hosted build requires a GPT account. |
 | Jelly Lab · Yari | A rainbow jelly toy with controls for poking, stretching, cutting, pinning, and heating. | Sol xhigh, creator-reported. [Public source](https://github.com/Yari-tuber/gpt62-vs-opus55-tests/tree/main/02_彩虹果冻/gpt-6.2-sol) · [Shared prompt, other model builds, and method](https://github.com/Yari-tuber/gpt62-vs-opus55-tests). MIT. The author used subscriptions and estimated API-equivalent costs; those figures are not paid API receipts. |
 | Dragon flight sim · zhzh2001 | A playable C++20 flight and combat game. Its AI-assisted workflow spans Claude, Codex, and Hunyuan 3D; dated project notes specifically credit GPT-6.2 Astra in Codex with creature rigging and repairs. | Mixed workflow, creator-documented. [Project and rendered clips](https://github.com/zhzh2001/dragon) · [Astra model-generation notes](https://github.com/zhzh2001/dragon/blob/main/docs/MODEL_GENERATION.md). The project says the dragon models were generated with Hunyuan 3D; Astra is credited for selected rigging and repair jobs, not the whole game. |
+| Serra do Lume · ViktorKav | Race a Fiat Uno with a ladder on its roof. A single HTML file generates the car and landscape in WebGPU. | Astra 6.2 Ultra, creator-reported. The November 17 run used the same brief as the Fable and Opus versions. The creator records 19 visual review rounds, later browser compatibility fixes and an API list-price estimate of $371.02 for the run. PolyForm Noncommercial 1.0.0. [Live build](https://viktorkav.com.br/apoio/uno-com-escada/astra/) · [Source and shared prompt](https://github.com/viktorkav/uno-com-escada) · [Run notes](https://github.com/viktorkav/uno-com-escada/blob/main/astra/PROCESSO.md) |
 
 <a href="https://github.com/zhzh2001/dragon"><img src="https://raw.githubusercontent.com/zhzh2001/dragon/main/docs/media/roster.jpg" alt="Six dragon species shown in the project's flight simulator" width="640"></a>
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/astra/"><img src="https://viktorkav.com.br/apoio/assets/uno-com-escada/astra-largada.webp" alt="Serra do Lume, with a blue Fiat Uno carrying a ladder beside the pits" width="350"></a>
 
 ## Science and engineering
 

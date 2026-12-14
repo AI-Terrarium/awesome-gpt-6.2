@@ -76,10 +76,17 @@ Browse the full preview galleries on the homepage for [Astra 6.2](README.md#3d--
 
 ## Visual simulation and motion
 
-| Work | What the recorded demo shows | Reported model and original post |
+| Work | What to see | Reported model and source |
 | --- | --- | --- |
 | Motion test · @BreezeOg1 | Beat-synced transitions, camera movement, and glitch effects. The workflow uses reference footage, character assets, and audio. | [Sol](https://x.com/BreezeOg1/status/2119495488445497489) |
 | Only Four Jobs? · @yuchenz79260729 | A coded short with Swift rendering, a Python-generated score, and local voice. | [Sol, routing uncertain](https://x.com/yuchenz79260729/status/2122391206386925698) |
+| Fieldwork · CmdBench | Adjust wind and fuel in a Canvas 2D campfire set in an alpine clearing. A field guide explains what each control does. | Astra 6.2 Max · creator-reported. [Live build and run details](https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max/) |
+| Emberfield · CmdBench | Tend a moonlit campfire with the same controls. Pause and step through the motion of the smoke. | Sol 6.2 Max · creator-reported. [Live build and run details](https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max/) |
+
+CmdBench ran each GPT-6.2 model once on December 1 with the same prompt. Based on Codex CLI token counts and API list prices, it estimated $3.99 for Astra and $1.22 for Sol. [Shared prompt and run measurements](https://cmdbench.com/one-prompt/fire-smoke/#build-measurements)
+
+<a href="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max/"><img src="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max-480.webp" alt="Fieldwork, Astra’s campfire in an alpine clearing" width="300"></a>
+<a href="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max/"><img src="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max-480.webp" alt="Emberfield, Sol’s stone-ringed campfire beside a lake under a full moon" width="300"></a>
 
 ## Game prototypes and comparisons
 

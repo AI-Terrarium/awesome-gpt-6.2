@@ -76,10 +76,17 @@
 
 ## 视觉模拟与动态效果
 
-| 作品 | 录屏展示内容 | 作者报告的模型与原帖 |
+| 作品 | 看点 | 作者报告的模型与来源 |
 | --- | --- | --- |
 | 动态测试 · @BreezeOg1 | 与节拍同步的转场、镜头运动和故障特效。工作流程使用了参考视频、角色素材和音频。 | [Sol](https://x.com/BreezeOg1/status/2119495488445497489) |
 | 只有四种工作？· @yuchenz79260729 | 一段代码生成的短片，使用 Swift 渲染、Python 生成配乐，并在本地生成语音。 | [Sol，模型路由不确定](https://x.com/yuchenz79260729/status/2122391206386925698) |
+| Fieldwork · CmdBench | 在 Canvas 2D 绘制的高山空地上，调节篝火的风力和燃料。页面附有各项操作的说明。 | Astra 6.2 Max · 作者报告。[在线体验与运行记录](https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max/) |
+| Emberfield · CmdBench | 用同样的控件照看月光下的篝火，也可以暂停并逐步观察烟雾的变化。 | Sol 6.2 Max · 作者报告。[在线体验与运行记录](https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max/) |
+
+CmdBench 于 12 月 1 日用同一提示词分别运行两个 GPT-6.2 模型，各一次。按 Codex CLI 记录的 token 用量和 API 标价估算，Astra 这次运行约 3.99 美元，Sol 约 1.22 美元。[共同提示词与运行数据](https://cmdbench.com/one-prompt/fire-smoke/#build-measurements)
+
+<a href="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max/"><img src="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-astra-max-480.webp" alt="Fieldwork，Astra 绘制的高山空地篝火" width="300"></a>
+<a href="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max/"><img src="https://cmdbench.com/one-prompt/fire-smoke/gpt-6.2-sol-max-480.webp" alt="Emberfield，Sol 绘制的满月、湖泊和石圈篝火" width="300"></a>
 
 ## 玩法与动画对照
 
