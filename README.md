@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-14</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-16</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-88 GPT-6.2 entries (46 Astra · 34 Sol · 8 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+95 GPT-6.2 entries (50 Astra · 36 Sol · 9 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -115,6 +115,8 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | Signal Almanac: Second Light · @notjazii | Astra 6.2 · creator-reported | A 50-second Canvas pixel film with a synthesized score, scene selection, and timeline seeking. [Live HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [Creator’s November 19 test](https://tests.jazii.dev/). |
 | Stillpoint · @notjazii | Sol 6.2 · creator-reported | Hold still to unfold the scene, then draw and release a line of light. [Interactive short](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [Creator’s November 18 test and prompt](https://tests.jazii.dev/). |
 | Motion Studies · Qi Chen | Sol 6.2 in GitHub Copilot · creator-reported | Four coded animations with playback controls. Scrub through a paper valley that folds and unfolds, or watch lantern reflections move across a rainy Canvas 2D street. [Interactive gallery and production credits](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
+| Plotter No. 2 · Shuryne | Astra 6.2 Max · creator-reported | Watch a blue pen shade a mountain range. The plotter tracks stroke count and pen travel for each layer. [Live](https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html) · [HTML source](https://github.com/Shuryne/html-toys/blob/main/public/works/plotter-2/gpt-6.2-astra-max.html) · [Model credit](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L250-L256) |
+| Spirograph Studio · Shuryne | Astra 6.2 Max · creator-reported | Change the gear tooth counts and pen position, then layer a second ink over the first rosette. [Live](https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html) · [HTML source](https://github.com/Shuryne/html-toys/blob/main/public/works/spirograph-studio/gpt-6.2-astra-max.html) · [Model credit](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L388-L394) |
 
 Ajiang dates the three renders November 11–12, before launch, and reports that no image model was used. These are the creator's output images:
 
@@ -129,11 +131,14 @@ Ajiang dates the three renders November 11–12, before launch, and reports that
 <a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint: curved gold and teal ribbons around a glowing center" width="330"></a>
 <a href="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html"><img src="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/media/pixel-city.webp" alt="Lantern Rain from Motion Studies, with amber lights reflected on a violet street" width="330"></a>
 
+<a href="https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/plotter-2/gpt-6.2-astra-max-576.webp" alt="Blue mountain ridges on the plotter bed beside a list of drawing layers" width="330"></a>
+<a href="https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/spirograph-studio/gpt-6.2-astra-max-576.webp" alt="Overlapping rosettes on the Orbis drawing plate with gear and ink controls" width="330"></a>
+
 For a juggling lion on a bicycle and portraits drawn in code, see the [community art gallery](COMMUNITY.md#illustration-animation-and-design).
 
 Compare [two cycling-pelican SVG animations](COMMUNITY.md#after-launch), made from the same brief with Astra and Sol in Codex. Both have public HTML source and hosted versions.
 
-New in the [community gallery](COMMUNITY.md#after-launch): SVG characters with normal-map lighting, written in Python and animated in Godot, plus a recorded F-35B flight prototype with a documented mixed workflow.
+In the [community gallery](COMMUNITY.md#after-launch), watch two looping SVGs by KostiKoNeuro. Astra’s hamster bench-presses a sunflower seed, and Sol’s octopus plays the piano.
 
 ## Source available
 
@@ -144,6 +149,7 @@ New in the [community gallery](COMMUNITY.md#after-launch): SVG characters with n
 | Jelly Lab · Yari | A rainbow jelly toy with controls for poking, stretching, cutting, pinning, and heating. | Sol xhigh, creator-reported. [Public source](https://github.com/Yari-tuber/gpt62-vs-opus55-tests/tree/main/02_彩虹果冻/gpt-6.2-sol) · [Shared prompt, other model builds, and method](https://github.com/Yari-tuber/gpt62-vs-opus55-tests). MIT. The author used subscriptions and estimated API-equivalent costs; those figures are not paid API receipts. |
 | Dragon flight sim · zhzh2001 | A playable C++20 flight and combat game. Its AI-assisted workflow spans Claude, Codex, and Hunyuan 3D; dated project notes specifically credit GPT-6.2 Astra in Codex with creature rigging and repairs. | Mixed workflow, creator-documented. [Project and rendered clips](https://github.com/zhzh2001/dragon) · [Astra model-generation notes](https://github.com/zhzh2001/dragon/blob/main/docs/MODEL_GENERATION.md). The project says the dragon models were generated with Hunyuan 3D; Astra is credited for selected rigging and repair jobs, not the whole game. |
 | Serra do Lume · ViktorKav | Race a Fiat Uno with a ladder on its roof. A single HTML file generates the car and landscape in WebGPU. | Astra 6.2 Ultra, creator-reported. The November 17 run used the same brief as the Fable and Opus versions. The creator records 19 visual review rounds, later browser compatibility fixes and an API list-price estimate of $371.02 for the run. PolyForm Noncommercial 1.0.0. [Live build](https://viktorkav.com.br/apoio/uno-com-escada/astra/) · [Source and shared prompt](https://github.com/viktorkav/uno-com-escada) · [Run notes](https://github.com/viktorkav/uno-com-escada/blob/main/astra/PROCESSO.md) |
+| Creekside Cottage · Ma-Jt | Explore a woodland cottage, a log bridge and a tea pavilion in a single HTML file. | Mixed workflow, creator-reported. The author restored the [original Sol 6.2 version](https://github.com/Ma-Jt/creekside-cottage-online) from saved code and edits. Astra 6.2 refined the scene and bundled Three.js for the [offline edition](https://github.com/Ma-Jt/creekside-cottage-offline). |
 
 <a href="https://github.com/zhzh2001/dragon"><img src="https://raw.githubusercontent.com/zhzh2001/dragon/main/docs/media/roster.jpg" alt="Six dragon species shown in the project's flight simulator" width="640"></a>
 <a href="https://viktorkav.com.br/apoio/uno-com-escada/astra/"><img src="https://viktorkav.com.br/apoio/assets/uno-com-escada/astra-largada.webp" alt="Serra do Lume, with a blue Fiat Uno carrying a ladder beside the pits" width="350"></a>
@@ -161,6 +167,11 @@ New in the [community gallery](COMMUNITY.md#after-launch): SVG characters with n
 | Video set from two frames | Astra reconstructed a room in Blender from two video frames, then changed its decor and lighting and turned it into an interactive space and a virtual webcam background. | [OpenAI’s November 17 demonstration](https://www.youtube.com/watch?v=tKoDPOrLMX0). Recording only; no public build or source was found. |
 | Eksen Earth simulator · Avenox | Rotate a globe and explore seasons, sunlight, and three emissions scenarios through 2100. The climate calculations are a simplified educational model. | Sol 6.2 Medium, Ultra Fast · creator-reported November 18 test. [Prompt, screenshot, and notes](https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast) · [Single-file HTML source](https://github.com/avenoxai/astra-notlari/blob/main/testler/04-sol-ultrafast/sonuc/eksen-dunya-simulasyonu.html). |
 | ChemViz Studio · @DeryaTR_ | A macOS chemistry app that imports molecules and lets users rotate their 3D conformers. The recording shows a butane conformer. | Astra 6.2 · creator-reported. The creator used Higgsfield for the video narration. [Creator's post and recording](https://x.com/DeryaTR_/status/2123140175807304163) |
+| The Wake-Up Machine (Astra) · KostiKoNeuro | Follow eight stages at half speed to see how a slice of toast rings the bell that wakes Pip the hamster. | Astra 6.2 · creator-reported. [Demo, prompt and tests](https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en) · [Source](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/2-goldberg) |
+| The Wake-Up Machine (Sol) · KostiKoNeuro | The same brief produced a nine-stage machine. The creator reports that the red ball starts rolling before the dominoes fall, though the bell still rings. | Sol 6.2 · creator-reported. [Demo, prompt and tests](https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en) · [Source](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/2-goldberg) |
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t2.jpg" alt="Astra’s eight-stage machine with a toaster and a bell beside Pip" width="330"></a>
+<a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t2.jpg" alt="Sol’s nine-stage machine with ramps, dominoes and a pulley" width="330"></a>
 
 <a href="https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast"><img src="https://raw.githubusercontent.com/avenoxai/astra-notlari/main/testler/04-sol-ultrafast/sonuc/dunya-simulasyonu-klip-son.jpg" alt="Eksen globe, sunlight controls, and educational climate scenarios" width="480"></a>
 

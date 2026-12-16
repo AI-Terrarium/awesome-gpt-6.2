@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-14</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-16</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-88 条 GPT-6.2 案例（Astra 46 · Sol 34 · 混合 8） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+95 条 GPT-6.2 案例（Astra 50 · Sol 36 · 混合 9） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -115,6 +115,8 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | Signal Almanac: Second Light · @notjazii | Astra 6.2 · 作者报告 | 用 Canvas 绘制的 50 秒像素短片，配有合成音轨，可选择场景、拖动时间轴。[在线 HTML](https://tests.jazii.dev/tests/gpt-6-2-astra-second-light/) · [作者 11 月 19 日测试](https://tests.jazii.dev/)。 |
 | Stillpoint · @notjazii | Sol 6.2 · 作者报告 | 静止等待场景展开，再画出并放开一道光。[交互短片](https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/) · [作者 11 月 18 日测试与提示词](https://tests.jazii.dev/)。 |
 | 动势图鉴 · Qi Chen | GitHub Copilot 中的 Sol 6.2 · 作者报告 | 四段可控制播放进度的代码动画。拖动时间轴，看纸艺山谷折叠、展开，或看 Canvas 2D 绘制的灯笼倒影掠过雨夜街道。[交互作品与制作说明](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
+| 2 号绘图仪 · Shuryne | Astra 6.2 Max · 作者报告 | 看蓝色圆珠笔一层层画出山峦。右侧清单记录每层的笔画数和笔尖移动距离。[在线体验](https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html) · [HTML 源码](https://github.com/Shuryne/html-toys/blob/main/public/works/plotter-2/gpt-6.2-astra-max.html) · [作者的模型记录](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L250-L256) |
+| 万花尺工作室 · Shuryne | Astra 6.2 Max · 作者报告 | 调整内外齿轮的齿数和笔孔位置，画出一圈花纹，再换种墨色叠画。[在线体验](https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html) · [HTML 源码](https://github.com/Shuryne/html-toys/blob/main/public/works/spirograph-studio/gpt-6.2-astra-max.html) · [作者的模型记录](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L388-L394) |
 
 阿江将前三件作品的制作日期记为 11 月 11–12 日，早于正式发布，并称未调用图像模型。以下图片来自创作者的实际输出：
 
@@ -129,11 +131,14 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <a href="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/"><img src="https://tests.jazii.dev/tests/gpt-6-2-sol-stillpoint/card-poster.jpg" alt="Stillpoint：金色和青色飘带围绕发光中心" width="330"></a>
 <a href="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html"><img src="https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/media/pixel-city.webp" alt="《动势图鉴》中的雨夜街道，橙黄色灯光映在紫色路面上" width="330"></a>
 
+<a href="https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/plotter-2/gpt-6.2-astra-max-576.webp" alt="绘图仪上的蓝色山景和右侧的分层清单" width="330"></a>
+<a href="https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/spirograph-studio/gpt-6.2-astra-max-576.webp" alt="Orbis 绘图盘上叠画的花纹，右侧可调齿数和墨色" width="330"></a>
+
 还可以看骑 BMX 的杂技狮子和用 SVG 绘制的肖像。[社区插画、动画与设计](COMMUNITY.zh-CN.md#插画动画与设计)
 
 还可以对照[两份鹈鹕骑车 SVG 动画](COMMUNITY.zh-CN.md#发布后案例)：在 Codex 中用同一提示词分别交给 Astra 和 Sol，两个版本都提供公开 HTML 源码与托管网页。
 
-社区新增了[带法线贴图光照的 SVG 角色](COMMUNITY.zh-CN.md#发布后案例)：作者用 Python 编写矢量图，再在 Godot 中制作骨架动画；同节还有 F-35B 飞行原型的录屏与混合流程说明。
+[社区作品集](COMMUNITY.zh-CN.md#发布后案例)还收录了两段循环 SVG 动画。Astra 画的仓鼠正在卧推葵花籽，Sol 画的章鱼用七条腕足弹琴，另一条踩踏板。
 
 ## 公开源码
 
@@ -144,6 +149,7 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | 果冻实验室 · 亚里 | 彩虹果冻玩具，提供戳、拉扯、切开、扎钉子和加热的操作。 | 作者称使用 Sol xhigh。[公开源码](https://github.com/Yari-tuber/gpt62-vs-opus55-tests/tree/main/02_彩虹果冻/gpt-6.2-sol) · [共同提示词、其他模型版本与方法](https://github.com/Yari-tuber/gpt62-vs-opus55-tests)。MIT 许可。作者使用订阅，按 API 单价折算成本，所列金额并非实际 API 账单。 |
 | 飞龙飞行模拟 · zhzh2001 | 一款可玩的 C++20 飞行与战斗游戏。项目混合使用 Claude、Codex 和 Hunyuan 3D；有日期的项目记录具体说明 Astra 6.2 在 Codex 中参与了生物骨架绑定与修复。 | 作者记录的混合流程。[项目与渲染片段](https://github.com/zhzh2001/dragon) · [Astra 模型生成记录](https://github.com/zhzh2001/dragon/blob/main/docs/MODEL_GENERATION.md)。仓库说明飞龙模型由 Hunyuan 3D 生成；Astra 负责部分骨架绑定和修复，并非整款游戏。 |
 | Serra do Lume · ViktorKav | 驾驶一辆车顶绑着梯子的 Fiat Uno。一个 HTML 文件通过 WebGPU 生成赛车和场景。 | Astra 6.2 Ultra，作者报告。11 月 17 日的测试与 Fable、Opus 版本使用同一提示词。作者记录了 19 轮画面审查和后续的浏览器兼容性修复，按 API 单价估算这次运行花费 371.02 美元。采用 PolyForm Noncommercial 1.0.0 许可。[试玩](https://viktorkav.com.br/apoio/uno-com-escada/astra/) · [源码与共同提示词](https://github.com/viktorkav/uno-com-escada) · [运行记录](https://github.com/viktorkav/uno-com-escada/blob/main/astra/PROCESSO.md) |
+| 溪畔林居 · Ma-Jt | 在单个 HTML 文件里浏览林间小屋、独木桥和茶亭。 | 混合流程，作者自述。作者根据留存的源码和修改记录还原了 [Sol 6.2 联网初版](https://github.com/Ma-Jt/creekside-cottage-online)。Astra 6.2 在初版基础上完善场景，内嵌 Three.js，做成了[离线版](https://github.com/Ma-Jt/creekside-cottage-offline)。 |
 
 <a href="https://github.com/zhzh2001/dragon"><img src="https://raw.githubusercontent.com/zhzh2001/dragon/main/docs/media/roster.jpg" alt="飞行模拟项目中的六种飞龙" width="640"></a>
 <a href="https://viktorkav.com.br/apoio/uno-com-escada/astra/"><img src="https://viktorkav.com.br/apoio/assets/uno-com-escada/astra-largada.webp" alt="Serra do Lume，一辆车顶绑着梯子的蓝色 Fiat Uno 停在维修区旁" width="350"></a>
@@ -161,6 +167,11 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | 两帧视频重建布景 | Astra 从两帧视频在 Blender 中重建房间，调整陈设与灯光，再将它做成可交互空间和虚拟摄像头背景。 | [OpenAI 11 月 17 日官方演示](https://www.youtube.com/watch?v=tKoDPOrLMX0)。仅有录屏，未找到公开体验地址或源码。 |
 | Eksen 地球模拟器 · Avenox | 旋转地球，探索季节、日照和延伸至 2100 年的三种排放情景。气候计算采用简化的教学模型。 | Sol 6.2 Medium，Ultra Fast · 作者报告的 11 月 18 日测试。[提示词、截图与说明](https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast) · [单文件 HTML 源码](https://github.com/avenoxai/astra-notlari/blob/main/testler/04-sol-ultrafast/sonuc/eksen-dunya-simulasyonu.html)。 |
 | ChemViz Studio · @DeryaTR_ | 一款 macOS 化学应用，可以导入分子并旋转查看三维构象。录屏中展示了丁烷的一种构象。 | Astra 6.2 · 作者报告。演示旁白使用 Higgsfield 制作。[作者原帖与录屏](https://x.com/DeryaTR_/status/2123140175807304163) |
+| 仓鼠闹钟（Astra） · KostiKoNeuro | 用半速观察这套八步机关，看一片吐司如何弹起、撞响铃铛，叫醒仓鼠 Pip。 | Astra 6.2 · 作者报告。[演示、提示词与测试记录](https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en) · [源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/2-goldberg) |
+| 仓鼠闹钟（Sol） · KostiKoNeuro | 同一提示词下，Sol 设计了九步机关。作者指出，骨牌还没倒下，红球就先滚了起来，但最后仍能敲响铃铛。 | Sol 6.2 · 作者报告。[演示、提示词与测试记录](https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en) · [源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/2-goldberg) |
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t2.jpg" alt="Astra 的八步机关，烤面包机和铃铛旁坐着仓鼠 Pip" width="330"></a>
+<a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t2.jpg" alt="Sol 的九步机关，画面中有斜坡、骨牌和滑轮" width="330"></a>
 
 <a href="https://github.com/avenoxai/astra-notlari/tree/main/testler/04-sol-ultrafast"><img src="https://raw.githubusercontent.com/avenoxai/astra-notlari/main/testler/04-sol-ultrafast/sonuc/dunya-simulasyonu-klip-son.jpg" alt="Eksen 地球、日照控制与教学气候情景" width="480"></a>
 
