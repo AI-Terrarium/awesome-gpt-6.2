@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-16</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-19</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-95 GPT-6.2 entries (50 Astra · 36 Sol · 9 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+111 GPT-6.2 entries (55 Astra · 46 Sol · 10 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -19,13 +19,13 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 | AA-3D Elo (Max) | **1,318 ± 31** | **1,259 ± 28** |
 | API input / output | **$8 / $40** | **$2 / $10** |
 
-AA-3D Elo comes from blind comparisons on the same brief (95% confidence intervals). Standard API rates are from OpenAI's November 17, 2026 launch, per million tokens; evaluation cost per task is linked separately below.
+[Artificial Analysis published these scores on November 17, 2026](https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol/). Judges chose between two anonymous builds of the same brief. The ranges show 95% confidence intervals. OpenAI’s launch prices are per million tokens. The live leaderboard and measured costs below cover AA-3D v2.
 
-[Try the same tasks](https://artificialanalysis.ai/3d/explorer) · [Leaderboard](https://artificialanalysis.ai/evaluations/aa-3d#aa-3d-leaderboard) · [Cost per task](https://artificialanalysis.ai/evaluations/aa-3d#cost) · [API pricing](https://openai.com/index/introducing-gpt-6-2-astra-sol/#pricing-and-availability)
+[Try the same tasks](https://artificialanalysis.ai/3d/explorer) · [Live leaderboard](https://artificialanalysis.ai/evaluations/aa-3d#aa-3d-leaderboard) · [Measured cost per task](https://artificialanalysis.ai/evaluations/aa-3d#cost) · [API pricing](https://openai.com/index/introducing-gpt-6-2-astra-sol/#pricing-and-availability)
 
 ## 3D · Astra 6.2
 
-Start with Forest Walks, or race through Meridian’s city circuit. Official entries link to playable builds; eight also have build notes. Community works include a source-available RPG and Perihelion, a pinball test, and a recorded streetball game.
+Explore Forest Walks or race through Meridian’s city circuit. The first eight projects link to official build notes. Further down, you can travel from the countryside into the city in a 3D version of the Qingming scroll.
 
 <table>
 <tr>
@@ -56,11 +56,15 @@ Start with Forest Walks, or race through Meridian’s city circuit. Official ent
 <td width="50%" valign="top"><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/"><img src="https://news.sulat.com/wp-content/uploads/2026/11/gpt-6-2-astra-one-shot-last-light-streetball-game.gif" alt="Last Light · 3-on-3 voxel streetball · Sulat" width="228"></a><br><b>Last Light streetball</b><br><sub>JP Caparas / Sulat · Astra 6.2, creator-reported</sub><br>Voxel 3-on-3 streetball on a dusk court, first to eleven. The link opens the creator’s recording.<br><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/">Creator recording and model notes</a></td>
 <td width="50%" valign="top"><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/card-poster.jpg" alt="Vesper: a river winds through a miniature mountain landscape in a brass frame" width="228"></a><br><b>Vesper: The River Engine</b><br><sub>@notjazii · Astra 6.2, creator-reported</sub><br>Draw a route to shape a 3D river landscape, follow a survey flight, or save a cartographic print.<br><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/">Live</a> · <a href="https://tests.jazii.dev/">Creator’s November 18 test and prompt</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/"><img src="https://raw.githubusercontent.com/gangtao/qingming-3d/cb072ce9ebbcfa6581d3a55fb269d69a535c49aa/gpt-6-2-astra/preview/bridge.jpg" alt="Boats and pedestrians at Rainbow Bridge in the 3D scroll" width="228"></a><br><b>Along the River During the Qingming Festival</b><br><sub>gangtao · Astra 6.2 · creator-reported</sub><br>Start at Rainbow Bridge. Click the miniature scroll to follow the river into town or head out to the countryside.<br><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/">Live</a> · <a href="https://github.com/gangtao/qingming-3d/tree/main/gpt-6-2-astra">Source</a> · <a href="https://github.com/gangtao/qingming-3d">Build notes</a></td>
+<td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638"><img src="https://blenderbench.realityreprojector.com/api/renders/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638/hero.png?width=640" alt="A flying robot carries a parcel over city rooftops" width="228"></a><br><b>Rooftop delivery</b><br><sub>BlenderBench · Astra 6.2 xhigh · creator-reported</sub><br>Orbit the delivery robot to see how a Blender scene produces a flat cartoon frame at sunset.<br><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638">Render and run log</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">Creator post</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
 
-These prelaunch works include creator recordings and a source-available Perihelion build. Model labels are creator-reported.
+The recordings and Perihelion build predate launch. The post-launch projects start with the timber-framed house. All model labels come from the creators.
 
 <table>
 <tr>
@@ -91,6 +95,14 @@ These prelaunch works include creator recordings and a source-available Periheli
 <td width="50%" valign="top"><a href="https://x.com/Thomas_jorgen/status/2119673965576655211"><img src="https://pbs.twimg.com/amplify_video_thumb/2119673512298487808/img/QIzbsMnZoa3KfSZh.jpg" alt="Space Pirate · @Thomas_jorgen" width="228"></a><br><b>Space Pirate</b><br><sub>@Thomas_jorgen</sub><br>A browser game prototype with a seamless universe, crews, trade, and resource management.<br>Sol via TesanaAI<br><a href="https://x.com/Thomas_jorgen/status/2119673965576655211">Creator recording</a></td>
 <td width="50%" valign="top"><a href="https://finiking.github.io/model-lab/play/perihelion-sol/"><img src="https://raw.githubusercontent.com/finiking/model-lab/71e379ca9c4f9c733d1b0b846d41aaf4ff68bbb8/play/perihelion-sol/cover.jpg" alt="Perihelion · Sol · Fini Yang" width="228"></a><br><b>近日点 · Perihelion</b><br><sub>Fini Yang · Sol, creator-reported prelaunch</sub><br>A cycling pelican loops upside down through an eclipse. Seek along the timeline or change cameras; model routing is unverified.<br><a href="https://finiking.github.io/model-lab/play/perihelion-sol/">Live</a> · <a href="https://github.com/finiking/model-lab/tree/main/demos/pelican-perihelion">Prompt, source, and model comparison</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610"><img src="https://blenderbench.realityreprojector.com/api/renders/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610/hero.png?width=640" alt="A tiled roof over a timber and stone façade" width="228"></a><br><b>Timber-framed house</b><br><sub>BlenderBench · Sol 6.2 xhigh · creator-reported</sub><br>Turn the model to inspect the roof tiles, timber framing and stonework that Sol built from concept art.<br><a href="https://blenderbench.realityreprojector.com/runs/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610">Render and run log</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">Creator post</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Ma-Jt/fernbend-cottage"><img src="https://raw.githubusercontent.com/Ma-Jt/fernbend-cottage/632427630c57933f840bd78d4feb1a7ada64de21/%E8%95%A8%E6%B9%BE%E5%B0%8F%E7%AD%91-%E5%AE%9E%E6%B5%8B%E9%A2%84%E8%A7%88.jpg" alt="Steep gable and round attic window beside a stream" width="228"></a><br><b>Fernbend Cottage</b><br><sub>Ma-Jt · Sol 6.2 · creator-reported</sub><br>Switch to the tea pavilion view and light the oil lamp independently of the cottage lights. The HTML works offline.<br><a href="https://github.com/Ma-Jt/fernbend-cottage">HTML source and preview</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>SKYDECK 747-8</b><br><sub>su600 · Sol 6.2 · creator-reported</sub><br>Frame a shot of a code-built 747-8, retract the landing gear or extend the flaps. Export a photo or the posed aircraft.<br><a href="https://747.su600.cn/studio/">Live</a> · <a href="https://github.com/su600/747-studio">Source</a></td>
+<td width="50%" valign="top"><b>A walk through Calahorra</b><br><sub>germago00 · Sol 6.2 · creator-reported</sub><br>Walk from city hall to Plaza del Raso. Open the street map to pick a building and compare the façades with local photographs.<br><a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/">Live</a> · <a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/fuentes.html">Photos and data</a> · <a href="https://github.com/germago00/plaza-del-raso-calahorra">Source</a></td>
+</tr>
 </table>
 
 Two more playable works have prelaunch claims, one attributed to Astra and one combining Sol and Fable. [The Snow Post and Childhood Rug Racer](COMMUNITY.md#playable)
@@ -117,6 +129,14 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | Motion Studies · Qi Chen | Sol 6.2 in GitHub Copilot · creator-reported | Four coded animations with playback controls. Scrub through a paper valley that folds and unfolds, or watch lantern reflections move across a rainy Canvas 2D street. [Interactive gallery and production credits](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
 | Plotter No. 2 · Shuryne | Astra 6.2 Max · creator-reported | Watch a blue pen shade a mountain range. The plotter tracks stroke count and pen travel for each layer. [Live](https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html) · [HTML source](https://github.com/Shuryne/html-toys/blob/main/public/works/plotter-2/gpt-6.2-astra-max.html) · [Model credit](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L250-L256) |
 | Spirograph Studio · Shuryne | Astra 6.2 Max · creator-reported | Change the gear tooth counts and pen position, then layer a second ink over the first rosette. [Live](https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html) · [HTML source](https://github.com/Shuryne/html-toys/blob/main/public/works/spirograph-studio/gpt-6.2-astra-max.html) · [Model credit](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L388-L394) |
+| Adventurer walk cycle (Astra) · geirsagberg | Astra 6.2 · creator-reported | Astra reuses the same body, limbs and backpack to build eight 32×32 frames. [Pixel data and code](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra) · [Shared brief](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
+| Adventurer walk cycle (Sol) · geirsagberg | Sol 6.2 · creator-reported | Sol draws each of six 32×32 frames as a full pixel grid using the same brief. [Pixel data and code](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol) · [Shared brief](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
+| ASCII Extruder · saeedghsh | Sol 6.2 · creator-reported | Give an SVG or PNG some depth, spin it in ASCII and scrub to any angle before saving a GIF. [Live](https://saeed.im/ascii_animator/) · [Source](https://github.com/saeedghsh/ascii_animator) |
+
+<a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/astra/walk.gif" alt="Astra’s green-hatted adventurer in eight frames" width="128"></a>
+<a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/sol/walk.gif" alt="Sol’s six-frame walk cycle with a yellow hat" width="128"></a>
+
+Both models wrote the pixel data directly. Astra’s adventurer wears green and Sol’s wears yellow.
 
 Ajiang dates the three renders November 11–12, before launch, and reports that no image model was used. These are the creator's output images:
 
@@ -169,6 +189,13 @@ In the [community gallery](COMMUNITY.md#after-launch), watch two looping SVGs by
 | ChemViz Studio · @DeryaTR_ | A macOS chemistry app that imports molecules and lets users rotate their 3D conformers. The recording shows a butane conformer. | Astra 6.2 · creator-reported. The creator used Higgsfield for the video narration. [Creator's post and recording](https://x.com/DeryaTR_/status/2123140175807304163) |
 | The Wake-Up Machine (Astra) · KostiKoNeuro | Follow eight stages at half speed to see how a slice of toast rings the bell that wakes Pip the hamster. | Astra 6.2 · creator-reported. [Demo, prompt and tests](https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en) · [Source](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/2-goldberg) |
 | The Wake-Up Machine (Sol) · KostiKoNeuro | The same brief produced a nine-stage machine. The creator reports that the red ball starts rolling before the dominoes fall, though the bell still rings. | Sol 6.2 · creator-reported. [Demo, prompt and tests](https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en) · [Source](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/2-goldberg) |
+| Viking shield phone stand (Astra) · DarthJML | Two feet hold the shield upright. The gap between them leaves room for a charging cable. | Astra 6.2 · creator-reported · [OpenSCAD](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad) · [Renders and STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
+| Viking shield phone stand (Sol) · DarthJML | Sol lays the shield flat and uses two raised fins to support the phone. | Sol 6.2 · creator-reported · [OpenSCAD](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad) · [Renders and STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
+
+<a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-astra-front.png" alt="Astra’s upright shield stand" width="270"></a>
+<a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-sol-front.png" alt="Sol’s phone stand with a flat shield base" width="270"></a>
+
+DarthJML checked both digital meshes. The comparison shows renders of the stands before any physical print tests.
 
 <a href="https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t2.jpg" alt="Astra’s eight-stage machine with a toaster and a bell beside Pip" width="330"></a>
 <a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t2.jpg" alt="Sol’s nine-stage machine with ramps, dominoes and a pulley" width="330"></a>

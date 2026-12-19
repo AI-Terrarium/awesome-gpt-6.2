@@ -2,7 +2,7 @@
 
 [← Awesome GPT-6.2](README.zh-CN.md) · [English](COMMUNITY.md) · **简体中文**
 
-大多数作品在 OpenAI 11 月 17 日正式发布前就已经公开，第一节收录发布后的案例，目录保留作者对模型的说法。凡是作者根据线索推测实际模型的条目，都标明路由不确定。标为录屏的链接可以看作品效果，在线链接可以打开原作。作者称为模拟的作品，在此按视觉演示收录。
+第一节收录 OpenAI 11 月 17 日正式发布后分享的作品，后续各节也包括发布前的案例。模型标注沿用作者的说法。凡是作者根据线索推测实际模型的条目，都标明路由不确定。标为录屏的链接可以看作品效果，在线链接可以打开原作。作者称为模拟的作品，在此按视觉演示收录。
 
 [发布后案例](#发布后案例) · [插画、动画与设计](#插画动画与设计) · [可交互作品](#可交互作品) · [3D 世界](#3d-世界与程序化场景) · [动态与模拟](#视觉模拟与动态效果) · [游戏与对比](#玩法与动画对照)
 
@@ -31,6 +31,13 @@
 | Orlo R1 矢量设计 · u/aintnoplanetx | Sol 6.2 High · 作者报告 | Sol 为一款虚构的便携录音机兼四轨磁带合成器绘制了可编辑的 SVG 产品页。作者给 Sol、Opus 5.5 和 Gemini 4 Neon 发了相同的任务，自述没有手动修改结果。[Sol 画布与回放](https://pimvizo.com/canvas/?c=c0933e3e796e1e22bb39de72b2b28406) · [作者提示词、录屏与对照](https://www.reddit.com/r/OpenAI/comments/1yimbzo/blind_design_test_gpt62_sol_vs_opus_55_vs_gemini/) |
 | 仓鼠卧推 · KostiKoNeuro | Astra 6.2 · 作者报告 | 仓鼠蹬着腿，眼镜往下滑，终于把一颗葵花籽举过头顶。SVG 动画每 7.6 秒循环一次。[动画与提示词](https://kostikoneuro.github.io/astra-6-2-solo/1-svg/?lang=en) · [SVG 源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/1-svg) |
 | 章鱼钢琴家 · KostiKoNeuro | Sol 6.2 · 作者报告 | 七条腕足弹琴，剩下一条踩延音踏板。整段 SVG 动画每八秒循环一次。[动画与提示词](https://kostikoneuro.github.io/gpt-6-2-sol-solo/1-svg/?lang=en) · [SVG 源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/1-svg) |
+| Amber Sound · DarthJML | Astra 6.2 · 作者报告 | 一艘红帆船在晨光中穿过挪威峡湾。Astra 用 Canvas 2D 绘制了这段动画。[在线演示](https://darthjml.github.io/viking-fjord-bench/scenes/gpt-6.2-astra.html) · [HTML 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/scenes/gpt-6.2-astra.html) · [生成记录](https://github.com/DarthJML/viking-fjord-bench) |
+| Iron Tide · DarthJML | Sol 6.2 · 作者报告 | 同样是长船穿越峡湾，Sol 用 WebGL 表现船桨划动和水中的山崖倒影。[在线演示](https://darthjml.github.io/viking-fjord-bench/scenes/gpt-6.2-sol.html) · [HTML 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/scenes/gpt-6.2-sol.html) · [生成记录](https://github.com/DarthJML/viking-fjord-bench) |
+| Alder Pass · calcutter | Sol 6.2 · 作者报告 | 在这款俯视角 Phaser 游戏里，拿铲子砸开木箱，借着火把的光搜寻补给，撑过五分钟。[试玩](https://calcutter.github.io/opg/sol-6.2/) · [源码](https://github.com/calcutter/opg/tree/main/sol%206.2) · [模型对照](https://github.com/calcutter/opg) |
+| 定格动画人偶 · u/Evgeniiyyy | Sol 6.2 High · 作者报告 | 人偶探出头，挥挥手，又眨了眨眼。Sol 参照一张图片在 Blender 中建模，用形态键控制眼睛，用蜡笔工具绘制特效。[录屏与制作过程](https://www.reddit.com/r/codex/comments/1xzr1gr/gpt_62_sol_high_stopmotion_animation_in_blender/) |
+| 六项 Blender MCP 实验 | 混合流程 · Hydrogen 写提示词，Astra 6.2 制作 · 作者报告 | 作者测试了阻尼对软泥回弹的影响，还试了给陀飞轮手表上弦，并通过分解视图查看零件。[作者测试记录](https://www.reddit.com/r/OpenAI/comments/1xzlivx/i_tested_gpt_62_astra_on_6_different_3d_builds/) |
+
+<a href="https://calcutter.github.io/opg/sol-6.2/"><img src="https://raw.githubusercontent.com/calcutter/opg/7c2e11d8dad6fc050f7ea036d1c3ce8cac212f52/sol%206.2/opg.png" alt="夜色中的 Alder Pass 村庄、火把和日出倒计时" width="400"></a>
 
 <a href="https://kostikoneuro.github.io/astra-6-2-solo/1-svg/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t1.jpg" alt="戴眼镜的仓鼠举起一颗条纹葵花籽" width="270"></a>
 <a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/1-svg/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t1.jpg" alt="一只微笑的章鱼在弹紫色三角钢琴" width="270"></a>

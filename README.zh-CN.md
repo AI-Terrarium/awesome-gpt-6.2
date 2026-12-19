@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-16</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-19</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-95 条 GPT-6.2 案例（Astra 50 · Sol 36 · 混合 9） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+111 条 GPT-6.2 案例（Astra 55 · Sol 46 · 混合 10） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -19,13 +19,13 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | AA-3D Elo（Max） | **1,318 ± 31** | **1,259 ± 28** |
 | API 输入／输出 | **$8 / $40** | **$2 / $10** |
 
-AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API 单价来自 OpenAI 2026 年 11 月 17 日的发布公告，按每百万 token 计费；评测中的每题成本另见下方链接。
+[Artificial Analysis 于 2026 年 11 月 17 日公布了这组分数](https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol/)。评审在两份匿名的同题作品中投票，表中列出 Elo 分数和 95% 置信区间。API 单价按发布时每百万 token 计。下方的实时排名和实测每题成本来自 AA-3D v2。
 
-[同题试玩](https://artificialanalysis.ai/3d/explorer) · [排名](https://artificialanalysis.ai/evaluations/aa-3d#aa-3d-leaderboard) · [每题成本](https://artificialanalysis.ai/evaluations/aa-3d#cost) · [API 定价](https://openai.com/index/introducing-gpt-6-2-astra-sol/#pricing-and-availability)
+[同题试玩](https://artificialanalysis.ai/3d/explorer) · [实时排名](https://artificialanalysis.ai/evaluations/aa-3d#aa-3d-leaderboard) · [实测每题成本](https://artificialanalysis.ai/evaluations/aa-3d#cost) · [API 定价](https://openai.com/index/introducing-gpt-6-2-astra-sol/#pricing-and-availability)
 
 ## 3D · Astra 6.2
 
-可以先试玩 Forest Walks，也可以在 Meridian 的城市赛道中竞速。官方作品均附在线入口，其中八款还有制作笔记。社区作品还包括有源码的 RPG 与《近日点》、弹珠台测试和街球录屏。
+可以先逛逛 Forest Walks，也可以在 Meridian 的城市赛道上跑一圈。前八件作品附有官方制作笔记。下方的社区作品中，还有一卷可以从郊野一路逛到城里的《清明上河图》。
 
 <table>
 <tr>
@@ -56,11 +56,15 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <td width="50%" valign="top"><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/"><img src="https://news.sulat.com/wp-content/uploads/2026/11/gpt-6-2-astra-one-shot-last-light-streetball-game.gif" alt="Last Light · 3-on-3 voxel streetball · Sulat" width="228"></a><br><b>Last Light 街球</b><br><sub>JP Caparas / Sulat · Astra 6.2，作者报告</sub><br>黄昏球场上的 3 对 3 体素街球，先得 11 分获胜。此处链接为作者录屏。<br><a href="https://news.sulat.com/2026/11/18/openai-gpt-6-2-astra-sol/">作者录屏与模型说明</a></td>
 <td width="50%" valign="top"><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/"><img src="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/card-poster.jpg" alt="Vesper：河流穿过黄铜框架中的微缩山地" width="228"></a><br><b>Vesper: The River Engine</b><br><sub>@notjazii · Astra 6.2，作者报告</sub><br>画一条路线，生成 3D 河流地景，再沿河飞行或保存制图作品。<br><a href="https://tests.jazii.dev/tests/gpt-6-2-astra-vesper/">体验</a> · <a href="https://tests.jazii.dev/">作者 11 月 18 日测试与提示词</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/"><img src="https://raw.githubusercontent.com/gangtao/qingming-3d/cb072ce9ebbcfa6581d3a55fb269d69a535c49aa/gpt-6-2-astra/preview/bridge.jpg" alt="三维长卷中的虹桥、行人和船只" width="228"></a><br><b>清明上河图</b><br><sub>gangtao · Astra 6.2 · 作者报告</sub><br>从虹桥出发，点击底部的长卷缩略图，沿汴河进城或去郊外。<br><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/">体验</a> · <a href="https://github.com/gangtao/qingming-3d/tree/main/gpt-6-2-astra">源码</a> · <a href="https://github.com/gangtao/qingming-3d">制作记录</a></td>
+<td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638"><img src="https://blenderbench.realityreprojector.com/api/renders/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638/hero.png?width=640" alt="机器人抱着包裹飞过屋顶" width="228"></a><br><b>屋顶快递</b><br><sub>BlenderBench · Astra 6.2 xhigh · 作者报告</sub><br>绕着送货机器人旋转视角，看看 Blender 场景如何呈现出夕阳下的二维卡通画面。<br><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638">渲染图与运行记录</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">作者原帖</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
 
-以下发布前作品包括作者录屏和有源码的《近日点》。模型标签来自作者。
+作者录屏和《近日点》来自发布前的测试。木构小楼及其后的作品均在发布后分享。模型标注来自创作者。
 
 <table>
 <tr>
@@ -91,6 +95,14 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 <td width="50%" valign="top"><a href="https://x.com/Thomas_jorgen/status/2119673965576655211"><img src="https://pbs.twimg.com/amplify_video_thumb/2119673512298487808/img/QIzbsMnZoa3KfSZh.jpg" alt="太空海盗 · @Thomas_jorgen" width="228"></a><br><b>太空海盗</b><br><sub>@Thomas_jorgen</sub><br>在连续的太空场景里招募船员、交易和管理资源。<br>通过 TesanaAI 使用 Sol<br><a href="https://x.com/Thomas_jorgen/status/2119673965576655211">录屏原帖</a></td>
 <td width="50%" valign="top"><a href="https://finiking.github.io/model-lab/play/perihelion-sol/"><img src="https://raw.githubusercontent.com/finiking/model-lab/71e379ca9c4f9c733d1b0b846d41aaf4ff68bbb8/play/perihelion-sol/cover.jpg" alt="Perihelion · Sol · Fini Yang" width="228"></a><br><b>近日点 · Perihelion</b><br><sub>Fini Yang · Sol，作者报告的发布前测试</sub><br>鹈鹕骑车冲上竖环，倒挂穿过日食。可拖动时间轴并切换机位；模型路由未核实。<br><a href="https://finiking.github.io/model-lab/play/perihelion-sol/">体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/demos/pelican-perihelion">提示词、源码与模型对照</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610"><img src="https://blenderbench.realityreprojector.com/api/renders/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610/hero.png?width=640" alt="瓦屋顶下的木梁和石墙" width="228"></a><br><b>木构小楼</b><br><sub>BlenderBench · Sol 6.2 xhigh · 作者报告</sub><br>旋转模型，近看 Sol 根据概念图搭出的屋瓦、木梁和石墙。<br><a href="https://blenderbench.realityreprojector.com/runs/concept-to-model__gpt-6.2-sol-think-xhigh__r1__20261118-052610">渲染图与运行记录</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">作者原帖</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Ma-Jt/fernbend-cottage"><img src="https://raw.githubusercontent.com/Ma-Jt/fernbend-cottage/632427630c57933f840bd78d4feb1a7ada64de21/%E8%95%A8%E6%B9%BE%E5%B0%8F%E7%AD%91-%E5%AE%9E%E6%B5%8B%E9%A2%84%E8%A7%88.jpg" alt="溪边小屋的高山墙与圆形阁楼窗" width="228"></a><br><b>蕨湾小筑</b><br><sub>Ma-Jt · Sol 6.2 · 作者报告</sub><br>切换到茶席视角，分别开关桌上的油灯和小屋灯光。单文件 HTML 可离线打开。<br><a href="https://github.com/Ma-Jt/fernbend-cottage">HTML 源码与预览</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>SKYDECK 747-8 航空摄影棚</b><br><sub>su600 · Sol 6.2 · 作者报告</sub><br>为代码生成的 747-8 选好拍摄角度，收起起落架或放下襟翼，再导出照片或当前姿态的飞机模型。<br><a href="https://747.su600.cn/studio/">体验</a> · <a href="https://github.com/su600/747-studio">源码</a></td>
+<td width="50%" valign="top"><b>漫步卡拉奥拉</b><br><sub>germago00 · Sol 6.2 · 作者报告</sub><br>从市政厅走到拉索广场。在地图上点选建筑，再翻看实景照片，对照沿街外墙的细节。<br><a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/">体验</a> · <a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/fuentes.html">照片与数据</a> · <a href="https://github.com/germago00/plaza-del-raso-calahorra">源码</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -117,6 +129,14 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | 动势图鉴 · Qi Chen | GitHub Copilot 中的 Sol 6.2 · 作者报告 | 四段可控制播放进度的代码动画。拖动时间轴，看纸艺山谷折叠、展开，或看 Canvas 2D 绘制的灯笼倒影掠过雨夜街道。[交互作品与制作说明](https://turbo998.github.io/generative-visual-lab/demos/gpt-62-motion/index.en.html) |
 | 2 号绘图仪 · Shuryne | Astra 6.2 Max · 作者报告 | 看蓝色圆珠笔一层层画出山峦。右侧清单记录每层的笔画数和笔尖移动距离。[在线体验](https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html) · [HTML 源码](https://github.com/Shuryne/html-toys/blob/main/public/works/plotter-2/gpt-6.2-astra-max.html) · [作者的模型记录](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L250-L256) |
 | 万花尺工作室 · Shuryne | Astra 6.2 Max · 作者报告 | 调整内外齿轮的齿数和笔孔位置，画出一圈花纹，再换种墨色叠画。[在线体验](https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html) · [HTML 源码](https://github.com/Shuryne/html-toys/blob/main/public/works/spirograph-studio/gpt-6.2-astra-max.html) · [作者的模型记录](https://github.com/Shuryne/html-toys/blob/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/assets/toys.js#L388-L394) |
+| 冒险者行走动画（Astra） · geirsagberg | Astra 6.2 · 作者报告 | Astra 把身体、四肢和背包拆成可复用的部件，拼出八帧 32×32 像素的行走动作。[像素数据与代码](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra) · [同题提示词](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
+| 冒险者行走动画（Sol） · geirsagberg | Sol 6.2 · 作者报告 | 同一份要求下，Sol 逐帧写出完整的 32×32 像素网格，六帧连成一个步态循环。[像素数据与代码](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol) · [同题提示词](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
+| ASCII Extruder · saeedghsh | Sol 6.2 · 作者报告 | 给 SVG 或 PNG 图案加上厚度，看它以字符画的形式旋转。可拖动滑块查看任意角度，或导出 GIF。[在线体验](https://saeed.im/ascii_animator/) · [源码](https://github.com/saeedghsh/ascii_animator) |
+
+<a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/astra/walk.gif" alt="Astra 的八帧绿帽冒险者" width="128"></a>
+<a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/sol/walk.gif" alt="Sol 的六帧黄帽冒险者" width="128"></a>
+
+两段动画都由模型直接编写像素数据。Astra 画的冒险者戴着绿帽子，Sol 画的戴着黄帽子。
 
 阿江将前三件作品的制作日期记为 11 月 11–12 日，早于正式发布，并称未调用图像模型。以下图片来自创作者的实际输出：
 
@@ -169,6 +189,13 @@ AA-3D Elo 来自同题作品的盲测偏好（95% 置信区间）。标准 API �
 | ChemViz Studio · @DeryaTR_ | 一款 macOS 化学应用，可以导入分子并旋转查看三维构象。录屏中展示了丁烷的一种构象。 | Astra 6.2 · 作者报告。演示旁白使用 Higgsfield 制作。[作者原帖与录屏](https://x.com/DeryaTR_/status/2123140175807304163) |
 | 仓鼠闹钟（Astra） · KostiKoNeuro | 用半速观察这套八步机关，看一片吐司如何弹起、撞响铃铛，叫醒仓鼠 Pip。 | Astra 6.2 · 作者报告。[演示、提示词与测试记录](https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en) · [源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/2-goldberg) |
 | 仓鼠闹钟（Sol） · KostiKoNeuro | 同一提示词下，Sol 设计了九步机关。作者指出，骨牌还没倒下，红球就先滚了起来，但最后仍能敲响铃铛。 | Sol 6.2 · 作者报告。[演示、提示词与测试记录](https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en) · [源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/2-goldberg) |
+| 维京盾牌手机架（Astra） · DarthJML | 两只支脚把盾牌竖起来，中间留出穿充电线的空隙。 | Astra 6.2 · 作者报告 · [OpenSCAD 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad) · [渲染图与 STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
+| 维京盾牌手机架（Sol） · DarthJML | Sol 把盾牌平放当底座，用两块竖起的支板托住手机。 | Sol 6.2 · 作者报告 · [OpenSCAD 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad) · [渲染图与 STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
+
+<a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-astra-front.png" alt="Astra 的立式盾牌手机架" width="270"></a>
+<a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-sol-front.png" alt="Sol 的平放式盾牌底座" width="270"></a>
+
+DarthJML 检查了两份模型的网格。上图为渲染效果，作者发布对照时还没有实际打印。
 
 <a href="https://kostikoneuro.github.io/astra-6-2-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t2.jpg" alt="Astra 的八步机关，烤面包机和铃铛旁坐着仓鼠 Pip" width="330"></a>
 <a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t2.jpg" alt="Sol 的九步机关，画面中有斜坡、骨牌和滑轮" width="330"></a>
