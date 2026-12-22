@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-19</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-22</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-111 GPT-6.2 entries (55 Astra · 46 Sol · 10 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+124 GPT-6.2 entries (59 Astra · 53 Sol · 12 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -60,6 +60,13 @@ Explore Forest Walks or race through Meridian’s city circuit. The first eight 
 <td width="50%" valign="top"><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/"><img src="https://raw.githubusercontent.com/gangtao/qingming-3d/cb072ce9ebbcfa6581d3a55fb269d69a535c49aa/gpt-6-2-astra/preview/bridge.jpg" alt="Boats and pedestrians at Rainbow Bridge in the 3D scroll" width="228"></a><br><b>Along the River During the Qingming Festival</b><br><sub>gangtao · Astra 6.2 · creator-reported</sub><br>Start at Rainbow Bridge. Click the miniature scroll to follow the river into town or head out to the countryside.<br><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/">Live</a> · <a href="https://github.com/gangtao/qingming-3d/tree/main/gpt-6-2-astra">Source</a> · <a href="https://github.com/gangtao/qingming-3d">Build notes</a></td>
 <td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638"><img src="https://blenderbench.realityreprojector.com/api/renders/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638/hero.png?width=640" alt="A flying robot carries a parcel over city rooftops" width="228"></a><br><b>Rooftop delivery</b><br><sub>BlenderBench · Astra 6.2 xhigh · creator-reported</sub><br>Orbit the delivery robot to see how a Blender scene produces a flat cartoon frame at sunset.<br><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638">Render and run log</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">Creator post</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://somora.ai/experiments/cerebro-build/runs/gpt-6.2-astra-max/index.html"><img src="https://raw.githubusercontent.com/thenaxon/somora-cerebro-build/994f63df1dc426a803b539fef7704e4fa4be9bea/runs/gpt-6.2-astra-max/media/poster.webp" alt="Cerebro server at the end of the assembly sequence" width="300"></a><br><b>Cerebro server assembly</b><br><sub>Somora · Astra 6.2 Max · creator-reported</sub><br>Drag to orbit the chassis as four GPUs slot into place. The live version adds synthesized sound to the assembly and first boot.<br><a href="https://somora.ai/experiments/cerebro-build/runs/gpt-6.2-astra-max/index.html">Live</a> · <a href="https://github.com/thenaxon/somora-cerebro-build/tree/main/runs/gpt-6.2-astra-max">Source and prompt</a></td>
+<td width="50%" valign="top"><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t5.jpg" alt="Hamsters beside a sunflower and a green wheel" width="300"></a><br><b>Sunflower Hollow</b><br><sub>KostiKoNeuro · Astra 6.2 · creator-reported</sub><br>Click a hamster to follow it around the cage. Its profile lists its parents and generation.<br><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en">Demo and notes</a> · <a href="https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/5-hamsters/game">Source</a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · creator-reported</sub><br>Watch sparks rise from a coal bed and mist twist into a funnel. Compare the wave and the floating crag with Sol’s take on the same four elements.<br><a href="https://4elements.dev/?model=astra-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -103,6 +110,13 @@ The recordings and Perihelion build predate launch. The post-launch projects sta
 <td width="50%" valign="top"><b>SKYDECK 747-8</b><br><sub>su600 · Sol 6.2 · creator-reported</sub><br>Frame a shot of a code-built 747-8, retract the landing gear or extend the flaps. Export a photo or the posed aircraft.<br><a href="https://747.su600.cn/studio/">Live</a> · <a href="https://github.com/su600/747-studio">Source</a></td>
 <td width="50%" valign="top"><b>A walk through Calahorra</b><br><sub>germago00 · Sol 6.2 · creator-reported</sub><br>Walk from city hall to Plaza del Raso. Open the street map to pick a building and compare the façades with local photographs.<br><a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/">Live</a> · <a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/fuentes.html">Photos and data</a> · <a href="https://github.com/germago00/plaza-del-raso-calahorra">Source</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/BIXXEZ/panelka-bench/tree/main/results/01_gpt_62_sol/renders"><img src="https://raw.githubusercontent.com/BIXXEZ/panelka-bench/fe77b73ecc84bcd44cfb5bc31c3a565635fa7342/results/01_gpt_62_sol/renders/01_hero_34_day.jpg" alt="Five-storey apartment block with enclosed balconies and trees" width="300"></a><br><b>Panelka courtyard</b><br><sub>BIXXEZ · Sol 6.2 · creator-reported</sub><br>Six Blender renders take you from a view across the courtyard to the individual balconies and entrance benches.<br><a href="https://github.com/BIXXEZ/panelka-bench/tree/main/results/01_gpt_62_sol/renders">Six views</a> · <a href="https://github.com/BIXXEZ/panelka-bench">Comparison</a></td>
+<td width="50%" valign="top"><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t5.jpg" alt="A hamster climbing beside a slide and a green wheel" width="300"></a><br><b>Burrowdays</b><br><sub>KostiKoNeuro · Sol 6.2 · creator-reported</sub><br>Follow a hamster down the slide, then speed up time to watch new generations appear in the colony journal.<br><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en">Demo and notes</a> · <a href="https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/5-hamsters/game">Source</a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · creator-reported</sub><br>Select a sculpture to zoom in on the crest of a wave or orbit a tornado. Sol used the same brief as Astra’s Elemental Atlas.<br><a href="https://4elements.dev/?model=sol-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+</tr>
 </table>
 
 Two more playable works have prelaunch claims, one attributed to Astra and one combining Sol and Fable. [The Snow Post and Childhood Rug Racer](COMMUNITY.md#playable)
@@ -132,6 +146,11 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | Adventurer walk cycle (Astra) · geirsagberg | Astra 6.2 · creator-reported | Astra reuses the same body, limbs and backpack to build eight 32×32 frames. [Pixel data and code](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra) · [Shared brief](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
 | Adventurer walk cycle (Sol) · geirsagberg | Sol 6.2 · creator-reported | Sol draws each of six 32×32 frames as a full pixel grid using the same brief. [Pixel data and code](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol) · [Shared brief](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
 | ASCII Extruder · saeedghsh | Sol 6.2 · creator-reported | Give an SVG or PNG some depth, spin it in ASCII and scrub to any angle before saving a GIF. [Live](https://saeed.im/ascii_animator/) · [Source](https://github.com/saeedghsh/ascii_animator) |
+| Visitors from the Future (阿阁 · 画外来物) · GENTEI30 | Sol 6.2 High · creator-reported | Pan across a blue-green landscape scroll to find ten objects from the future. Inspect a drone to follow it into the air. The scenery is drawn in Canvas. [Live](https://gentei30.github.io/ageyiwen-hd2d/) · [Prompt and source](https://github.com/GENTEI30/ageyiwen-hd2d) |
+| Anatomy of a Model · Typelin | Sol 6.2 · creator-reported | Switch between five reasoning settings in this Chinese-language self-portrait to compare scores and time per task. [Live](https://arena.typelin.me/works/gpt-6-2-sol/) · [Source](https://github.com/Typelin/typlin-arena/tree/main/works-src/gpt-6-2-sol) |
+
+<a href="https://gentei30.github.io/ageyiwen-hd2d/"><img src="https://raw.githubusercontent.com/GENTEI30/ageyiwen-hd2d/bde967473cfe0f3277472a71028ca6732f856dae/%E4%B8%BB%E8%A7%92%E5%9B%9B%E6%96%B9%E8%A1%8C%E8%B5%B0%E5%9B%BE.png" alt="Four-direction walking sprite sheet from the scroll game repository" width="145"></a>
+<a href="https://arena.typelin.me/works/gpt-6-2-sol/"><img src="https://raw.githubusercontent.com/Typelin/typlin-arena/05518b2295329ab9086144609ca959abc79f3a21/public/shots/mini/gpt-6-2-sol.webp" alt="The red aperture on the cover of Sol’s interactive self-portrait" width="320"></a>
 
 <a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/astra/walk.gif" alt="Astra’s green-hatted adventurer in eight frames" width="128"></a>
 <a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/sol/walk.gif" alt="Sol’s six-frame walk cycle with a yellow hat" width="128"></a>

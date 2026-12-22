@@ -36,6 +36,19 @@
 | Alder Pass · calcutter | Sol 6.2 · 作者报告 | 在这款俯视角 Phaser 游戏里，拿铲子砸开木箱，借着火把的光搜寻补给，撑过五分钟。[试玩](https://calcutter.github.io/opg/sol-6.2/) · [源码](https://github.com/calcutter/opg/tree/main/sol%206.2) · [模型对照](https://github.com/calcutter/opg) |
 | 定格动画人偶 · u/Evgeniiyyy | Sol 6.2 High · 作者报告 | 人偶探出头，挥挥手，又眨了眨眼。Sol 参照一张图片在 Blender 中建模，用形态键控制眼睛，用蜡笔工具绘制特效。[录屏与制作过程](https://www.reddit.com/r/codex/comments/1xzr1gr/gpt_62_sol_high_stopmotion_animation_in_blender/) |
 | 六项 Blender MCP 实验 | 混合流程 · Hydrogen 写提示词，Astra 6.2 制作 · 作者报告 | 作者测试了阻尼对软泥回弹的影响，还试了给陀飞轮手表上弦，并通过分解视图查看零件。[作者测试记录](https://www.reddit.com/r/OpenAI/comments/1xzlivx/i_tested_gpt_62_astra_on_6_different_3d_builds/) |
+| 机甲前线（Мехфронт） · suntehnik | Sol 6.2 · 作者自述 | 用文字指令改装机器人的装甲或武器，核对造价后再交给工厂生产。作者同时公开了初版和根据反馈修改后的版本。[在线体验](https://iron-ai-rts-model-bench.web.app/games/gpt-sol-codex/index.html) · [两版源码](https://github.com/suntehnik/iron-ai-rts-model-bench/tree/main/implementations/gpt-sol-codex) |
+| Spillway Run · KostiKoNeuro | Astra 6.2 · 作者自述 | 可以趁吊桥放下时一杆过桥，也可以沿水池边绕行。[球场与提示词](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/?lang=en) · [源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/4-minigolf/game) |
+| Tideline · KostiKoNeuro | Sol 6.2 · 作者自述 | 沿加速带瞄准，等水闸打开再推杆。打在关闭的闸门上，球会弹回来。[球场与提示词](https://kostikoneuro.github.io/gpt-6-2-sol-solo/4-minigolf/?lang=en) · [源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/4-minigolf/game) |
+| 任务栏浣熊 Pip · KostiKoNeuro | 混合流程 · Astra 6.2 + GPT Image · 作者自述 | 复制链接时，浣熊会举起望远镜，复制数字时则掏出算盘。九个姿势由 GPT Image 绘制。[作者演示](https://kostikoneuro.github.io/astra-6-2-solo/3-desktop-pet/?lang=en) · [C# 源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/3-desktop-pet/source) |
+| 任务栏狐狸 Pip · KostiKoNeuro | 混合流程 · Sol 6.2 + GPT Image · 作者自述 | 拎起小狐狸，抛向 Windows 桌面，它在半空和落地时会摆出不同的姿势。13 张精灵图由 GPT Image 绘制。[作者演示](https://kostikoneuro.github.io/gpt-6-2-sol-solo/3-desktop-pet/?lang=en) · [C# 源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/3-desktop-pet/source) |
+
+<a href="https://iron-ai-rts-model-bench.web.app/games/gpt-sol-codex/index.html"><img src="https://raw.githubusercontent.com/suntehnik/iron-ai-rts-model-bench/5bcd2037227cfc54598e2af085387e031c36fc19/public/previews/gpt-sol-codex.png" alt="《机甲前线》的工厂和机器人设计面板" width="410"></a>
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/my-hole.svg" alt="Spillway Run 球道图上的定时吊桥" width="320"></a>
+<a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/4-minigolf/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/4-minigolf/game/my-hole.svg" alt="Tideline 球道图上的栈桥与海堤" width="320"></a>
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/3-desktop-pet/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t3.jpg" alt="浣熊 Pip 的图鉴和剪贴板反应" width="320"></a>
+<a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/3-desktop-pet/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t3.jpg" alt="Windows 桌面上的狐狸 Pip" width="320"></a>
 
 <a href="https://calcutter.github.io/opg/sol-6.2/"><img src="https://raw.githubusercontent.com/calcutter/opg/7c2e11d8dad6fc050f7ea036d1c3ce8cac212f52/sol%206.2/opg.png" alt="夜色中的 Alder Pass 村庄、火把和日出倒计时" width="400"></a>
 

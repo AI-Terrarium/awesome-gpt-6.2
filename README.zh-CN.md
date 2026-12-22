@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-19</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-22</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-111 条 GPT-6.2 案例（Astra 55 · Sol 46 · 混合 10） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+124 条 GPT-6.2 案例（Astra 59 · Sol 53 · 混合 12） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -60,6 +60,13 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/"><img src="https://raw.githubusercontent.com/gangtao/qingming-3d/cb072ce9ebbcfa6581d3a55fb269d69a535c49aa/gpt-6-2-astra/preview/bridge.jpg" alt="三维长卷中的虹桥、行人和船只" width="228"></a><br><b>清明上河图</b><br><sub>gangtao · Astra 6.2 · 作者报告</sub><br>从虹桥出发，点击底部的长卷缩略图，沿汴河进城或去郊外。<br><a href="https://gangtao.github.io/qingming-3d/gpt-6-2-astra/">体验</a> · <a href="https://github.com/gangtao/qingming-3d/tree/main/gpt-6-2-astra">源码</a> · <a href="https://github.com/gangtao/qingming-3d">制作记录</a></td>
 <td width="50%" valign="top"><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638"><img src="https://blenderbench.realityreprojector.com/api/renders/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638/hero.png?width=640" alt="机器人抱着包裹飞过屋顶" width="228"></a><br><b>屋顶快递</b><br><sub>BlenderBench · Astra 6.2 xhigh · 作者报告</sub><br>绕着送货机器人旋转视角，看看 Blender 场景如何呈现出夕阳下的二维卡通画面。<br><a href="https://blenderbench.realityreprojector.com/runs/toon-frame__gpt-6.2-astra-think-xhigh__r1__20261118-120638">渲染图与运行记录</a> · <a href="https://www.reddit.com/r/OpenAI/comments/1xzoup6/my_personal_project_blender_bench_gpt_62_astra/">作者原帖</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://somora.ai/experiments/cerebro-build/runs/gpt-6.2-astra-max/index.html"><img src="https://raw.githubusercontent.com/thenaxon/somora-cerebro-build/994f63df1dc426a803b539fef7704e4fa4be9bea/runs/gpt-6.2-astra-max/media/poster.webp" alt="装配完成的 Cerebro 服务器" width="300"></a><br><b>Cerebro 服务器装配</b><br><sub>Somora · Astra 6.2 Max · 作者自述</sub><br>拖动镜头，从不同角度看四块显卡装进机箱。在线版还为装配和首次开机配了合成音效。<br><a href="https://somora.ai/experiments/cerebro-build/runs/gpt-6.2-astra-max/index.html">在线体验</a> · <a href="https://github.com/thenaxon/somora-cerebro-build/tree/main/runs/gpt-6.2-astra-max">源码与提示词</a></td>
+<td width="50%" valign="top"><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t5.jpg" alt="向日葵和绿色跑轮旁的仓鼠" width="300"></a><br><b>Sunflower Hollow</b><br><sub>KostiKoNeuro · Astra 6.2 · 作者自述</sub><br>选中一只仓鼠，镜头就会跟着它在笼子里转。资料卡会显示它的父母，以及它是家族中的第几代。<br><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en">演示与记录</a> · <a href="https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/5-hamsters/game">源码</a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · 作者自述</sub><br>炭火上飘起火星，雾气卷成漏斗。还可以对照 Sol 的版本，看两者怎样表现海浪和岩石。<br><a href="https://4elements.dev/?model=astra-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -103,6 +110,13 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><b>SKYDECK 747-8 航空摄影棚</b><br><sub>su600 · Sol 6.2 · 作者报告</sub><br>为代码生成的 747-8 选好拍摄角度，收起起落架或放下襟翼，再导出照片或当前姿态的飞机模型。<br><a href="https://747.su600.cn/studio/">体验</a> · <a href="https://github.com/su600/747-studio">源码</a></td>
 <td width="50%" valign="top"><b>漫步卡拉奥拉</b><br><sub>germago00 · Sol 6.2 · 作者报告</sub><br>从市政厅走到拉索广场。在地图上点选建筑，再翻看实景照片，对照沿街外墙的细节。<br><a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/">体验</a> · <a href="https://germago00.github.io/plaza-del-raso-calahorra/sol62/fuentes.html">照片与数据</a> · <a href="https://github.com/germago00/plaza-del-raso-calahorra">源码</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/BIXXEZ/panelka-bench/tree/main/results/01_gpt_62_sol/renders"><img src="https://raw.githubusercontent.com/BIXXEZ/panelka-bench/fe77b73ecc84bcd44cfb5bc31c3a565635fa7342/results/01_gpt_62_sol/renders/01_hero_34_day.jpg" alt="树木掩映下的五层住宅楼和封闭式阳台" width="300"></a><br><b>预制板住宅小区</b><br><sub>BIXXEZ · Sol 6.2 · 作者自述</sub><br>六张 Blender 渲染图，既能看清院落全貌，也能近看阳台和楼门前的长椅。<br><a href="https://github.com/BIXXEZ/panelka-bench/tree/main/results/01_gpt_62_sol/renders">六个视角</a> · <a href="https://github.com/BIXXEZ/panelka-bench">同题对照</a></td>
+<td width="50%" valign="top"><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t5.jpg" alt="仓鼠在滑梯和绿色跑轮旁攀爬" width="300"></a><br><b>Burrowdays</b><br><sub>KostiKoNeuro · Sol 6.2 · 作者自述</sub><br>看仓鼠趴在滑梯上滑下来，再加快时间，翻看日志里的新生记录。<br><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en">演示与记录</a> · <a href="https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/5-hamsters/game">源码</a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · 作者自述</sub><br>点选雕塑，近看浪尖，或绕着龙卷风转一圈。题目与 Astra 的 Elemental Atlas 相同。<br><a href="https://4elements.dev/?model=sol-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -132,6 +146,11 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 冒险者行走动画（Astra） · geirsagberg | Astra 6.2 · 作者报告 | Astra 把身体、四肢和背包拆成可复用的部件，拼出八帧 32×32 像素的行走动作。[像素数据与代码](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra) · [同题提示词](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
 | 冒险者行走动画（Sol） · geirsagberg | Sol 6.2 · 作者报告 | 同一份要求下，Sol 逐帧写出完整的 32×32 像素网格，六帧连成一个步态循环。[像素数据与代码](https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol) · [同题提示词](https://github.com/geirsagberg/pixel-sprite-model-comparison) |
 | ASCII Extruder · saeedghsh | Sol 6.2 · 作者报告 | 给 SVG 或 PNG 图案加上厚度，看它以字符画的形式旋转。可拖动滑块查看任意角度，或导出 GIF。[在线体验](https://saeed.im/ascii_animator/) · [源码](https://github.com/saeedghsh/ascii_animator) |
+| 阿阁 · 画外来物 · GENTEI30 | Sol 6.2 High · 作者自述 | 在 Canvas 绘制的青绿山水长卷里寻找十件未来器物。走近后点击无人机，镜头就会跟着它升空。[在线体验](https://gentei30.github.io/ageyiwen-hd2d/) · [提示词与源码](https://github.com/GENTEI30/ageyiwen-hd2d) |
+| 一个模型的剖面 · Typelin | Sol 6.2 · 作者自述 | 这份模型自画像使用繁体中文。切换五档推理强度，就能对照每一档的得分和每题用时。[在线体验](https://arena.typelin.me/works/gpt-6-2-sol/) · [源码](https://github.com/Typelin/typlin-arena/tree/main/works-src/gpt-6-2-sol) |
+
+<a href="https://gentei30.github.io/ageyiwen-hd2d/"><img src="https://raw.githubusercontent.com/GENTEI30/ageyiwen-hd2d/bde967473cfe0f3277472a71028ca6732f856dae/%E4%B8%BB%E8%A7%92%E5%9B%9B%E6%96%B9%E8%A1%8C%E8%B5%B0%E5%9B%BE.png" alt="《阿阁 · 画外来物》仓库中的主角四向行走图" width="145"></a>
+<a href="https://arena.typelin.me/works/gpt-6-2-sol/"><img src="https://raw.githubusercontent.com/Typelin/typlin-arena/05518b2295329ab9086144609ca959abc79f3a21/public/shots/mini/gpt-6-2-sol.webp" alt="Sol 交互自画像封面上的红色光圈" width="320"></a>
 
 <a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/astra"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/astra/walk.gif" alt="Astra 的八帧绿帽冒险者" width="128"></a>
 <a href="https://github.com/geirsagberg/pixel-sprite-model-comparison/tree/main/sol"><img src="https://raw.githubusercontent.com/geirsagberg/pixel-sprite-model-comparison/d37fb23bee75c056168b85aa7f134b242be01003/sol/walk.gif" alt="Sol 的六帧黄帽冒险者" width="128"></a>
