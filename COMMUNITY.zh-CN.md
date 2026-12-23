@@ -4,7 +4,7 @@
 
 第一节收录 OpenAI 11 月 17 日正式发布后分享的作品，后续各节也包括发布前的案例。模型标注沿用作者的说法。凡是作者根据线索推测实际模型的条目，都标明路由不确定。标为录屏的链接可以看作品效果，在线链接可以打开原作。作者称为模拟的作品，在此按视觉演示收录。
 
-[发布后案例](#发布后案例) · [插画、动画与设计](#插画动画与设计) · [可交互作品](#可交互作品) · [3D 世界](#3d-世界与程序化场景) · [动态与模拟](#视觉模拟与动态效果) · [游戏与对比](#玩法与动画对照)
+[发布后案例](#发布后案例) · [Oneshot Visuals](#oneshot-visuals) · [插画、动画与设计](#插画动画与设计) · [可交互作品](#可交互作品) · [3D 世界](#3d-世界与程序化场景) · [动态与模拟](#视觉模拟与动态效果) · [游戏与对比](#玩法与动画对照)
 
 ## 发布后案例
 
@@ -41,6 +41,21 @@
 | Tideline · KostiKoNeuro | Sol 6.2 · 作者自述 | 沿加速带瞄准，等水闸打开再推杆。打在关闭的闸门上，球会弹回来。[球场与提示词](https://kostikoneuro.github.io/gpt-6-2-sol-solo/4-minigolf/?lang=en) · [源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/4-minigolf/game) |
 | 任务栏浣熊 Pip · KostiKoNeuro | 混合流程 · Astra 6.2 + GPT Image · 作者自述 | 复制链接时，浣熊会举起望远镜，复制数字时则掏出算盘。九个姿势由 GPT Image 绘制。[作者演示](https://kostikoneuro.github.io/astra-6-2-solo/3-desktop-pet/?lang=en) · [C# 源码](https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/3-desktop-pet/source) |
 | 任务栏狐狸 Pip · KostiKoNeuro | 混合流程 · Sol 6.2 + GPT Image · 作者自述 | 拎起小狐狸，抛向 Windows 桌面，它在半空和落地时会摆出不同的姿势。13 张精灵图由 GPT Image 绘制。[作者演示](https://kostikoneuro.github.io/gpt-6-2-sol-solo/3-desktop-pet/?lang=en) · [C# 源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/3-desktop-pet/source) |
+| KeyMo · YouWhee | Sol 6.2 · 作者自述 | 把快捷键和鼠标操作画成教程插图。用加号表示同时按下，用箭头表示下一步，再导出 PNG 或 SVG。 [示例](https://github.com/YouWhee/KeyMo) · [单文件源码](https://github.com/YouWhee/KeyMo/blob/main/KeyMo.html) |
+| REALMFORGE II — WORLD · shioa2006-game | Astra 6.2 · 作者自述 | 派商队运去工具，换回木材建设城镇。在这款日文策略游戏里，你要靠五地之间的贸易建起一座大桥。 [在线体验](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game24) |
+| Nachtlinie (Astra) · lukasjarmara | Astra 6.2 · 作者自述 | 这款订票原型以夜车驶过高架桥的插画开场。下方可以按日期比较从慕尼黑到的里雅斯特的票价。 [在线体验](https://lukasjarmara.github.io/ai-design-comparisons/sites/nachtlinie/r2-astra62/) · [源码](https://github.com/lukasjarmara/ai-design-comparisons/tree/main/sites/nachtlinie/r2-astra62) · [题目与模型](https://github.com/lukasjarmara/ai-design-comparisons) |
+| Nachtlinie (Sol) · lukasjarmara | Sol 6.2 · 作者自述 | 在 Sol 的订票原型里沿地图查看路线，挑选铺位，再生成一张模拟乘车凭证。 [在线体验](https://lukasjarmara.github.io/ai-design-comparisons/sites/nachtlinie/r2-sol62/) · [源码](https://github.com/lukasjarmara/ai-design-comparisons/tree/main/sites/nachtlinie/r2-sol62) · [题目与模型](https://github.com/lukasjarmara/ai-design-comparisons) |
+| Dice Tower · dilemma017 | Astra 6.2 · 作者自述 | 第三次投掷时，三颗骰子都要掷出六点。对比 Astra 和 Opus 5.5 如何处理落定前的最后一跳。图中 Astra 费用由作者根据不完整的用量记录估算。 [提示词与离线版本](https://github.com/dilemma017/ai-demos/tree/main/demos/dice-tower) |
+| 喷气发动机剖视动画 · u/TripZealousideal9158 | Sol 6.2 High · 作者自述 | 这段 15 秒的 Three.js 录屏对比了 Sol 和 Opus 5.5。作者指出，Sol 画出了更细致的压气机，但热成像叠层变成了彩色矩形。 [录屏与生成设置](https://www.reddit.com/r/codex/comments/1xzifyd/codex_cli_gpt62_sol_vs_claude_opus_55_same_prompt/) |
+| 竞技场射击游戏对照 · u/malloc_sizeof_char | Astra 6.2 · 作者自述 | 同一条提示词没有指定美术风格。GPT-6 Astra 用了霓虹灯光，GPT-6.2 Astra 把战场放在晴空下的沙色围墙之间。 [分屏录屏](https://www.reddit.com/r/codex/comments/1y15mpk/lowbudget_gaming_gpt6_astra_vs_gpt62_astra/) |
+
+<a href="https://github.com/YouWhee/KeyMo"><img src="https://github.com/user-attachments/assets/b1914746-1b86-4fbe-8c42-5e11cf5f34b6" alt="KeyMo 键鼠操作图编辑器" width="390"></a>
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html"><img src="https://raw.githubusercontent.com/shioa2006-game/ONE_PROMPT_WORLDS/77d891d2680e5c8519f89954dde7191ad0092d37/game24/tools/playthrough.webp" alt="Realmforge 的三幅游戏画面" width="140"></a>
+
+<a href="https://lukasjarmara.github.io/ai-design-comparisons/sites/nachtlinie/r2-astra62/"><img src="https://raw.githubusercontent.com/lukasjarmara/ai-design-comparisons/01a804418a3c99a839facf0c137287b33159510f/thumbs/nachtlinie/r2-astra62.webp" alt="Nachtlinie 订票页 · Astra" width="310"></a>
+<a href="https://lukasjarmara.github.io/ai-design-comparisons/sites/nachtlinie/r2-sol62/"><img src="https://raw.githubusercontent.com/lukasjarmara/ai-design-comparisons/01a804418a3c99a839facf0c137287b33159510f/thumbs/nachtlinie/r2-sol62.webp" alt="Nachtlinie 订票页 · Sol" width="310"></a>
+
+<a href="https://github.com/dilemma017/ai-demos/tree/main/demos/dice-tower"><img src="https://raw.githubusercontent.com/dilemma017/ai-demos/ec5dc009372548b57803e1cd91d88aefa5051632/demos/dice-tower/preview.jpg" alt="三颗骰子都掷出六点，左为 Opus，右为 Astra" width="295"></a>
 
 <a href="https://iron-ai-rts-model-bench.web.app/games/gpt-sol-codex/index.html"><img src="https://raw.githubusercontent.com/suntehnik/iron-ai-rts-model-bench/5bcd2037227cfc54598e2af085387e031c36fc19/public/previews/gpt-sol-codex.png" alt="《机甲前线》的工厂和机器人设计面板" width="410"></a>
 
@@ -66,6 +81,37 @@
 <a href="https://www.reddit.com/r/TopologyAI/comments/1y5ihd4/i_directed_a_blender_short_with_gpt_astra_62/"><img src="https://external-preview.redd.it/i-directed-a-blender-short-with-gpt-astra-6-2-v0-MDF5amd2b25udN?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=288bab1de7e3f5aafba85076761d4038a02772f7&amp;width=640" alt="作者海报：博物馆展厅中显现的恐龙骨架" width="480"></a>
 
 <a href="https://www.buseybench.com/runs/run-gpt-6-2-sol-openrouter-1794944837949-i6npp"><img src="https://khrpvcypgryhnhkojtze.supabase.co/storage/v1/object/public/artifacts-public/runs/run-gpt-6-2-sol-openrouter-1794944837949-i6npp/artifact-run-gpt-6-2-sol-openrouter-1794944837949-i6npp-thumb.png?v=87d9589f26" alt="BuseyBench 的 Sol SVG 肖像渲染预览：金发、蓝眼睛与露齿笑容" width="240"></a>
+
+## Oneshot Visuals
+
+JamesTsetsekas 在 Codex 中让 Astra 6.2 和 Sol 6.2 各做同样的六道题，推理强度都设为 High。每张卡片都附有对应的运行记录和源码。[作者说明](https://github.com/JamesTsetsekas/oneshot-visuals)介绍了 11 月 19 日开始的这组测试和预览图的截取方法。
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P1-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P1-astra62/2026-11-19T08-37-58-732Z-69292/poster.png" alt="暮色温室 · Astra" width="300"></a><br><b>暮色温室</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>越过柑橘树，看灯光怎样映在池塘里。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P1-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P1/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P1-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P1-sol62/2026-11-19T08-38-24-516Z-69292/poster.png" alt="暮色温室 · Sol" width="300"></a><br><b>暮色温室</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>沿着睡莲池边的地砖看枝叶投下的影子。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P1-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P1/sol62">源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P2-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P2-astra62/2026-11-19T08-20-04-783Z-49544/poster.png" alt="Kestrel 手压泵 · Astra" width="300"></a><br><b>Kestrel 手压泵</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>把爆炸图里的零件和活塞剖面一一对上。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P2-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P2/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P2-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P2-sol62/2026-11-19T08-38-25-630Z-69292/poster.png" alt="Kestrel 手压泵 · Sol" width="300"></a><br><b>Kestrel 手压泵</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>对照手柄上抬和下压时两个阀门的位置。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P2-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P2/sol62">源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P3-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P3-astra62/2026-11-19T08-20-07-682Z-49544/poster.png" alt="直线连杆机构 · Astra" width="300"></a><br><b>直线连杆机构</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>曲柄来回摆动，带着滑块沿两条导轨往复运动。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P3-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P3/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P3-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P3-sol62/2026-11-19T08-38-26-242Z-69292/poster.png" alt="直线连杆机构 · Sol" width="300"></a><br><b>直线连杆机构</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>以网格为参照，看长臂末端怎样走出一条直线。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P3-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P3/sol62">源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P4-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P4-astra62/2026-11-19T08-38-03-971Z-69292/frame-6.png" alt="末班渡轮 · Astra" width="300"></a><br><b>末班渡轮</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>跳板放下时，码头的灯亮了，水面也多了一道倒影。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P4-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P4/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P4-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P4-sol62/2026-11-19T08-38-36-103Z-69292/frame-6.png" alt="末班渡轮 · Sol" width="300"></a><br><b>末班渡轮</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>唯一的乘客走上码头，渡轮随即倒退着驶回海湾。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P4-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P4/sol62">源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P5-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P5-astra62/2026-11-19T08-19-31-667Z-57240/poster.png" alt="晴夜统计表 · Astra" width="300"></a><br><b>晴夜统计表</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>选中两个单元格，就能比较不同月份或观测点的晴夜数。八个观测点用的都是模拟数据。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P5-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P5/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P5-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P5-sol62/2026-11-19T06-50-06-047Z-67712/poster.png" alt="晴夜统计表 · Sol" width="300"></a><br><b>晴夜统计表</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>切换到偏差视图，再按夜空亮度筛选同一组模拟数据。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P5-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P5/sol62">源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P6-astra62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P6-astra62/2026-11-19T08-20-37-323Z-49544/poster.png" alt="耦合摆 · Astra" width="300"></a><br><b>耦合摆</b><br><sub>JamesTsetsekas · Astra 6.2 High · 作者自述</sub><br>拉开 25 个摆中的一个再松手。调节阻尼，观察波能传多远。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P6-astra62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P6/astra62">源码</a></td>
+<td width="50%" valign="top"><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P6-sol62"><img src="https://raw.githubusercontent.com/JamesTsetsekas/oneshot-visuals/eeb2121be6751b647ec59ad84f1d96c032844f39/captures/VIS-P6-sol62/2026-11-19T08-20-40-778Z-49544/poster.png" alt="耦合摆 · Sol" width="300"></a><br><b>耦合摆</b><br><sub>JamesTsetsekas · Sol 6.2 High · 作者自述</sub><br>在自由端和固定端之间切换，看波怎样沿着摆列反射回来。<br><a href="https://jamestsetsekas.github.io/oneshot-visuals/#/run/VIS-P6-sol62">作品与题目</a> · <a href="https://github.com/JamesTsetsekas/oneshot-visuals/tree/main/builds/VIS-P6/sol62">源码</a></td>
+</tr>
+</table>
 
 ## 插画、动画与设计
 

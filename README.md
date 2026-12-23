@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-22</sub>
+<sub>English · <a href="README.zh-CN.md">简体中文</a> · Last Updated 2026-12-23</sub>
 
 [**Terrarium on GitHub**](https://github.com/AI-Terrarium/terrarium) · [Browse the gallery](https://terraium.ai/) · [Source archive](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ Explore 3D work built with GPT-6.2, compare models on the same brief, and find c
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium catalog of 3D games and interactive worlds" width="768"></a>
 
-124 GPT-6.2 entries (59 Astra · 53 Sol · 12 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
+152 GPT-6.2 entries (73 Astra · 65 Sol · 14 mixed) · [All Astra 3D](#3d--astra-62) · [Creative coding](#creative-coding) · [Science and engineering](#science-and-engineering) · [Community gallery](COMMUNITY.md)
 
 ## Model performance
 
@@ -65,7 +65,12 @@ Explore Forest Walks or race through Meridian’s city circuit. The first eight 
 <td width="50%" valign="top"><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t5.jpg" alt="Hamsters beside a sunflower and a green wheel" width="300"></a><br><b>Sunflower Hollow</b><br><sub>KostiKoNeuro · Astra 6.2 · creator-reported</sub><br>Click a hamster to follow it around the cage. Its profile lists its parents and generation.<br><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en">Demo and notes</a> · <a href="https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/5-hamsters/game">Source</a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · creator-reported</sub><br>Watch sparks rise from a coal bed and mist twist into a funnel. Compare the wave and the floating crag with Sol’s take on the same four elements.<br><a href="https://4elements.dev/?model=astra-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+<td width="50%" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · creator-reported</sub><br>Watch sparks rise from a coal bed and mist twist into a funnel. Compare the wave and the floating crag with Sol’s take on the same four elements.<br><a href="https://4elements.dev/?model=astra-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cathedral-benchmarks/builds/gpt-6.2-astra/"><img src="https://raw.githubusercontent.com/RyanBowie/cathedral-benchmarks/9c104b484696b4f0bf91ce32d6ac882ec36bce78/assets/gpt-6.2-astra.jpg" alt="Cathedral towers and map markers beside the Rhine" width="300"></a><br><b>Cologne Cathedral Explorer</b><br><sub>RyanBowie · Astra 6.2 Max · creator-reported</sub><br>Switch floors to find the crypt and bell chamber. Inside the nave, compare the stained glass by day and by night.<br><a href="https://ryanbowie.github.io/cathedral-benchmarks/builds/gpt-6.2-astra/">Live</a> · <a href="https://github.com/RyanBowie/cathedral-benchmarks/blob/main/reports/gpt-6.2-astra/BUILD-LOG.md">Build log</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-astra.jpg" alt="Bramble, a tabby on a round plinth" width="300"></a><br><b>Bramble</b><br><sub>RyanBowie · Astra 6.2 · creator-reported</sub><br>Offer the tabby a feather to follow, then pet him for a slow blink.<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/">Live</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-astra">Source</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">Shared prompt</a></td>
+<td width="50%" valign="top"><a href="https://racing-gpt-6.2-astra.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/verification/s1-reta-orla.png" alt="Red sports car on the waterfront straight" width="300"></a><br><b>Costa Dourada</b><br><sub>bielxdh3 · Astra 6.2 · creator-reported</sub><br>Choose a car and race five rivals along the Santa Lume waterfront, through the village and into the woods.<br><a href="https://racing-gpt-6.2-astra.biel.dev.br/">Live</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1">Source and build notes</a></td>
 </tr>
 </table>
 
@@ -115,7 +120,12 @@ The recordings and Perihelion build predate launch. The post-launch projects sta
 <td width="50%" valign="top"><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t5.jpg" alt="A hamster climbing beside a slide and a green wheel" width="300"></a><br><b>Burrowdays</b><br><sub>KostiKoNeuro · Sol 6.2 · creator-reported</sub><br>Follow a hamster down the slide, then speed up time to watch new generations appear in the colony journal.<br><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en">Demo and notes</a> · <a href="https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/5-hamsters/game">Source</a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · creator-reported</sub><br>Select a sculpture to zoom in on the crest of a wave or orbit a tornado. Sol used the same brief as Astra’s Elemental Atlas.<br><a href="https://4elements.dev/?model=sol-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+<td width="50%" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · creator-reported</sub><br>Select a sculpture to zoom in on the crest of a wave or orbit a tornado. Sol used the same brief as Astra’s Elemental Atlas.<br><a href="https://4elements.dev/?model=sol-6.2-ultra">Live</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">Source</a> · <a href="https://github.com/TheOrcDev/4elements">Comparison</a></td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/dilemma017/ai-demos/main/demos/checkmate-in-30-seconds/comparison.mp4"><img src="https://raw.githubusercontent.com/dilemma017/ai-demos/ec5dc009372548b57803e1cd91d88aefa5051632/demos/checkmate-in-30-seconds/preview.jpg" alt="Sol’s overhead chessboard above Sonnet’s low camera angle" width="174"></a><br><b>Checkmate in 30 Seconds</b><br><sub>dilemma017 · Sol 6.2 · creator-reported</sub><br>Watch Morphy’s Opera Game on two Blender boards. Sol animated the top board and Sonnet 5.5 the bottom one. The creator estimated Sol’s cost from a partial token log.<br><a href="https://raw.githubusercontent.com/dilemma017/ai-demos/main/demos/checkmate-in-30-seconds/comparison.mp4">Comparison video</a> · <a href="https://github.com/dilemma017/ai-demos/tree/main/demos/checkmate-in-30-seconds">Prompt and source</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-sol.jpg" alt="Miso, Sol’s ginger cat" width="300"></a><br><b>Miso</b><br><sub>RyanBowie · Sol 6.2 · creator-reported</sub><br>Send the ginger cat a slow blink or move a feather around to see where he looks.<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/">Live</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-sol">Source</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">Shared prompt</a></td>
+<td width="50%" valign="top"><a href="https://racing-gpt-6.2-sol.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/verification/s1-reta-orla.png" alt="Red sports car on the waterfront straight" width="300"></a><br><b>Corsa di Vetra</b><br><sub>bielxdh3 · Sol 6.2 · creator-reported</sub><br>Race the Cala di Vetra circuit at sunset or after dark. The course takes you from the waterfront up to the cliffs.<br><a href="https://racing-gpt-6.2-sol.biel.dev.br/">Live</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-6.2-sol-v3.5">Source and build notes</a></td>
 </tr>
 </table>
 
@@ -148,6 +158,12 @@ Two more playable works have prelaunch claims, one attributed to Astra and one c
 | ASCII Extruder · saeedghsh | Sol 6.2 · creator-reported | Give an SVG or PNG some depth, spin it in ASCII and scrub to any angle before saving a GIF. [Live](https://saeed.im/ascii_animator/) · [Source](https://github.com/saeedghsh/ascii_animator) |
 | Visitors from the Future (阿阁 · 画外来物) · GENTEI30 | Sol 6.2 High · creator-reported | Pan across a blue-green landscape scroll to find ten objects from the future. Inspect a drone to follow it into the air. The scenery is drawn in Canvas. [Live](https://gentei30.github.io/ageyiwen-hd2d/) · [Prompt and source](https://github.com/GENTEI30/ageyiwen-hd2d) |
 | Anatomy of a Model · Typelin | Sol 6.2 · creator-reported | Switch between five reasoning settings in this Chinese-language self-portrait to compare scores and time per task. [Live](https://arena.typelin.me/works/gpt-6-2-sol/) · [Source](https://github.com/Typelin/typlin-arena/tree/main/works-src/gpt-6-2-sol) |
+| A Dragon in One Breath · nyliuziji-web | Astra 6.2 · creator-reported | A dragon passes from oracle-bone inscriptions through the alleys of Chaozhou into a pixel harbor. The silent browser edition includes the drawing code for each shot. [Offline source and film notes](https://github.com/nyliuziji-web/dragon-one-breath) |
+| Daylight Darkroom · Hjay1101 | Mixed · Astra 6.2 + ImageGen · creator-reported | Brush amber and cyan light over a photographic negative to bring out details in a dream scene. [Live](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/) · [Source and prompt](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-007-daylight-darkroom) · [Illustration credits](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-007-daylight-darkroom/THIRD_PARTY_NOTICES.md) |
+| Before the Whale Falls · Hjay1101 | Mixed · Astra 6.2 + ImageGen · creator-reported | Choose a destination on the whale’s back, then turn the windmill to stir the wind. [Live](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/) · [Source and prompt](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-008-before-whale-fall) · [Illustration credits](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-008-before-whale-fall/THIRD_PARTY_NOTICES.md) |
+
+<a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-007-daylight-darkroom/preview.webp" alt="Moonlight over a railway in Daylight Darkroom" width="315"></a>
+<a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-008-before-whale-fall/preview.webp" alt="A windmill on a hillside in Before the Whale Falls" width="315"></a>
 
 <a href="https://gentei30.github.io/ageyiwen-hd2d/"><img src="https://raw.githubusercontent.com/GENTEI30/ageyiwen-hd2d/bde967473cfe0f3277472a71028ca6732f856dae/%E4%B8%BB%E8%A7%92%E5%9B%9B%E6%96%B9%E8%A1%8C%E8%B5%B0%E5%9B%BE.png" alt="Four-direction walking sprite sheet from the scroll game repository" width="145"></a>
 <a href="https://arena.typelin.me/works/gpt-6-2-sol/"><img src="https://raw.githubusercontent.com/Typelin/typlin-arena/05518b2295329ab9086144609ca959abc79f3a21/public/shots/mini/gpt-6-2-sol.webp" alt="The red aperture on the cover of Sol’s interactive self-portrait" width="320"></a>
@@ -172,6 +188,8 @@ Ajiang dates the three renders November 11–12, before launch, and reports that
 
 <a href="https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/plotter-2/gpt-6.2-astra-max-576.webp" alt="Blue mountain ridges on the plotter bed beside a list of drawing layers" width="330"></a>
 <a href="https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/spirograph-studio/gpt-6.2-astra-max-576.webp" alt="Overlapping rosettes on the Orbis drawing plate with gear and ink controls" width="330"></a>
+
+Compare the light on the water in two versions of [The Last Ferry](COMMUNITY.md#oneshot-visuals), a 12-second SVG loop.
 
 For a juggling lion on a bicycle and portraits drawn in code, see the [community art gallery](COMMUNITY.md#illustration-animation-and-design).
 
@@ -226,6 +244,8 @@ DarthJML checked both digital meshes. The comparison shows renders of the stands
 <a href="https://www.youtube.com/watch?v=tKoDPOrLMX0"><img src="https://i.ytimg.com/vi/tKoDPOrLMX0/hqdefault.jpg" alt="OpenAI video thumbnail showing a presenter between a wireframe room and its rendered interior" width="480"></a>
 
 For scientific coding evaluation, see [Terminal-Bench-Science 0.1](https://www.terminal-bench-science.ai/announcement) and the [model-specific runs](https://artificialanalysis.ai/evaluations/terminal-bench-science).
+
+For paired engineering demos, see the [pump cutaways, straight-line linkages and coupled pendulums](COMMUNITY.md#oneshot-visuals) in Oneshot Visuals.
 
 ## Related GPT work
 

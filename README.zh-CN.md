@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-22</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-23</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-124 条 GPT-6.2 案例（Astra 59 · Sol 53 · 混合 12） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+152 条 GPT-6.2 案例（Astra 73 · Sol 65 · 混合 14） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -65,7 +65,12 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/astra-6-2-solo/media/t5.jpg" alt="向日葵和绿色跑轮旁的仓鼠" width="300"></a><br><b>Sunflower Hollow</b><br><sub>KostiKoNeuro · Astra 6.2 · 作者自述</sub><br>选中一只仓鼠，镜头就会跟着它在笼子里转。资料卡会显示它的父母，以及它是家族中的第几代。<br><a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/?lang=en">演示与记录</a> · <a href="https://github.com/KostiKoNeuro/astra-6-2-solo/tree/main/5-hamsters/game">源码</a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · 作者自述</sub><br>炭火上飘起火星，雾气卷成漏斗。还可以对照 Sol 的版本，看两者怎样表现海浪和岩石。<br><a href="https://4elements.dev/?model=astra-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+<td width="50%" valign="top"><b>Elemental Atlas</b><br><sub>TheOrcDev · Astra 6.2 Ultra · 作者自述</sub><br>炭火上飘起火星，雾气卷成漏斗。还可以对照 Sol 的版本，看两者怎样表现海浪和岩石。<br><a href="https://4elements.dev/?model=astra-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/astra-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cathedral-benchmarks/builds/gpt-6.2-astra/"><img src="https://raw.githubusercontent.com/RyanBowie/cathedral-benchmarks/9c104b484696b4f0bf91ce32d6ac882ec36bce78/assets/gpt-6.2-astra.jpg" alt="莱茵河畔的教堂双塔与导览标记" width="300"></a><br><b>科隆大教堂导览</b><br><sub>RyanBowie · Astra 6.2 Max · 作者自述</sub><br>切换楼层，找到地下圣堂和钟室。进入中殿，还能对照彩窗在白天和夜里的样子。<br><a href="https://ryanbowie.github.io/cathedral-benchmarks/builds/gpt-6.2-astra/">在线体验</a> · <a href="https://github.com/RyanBowie/cathedral-benchmarks/blob/main/reports/gpt-6.2-astra/BUILD-LOG.md">制作记录</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-astra.jpg" alt="坐在圆台上的虎斑猫 Bramble" width="300"></a><br><b>Bramble</b><br><sub>RyanBowie · Astra 6.2 · 作者自述</sub><br>用羽毛逗逗这只虎斑猫，再摸摸它，看它慢慢眨眼。<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/">在线体验</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-astra">源码</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">共同提示词</a></td>
+<td width="50%" valign="top"><a href="https://racing-gpt-6.2-astra.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/verification/s1-reta-orla.png" alt="海滨直道上的红色跑车" width="300"></a><br><b>Costa Dourada</b><br><sub>bielxdh3 · Astra 6.2 · 作者自述</sub><br>选好赛车，和五名对手沿圣卢梅海岸飞驰，穿过村庄，驶入树林。<br><a href="https://racing-gpt-6.2-astra.biel.dev.br/">在线体验</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1">源码与制作记录</a></td>
 </tr>
 </table>
 
@@ -115,7 +120,12 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en"><img src="https://kostikoneuro.github.io/gpt-6-2-sol-solo/media/t5.jpg" alt="仓鼠在滑梯和绿色跑轮旁攀爬" width="300"></a><br><b>Burrowdays</b><br><sub>KostiKoNeuro · Sol 6.2 · 作者自述</sub><br>看仓鼠趴在滑梯上滑下来，再加快时间，翻看日志里的新生记录。<br><a href="https://kostikoneuro.github.io/gpt-6-2-sol-solo/5-hamsters/?lang=en">演示与记录</a> · <a href="https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/5-hamsters/game">源码</a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · 作者自述</sub><br>点选雕塑，近看浪尖，或绕着龙卷风转一圈。题目与 Astra 的 Elemental Atlas 相同。<br><a href="https://4elements.dev/?model=sol-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+<td width="50%" valign="top"><b>Elementa</b><br><sub>TheOrcDev · Sol 6.2 Ultra · 作者自述</sub><br>点选雕塑，近看浪尖，或绕着龙卷风转一圈。题目与 Astra 的 Elemental Atlas 相同。<br><a href="https://4elements.dev/?model=sol-6.2-ultra">在线体验</a> · <a href="https://github.com/TheOrcDev/4elements/tree/main/apps/sol-6.2-ultra">源码</a> · <a href="https://github.com/TheOrcDev/4elements">同题对照</a></td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/dilemma017/ai-demos/main/demos/checkmate-in-30-seconds/comparison.mp4"><img src="https://raw.githubusercontent.com/dilemma017/ai-demos/ec5dc009372548b57803e1cd91d88aefa5051632/demos/checkmate-in-30-seconds/preview.jpg" alt="上图是 Sol 的俯视棋盘，下图是 Sonnet 的低机位画面" width="174"></a><br><b>30 秒将杀</b><br><sub>dilemma017 · Sol 6.2 · 作者自述</sub><br>上下两盘棋同时回放墨菲的「歌剧院之局」。上方是 Sol 的 Blender 动画，下方是 Sonnet 5.5 的版本。图中 Sol 费用由作者根据不完整的用量记录估算。<br><a href="https://raw.githubusercontent.com/dilemma017/ai-demos/main/demos/checkmate-in-30-seconds/comparison.mp4">对照视频</a> · <a href="https://github.com/dilemma017/ai-demos/tree/main/demos/checkmate-in-30-seconds">提示词与源码</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-sol.jpg" alt="Sol 做的橘猫 Miso" width="300"></a><br><b>Miso</b><br><sub>RyanBowie · Sol 6.2 · 作者自述</sub><br>对橘猫慢慢眨眼，或是移动羽毛，看看它的视线往哪儿转。<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/">在线体验</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-sol">源码</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">共同提示词</a></td>
+<td width="50%" valign="top"><a href="https://racing-gpt-6.2-sol.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/verification/s1-reta-orla.png" alt="海滨直道上的红色跑车" width="300"></a><br><b>Corsa di Vetra</b><br><sub>bielxdh3 · Sol 6.2 · 作者自述</sub><br>在日落时分或夜幕下挑战 Cala di Vetra 赛道，沿海岸一路开到崖顶。<br><a href="https://racing-gpt-6.2-sol.biel.dev.br/">在线体验</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-6.2-sol-v3.5">源码与制作记录</a></td>
 </tr>
 </table>
 
@@ -148,6 +158,12 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | ASCII Extruder · saeedghsh | Sol 6.2 · 作者报告 | 给 SVG 或 PNG 图案加上厚度，看它以字符画的形式旋转。可拖动滑块查看任意角度，或导出 GIF。[在线体验](https://saeed.im/ascii_animator/) · [源码](https://github.com/saeedghsh/ascii_animator) |
 | 阿阁 · 画外来物 · GENTEI30 | Sol 6.2 High · 作者自述 | 在 Canvas 绘制的青绿山水长卷里寻找十件未来器物。走近后点击无人机，镜头就会跟着它升空。[在线体验](https://gentei30.github.io/ageyiwen-hd2d/) · [提示词与源码](https://github.com/GENTEI30/ageyiwen-hd2d) |
 | 一个模型的剖面 · Typelin | Sol 6.2 · 作者自述 | 这份模型自画像使用繁体中文。切换五档推理强度，就能对照每一档的得分和每题用时。[在线体验](https://arena.typelin.me/works/gpt-6-2-sol/) · [源码](https://github.com/Typelin/typlin-arena/tree/main/works-src/gpt-6-2-sol) |
+| 龙的一口气 · nyliuziji-web | Astra 6.2 · 作者自述 | 龙从甲骨刻痕中游出，穿过潮州巷子，飞进像素港。公开的浏览器版为无声版，每个镜头都有独立的绘制代码。 [离线源码与正片说明](https://github.com/nyliuziji-web/dragon-one-breath) |
+| 白昼暗房 · Hjay1101 | 混合流程 · Astra 6.2 + ImageGen · 作者自述 | 在梦境底片上涂抹琥珀色和青色的光，让暗处的细节显现出来。 [在线体验](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/) · [源码与提示词](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-007-daylight-darkroom) · [插图来源](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-007-daylight-darkroom/THIRD_PARTY_NOTICES.md) |
+| 鲸落以前 · Hjay1101 | 混合流程 · Astra 6.2 + ImageGen · 作者自述 | 在鲸背的海图上选一处登岸，拖动风车机关唤起风。 [在线体验](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/) · [源码与提示词](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-008-before-whale-fall) · [插图来源](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-008-before-whale-fall/THIRD_PARTY_NOTICES.md) |
+
+<a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-007-daylight-darkroom/preview.webp" alt="《白昼暗房》中月光下的铁路" width="315"></a>
+<a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-008-before-whale-fall/preview.webp" alt="《鲸落以前》山坡上的风车" width="315"></a>
 
 <a href="https://gentei30.github.io/ageyiwen-hd2d/"><img src="https://raw.githubusercontent.com/GENTEI30/ageyiwen-hd2d/bde967473cfe0f3277472a71028ca6732f856dae/%E4%B8%BB%E8%A7%92%E5%9B%9B%E6%96%B9%E8%A1%8C%E8%B5%B0%E5%9B%BE.png" alt="《阿阁 · 画外来物》仓库中的主角四向行走图" width="145"></a>
 <a href="https://arena.typelin.me/works/gpt-6-2-sol/"><img src="https://raw.githubusercontent.com/Typelin/typlin-arena/05518b2295329ab9086144609ca959abc79f3a21/public/shots/mini/gpt-6-2-sol.webp" alt="Sol 交互自画像封面上的红色光圈" width="320"></a>
@@ -172,6 +188,8 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://html-toys.shuryne.com/works/plotter-2/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/plotter-2/gpt-6.2-astra-max-576.webp" alt="绘图仪上的蓝色山景和右侧的分层清单" width="330"></a>
 <a href="https://html-toys.shuryne.com/works/spirograph-studio/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/7ca785c65cb946c46576cef7d71d24ae9a058a56/public/covers/spirograph-studio/gpt-6.2-astra-max-576.webp" alt="Orbis 绘图盘上叠画的花纹，右侧可调齿数和墨色" width="330"></a>
+
+对照《[末班渡轮](COMMUNITY.zh-CN.md#oneshot-visuals)》的两版 SVG 动画，看短短 12 秒里水面上的光影如何变化。
 
 还可以看骑 BMX 的杂技狮子和用 SVG 绘制的肖像。[社区插画、动画与设计](COMMUNITY.zh-CN.md#插画动画与设计)
 
@@ -226,6 +244,8 @@ DarthJML 检查了两份模型的网格。上图为渲染效果，作者发布�
 <a href="https://www.youtube.com/watch?v=tKoDPOrLMX0"><img src="https://i.ytimg.com/vi/tKoDPOrLMX0/hqdefault.jpg" alt="OpenAI 视频缩略图：演示者两侧分别呈现房间线框与渲染后的室内场景" width="480"></a>
 
 想看模型如何完成完整的科研任务，可以查 [Terminal-Bench-Science 0.1](https://www.terminal-bench-science.ai/announcement) 和[各模型的评测结果](https://artificialanalysis.ai/evaluations/terminal-bench-science)。
+
+还可以在 Oneshot Visuals 里对照两款模型做的[手压泵剖面图、直线连杆机构和耦合摆](COMMUNITY.zh-CN.md#oneshot-visuals)。
 
 ## 早期 GPT 作品对照
 
