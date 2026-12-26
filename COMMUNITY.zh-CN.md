@@ -48,6 +48,13 @@
 | Dice Tower · dilemma017 | Astra 6.2 · 作者自述 | 第三次投掷时，三颗骰子都要掷出六点。对比 Astra 和 Opus 5.5 如何处理落定前的最后一跳。图中 Astra 费用由作者根据不完整的用量记录估算。 [提示词与离线版本](https://github.com/dilemma017/ai-demos/tree/main/demos/dice-tower) |
 | 喷气发动机剖视动画 · u/TripZealousideal9158 | Sol 6.2 High · 作者自述 | 这段 15 秒的 Three.js 录屏对比了 Sol 和 Opus 5.5。作者指出，Sol 画出了更细致的压气机，但热成像叠层变成了彩色矩形。 [录屏与生成设置](https://www.reddit.com/r/codex/comments/1xzifyd/codex_cli_gpt62_sol_vs_claude_opus_55_same_prompt/) |
 | 竞技场射击游戏对照 · u/malloc_sizeof_char | Astra 6.2 · 作者自述 | 同一条提示词没有指定美术风格。GPT-6 Astra 用了霓虹灯光，GPT-6.2 Astra 把战场放在晴空下的沙色围墙之间。 [分屏录屏](https://www.reddit.com/r/codex/comments/1y15mpk/lowbudget_gaming_gpt6_astra_vs_gpt62_astra/) |
+| Kudowa-Zdrój · Bartosz Kotrys | 混合流程 · 作者自述 | 骑车穿过波兰温泉小镇，或驾驶滑翔机飞越国境。Astra 6.2 拼接地图与激光雷达数据，加入自行车物理模型。作者通过语音助手让 Sol 6.2 调度 Codex 会话。 [在线体验](https://kudowa-zdroj.kotrys.dev/?lang=en) · [作者手记](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) |
+| Templo do Véu · ViktorKav | 混合流程 · 作者自述 | 在地下神殿迎战巨型守卫。Astra 6.2 用 Blender 搭建神殿，Sol 6.2 整合 Tripo 资产并编写游戏代码，Fable 5.2 负责协调和动画收尾。 [在线体验](https://viktorkav.com.br/apoio/templo-do-veu/jogo.html) · [源码与说明](https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md) |
+| Midnight Shift · zhenzhenliu-propel | 混合流程 · 作者自述 | 夜游虚构的新宿街区，或与两名对手竞速。作者注明使用了 GPT-6.2 Astra 和 GPT-6.3 Astra，未细分两者的分工。 [在线体验](https://zhenzhenliu-propel.github.io/midnight-shift/) · [源码与说明](https://github.com/zhenzhenliu-propel/midnight-shift) |
+
+<a href="https://kudowa-zdroj.kotrys.dev/?lang=en"><img src="https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg" alt="游戏中的温泉小镇俯瞰图" width="224"></a>
+<a href="https://viktorkav.com.br/apoio/templo-do-veu/jogo.html"><img src="https://viktorkav.com.br/apoio/templo-do-veu/guardiao.webp" alt="剑士迎战神殿守卫" width="224"></a>
+<a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="https://raw.githubusercontent.com/zhenzhenliu-propel/midnight-shift/main/media/gameplay.jpg" alt="Midnight Shift 中的跑车与雨夜街道" width="224"></a>
 
 <a href="https://github.com/YouWhee/KeyMo"><img src="https://github.com/user-attachments/assets/b1914746-1b86-4fbe-8c42-5e11cf5f34b6" alt="KeyMo 键鼠操作图编辑器" width="390"></a>
 <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html"><img src="https://raw.githubusercontent.com/shioa2006-game/ONE_PROMPT_WORLDS/77d891d2680e5c8519f89954dde7191ad0092d37/game24/tools/playthrough.webp" alt="Realmforge 的三幅游戏画面" width="140"></a>
@@ -168,6 +175,7 @@ CmdBench 于 12 月 1 日用同一提示词分别运行两个 GPT-6.2 模型，�
 
 ## 其他资源
 
+- [Bench Portal 的 Astra 6.2 xhigh 作品](https://bench-portal.pages.dev/?model=GPT-6.2-Astra%20xhigh)里还有动画短片、着色器实验和交互实验室。各作品目录中的 [game.json 文件](https://github.com/alesha-pro/bench-portal/tree/main/games)标明了所用模型。
 - [OpenAI 游戏展示](https://developers.openai.com/showcase/games) 和 [OpenAI 网站展示](https://developers.openai.com/showcase/websites) 收录了多个模型世代的作品。请在各项目页面查看具体使用的模型。
 - SandBase 的 [Astra 列表](https://github.com/sandbase-lab/awesome-gpt-6-2-astra) 与 [Sol 列表](https://github.com/sandbase-lab/awesome-gpt-6-2-sol) 汇集了创作者录屏，其中许多视频录制自生成的 HTML 页面。
 - @cheercheung 的 [Astra 示例](https://github.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases) 与 [Sol 示例](https://github.com/cheercheung/awesome-gpt-6-2-sol-use-cases) 便于追溯社交媒体帖子、录屏和任务说明。

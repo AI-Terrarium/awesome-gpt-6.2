@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-23</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-26</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-152 条 GPT-6.2 案例（Astra 73 · Sol 65 · 混合 14） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+175 条 GPT-6.2 案例（Astra 89 · Sol 68 · 混合 18） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -72,6 +72,14 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-astra.jpg" alt="坐在圆台上的虎斑猫 Bramble" width="300"></a><br><b>Bramble</b><br><sub>RyanBowie · Astra 6.2 · 作者自述</sub><br>用羽毛逗逗这只虎斑猫，再摸摸它，看它慢慢眨眼。<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-astra/">在线体验</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-astra">源码</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">共同提示词</a></td>
 <td width="50%" valign="top"><a href="https://racing-gpt-6.2-astra.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/verification/s1-reta-orla.png" alt="海滨直道上的红色跑车" width="300"></a><br><b>Costa Dourada</b><br><sub>bielxdh3 · Astra 6.2 · 作者自述</sub><br>选好赛车，和五名对手沿圣卢梅海岸飞驰，穿过村庄，驶入树林。<br><a href="https://racing-gpt-6.2-astra.biel.dev.br/">在线体验</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-astra-6.2-v3.4.1">源码与制作记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/abandoned-greenhouse-overgrown-mecha/"><img src="https://bench-portal.pages.dev/games/abandoned-greenhouse-overgrown-mecha/cover.webp" alt="温室里长满青苔的机器人" width="228"></a><br><b>苔藓守卫</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>蓝色蝴蝶唤醒了荒废温室里的机械守卫，蒲公英种子从机械生态缸里飘了出来。<br><a href="https://bench-portal.pages.dev/games/abandoned-greenhouse-overgrown-mecha/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/abandoned-greenhouse-overgrown-mecha">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/postman-on-fold/"><img src="https://bench-portal.pages.dev/games/postman-on-fold/cover.webp" alt="折痕隔开纸上山谷里的红色道路" width="228"></a><br><b>折页邮差</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>沿折痕拖动地图，把断开的红色道路接起来，让邮差骑车穿过折页。<br><a href="https://bench-portal.pages.dev/games/postman-on-fold/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/postman-on-fold">源码与说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>公元 320 年的罗马</b><br><sub>Peter Gostev · Astra 6.2 · 作者自述</sub><br>从斗兽场逛到台伯河岸，切换季节，观察城里建筑的影子如何变化。<br><a href="https://astra-rome.surge.sh/">在线体验</a> · <a href="https://x.com/petergostev/status/2123175702719824292">作者对照录屏</a></td>
+<td width="50%" valign="top"><b>水景花园 · Astra</b><br><sub>outliner-coach · Astra 6.2 xhigh · 作者自述</sub><br>绕着沉木转动视角，翻看生物图鉴。点选鱼或水草，还能读到一句引文。<br><a href="https://outliner-coach.github.io/aquagarden-bench/versions/gpt-6-2-astra-xhigh/">在线体验</a> · <a href="https://github.com/outliner-coach/aquagarden-bench">源码与说明</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -127,6 +135,10 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/"><img src="https://raw.githubusercontent.com/RyanBowie/cat-benchmarks/a41979fe290b1c979f769e1be6544757f5fe6e1d/assets/gpt-6.2-sol.jpg" alt="Sol 做的橘猫 Miso" width="300"></a><br><b>Miso</b><br><sub>RyanBowie · Sol 6.2 · 作者自述</sub><br>对橘猫慢慢眨眼，或是移动羽毛，看看它的视线往哪儿转。<br><a href="https://ryanbowie.github.io/cat-benchmarks/cats/gpt-6.2-sol/">在线体验</a> · <a href="https://github.com/RyanBowie/cat-benchmarks/tree/main/cats/gpt-6.2-sol">源码</a> · <a href="https://github.com/RyanBowie/cat-benchmarks">共同提示词</a></td>
 <td width="50%" valign="top"><a href="https://racing-gpt-6.2-sol.biel.dev.br/"><img src="https://raw.githubusercontent.com/bielxdh3/Frontiers-Models/ef41c1da09d454d7240bdc0c9f137e9852f5eb33/benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/verification/s1-reta-orla.png" alt="海滨直道上的红色跑车" width="300"></a><br><b>Corsa di Vetra</b><br><sub>bielxdh3 · Sol 6.2 · 作者自述</sub><br>在日落时分或夜幕下挑战 Cala di Vetra 赛道，沿海岸一路开到崖顶。<br><a href="https://racing-gpt-6.2-sol.biel.dev.br/">在线体验</a> · <a href="https://github.com/bielxdh3/Frontiers-Models/tree/main/benchmarks/racing/runs/gpt-6.2-sol-v3.5">源码与制作记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://wisewong.com/projects/prompt-eval/works/guangzhou-arcade/index-sol.html"><img src="https://raw.githubusercontent.com/WiseWong6/wise-prompt-eval/main/works/guangzhou-arcade/preview/sol-stage.webp" alt="广州骑楼微缩街景与湿路面上的倒影" width="228"></a><br><b>黄昏雨后广州骑楼</b><br><sub>WiseWong6 · Sol 6.2 Ultra · 作者自述</sub><br>转动镜头看骑楼街角。灯光随低音明暗起伏，每个节拍都会在积水中激起涟漪。<br><a href="https://wisewong.com/projects/prompt-eval/works/guangzhou-arcade/index-sol.html">在线体验</a> · <a href="https://github.com/WiseWong6/wise-prompt-eval/blob/main/works/guangzhou-arcade/README-sol.md">制作记录</a></td>
+<td width="50%" valign="top"><b>水景花园 · Sol</b><br><sub>outliner-coach · Sol 6.2 xhigh · 作者自述</sub><br>切换白天、黄昏和夜间的光照，暂停鱼群游动，细看缸内的布景。<br><a href="https://outliner-coach.github.io/aquagarden-bench/versions/gpt-6-2-sol-xhigh/">在线体验</a> · <a href="https://github.com/outliner-coach/aquagarden-bench">源码与说明</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -161,6 +173,23 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 龙的一口气 · nyliuziji-web | Astra 6.2 · 作者自述 | 龙从甲骨刻痕中游出，穿过潮州巷子，飞进像素港。公开的浏览器版为无声版，每个镜头都有独立的绘制代码。 [离线源码与正片说明](https://github.com/nyliuziji-web/dragon-one-breath) |
 | 白昼暗房 · Hjay1101 | 混合流程 · Astra 6.2 + ImageGen · 作者自述 | 在梦境底片上涂抹琥珀色和青色的光，让暗处的细节显现出来。 [在线体验](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/) · [源码与提示词](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-007-daylight-darkroom) · [插图来源](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-007-daylight-darkroom/THIRD_PARTY_NOTICES.md) |
 | 鲸落以前 · Hjay1101 | 混合流程 · Astra 6.2 + ImageGen · 作者自述 | 在鲸背的海图上选一处登岸，拖动风车机关唤起风。 [在线体验](https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/) · [源码与提示词](https://github.com/Hjay1101/ai-creativity-gallery/tree/main/experiments/EXP-008-before-whale-fall) · [插图来源](https://github.com/Hjay1101/ai-creativity-gallery/blob/main/experiments/EXP-008-before-whale-fall/THIRD_PARTY_NOTICES.md) |
+| 多出的一秒 · alesha-pro | Astra 6.2 xhigh · 作者自述 | 拖动这部 Canvas 2D 短片的进度条，找出车站时钟、蒸汽和飞蛾同时静止的瞬间。 [在线体验](https://bench-portal.pages.dev/games/extra-second-2d/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/extra-second-2d) |
+| 一段航程，四种画风 · alesha-pro | Astra 6.2 xhigh · 作者自述 | 在纸飞机飞过山谷时拖动分隔线，对照水粉、运动矢量、霓虹和黏土四种效果。 [在线体验](https://bench-portal.pages.dev/games/four-engine-paper-plane-split/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/four-engine-paper-plane-split) |
+| 油纸影戏 · alesha-pro | Astra 6.2 xhigh · 作者自述 | 旅人把火种借给纸鹤，关节分明的龙影掠过灯光映亮的纸幕。这是一段 Canvas 2D 循环动画。 [在线体验](https://bench-portal.pages.dev/games/ink-and-lantern-shadow-theater/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/ink-and-lantern-shadow-theater) |
+| 水墨龙虎斗 · alesha-pro | Astra 6.2 xhigh · 作者自述 | 笔下的墨迹从卷轴上跃起，化作一虎一龙，交锋后又落回纸面，合成一幅圆形水墨画。 [在线体验](https://bench-portal.pages.dev/games/living-ink-calligraphy-battle/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/living-ink-calligraphy-battle) |
+| SVG 孔雀 · Peter Gostev | Astra 6.2 · 作者自述 | 从录屏里可以看清 SVG 孔雀冠羽上的细密线条。 [观看录屏](https://x.com/petergostev/status/2122816629402910859) |
+| 世界时钟 · Astra · christopherrbrown3 | Astra 6.2 · 作者自述 | 给城市时钟选一块 SVG 表盘，放大观察指针走动。两版使用同一份含 62 款钟表的清单。 [在线体验](https://worldclock.christopherbrown.ai/versions/gpt-6.2-astra.html) · [源码与说明](https://github.com/christopherrbrown3/world-clock) |
+| 世界时钟 · Sol · christopherrbrown3 | Sol 6.2 · 作者自述 | 打开 Sol 版的同一套藏品，按类型筛选，给城市时钟换一块表盘。 [在线体验](https://worldclock.christopherbrown.ai/versions/gpt-6.2-sol.html) · [源码与说明](https://github.com/christopherrbrown3/world-clock) |
+
+<a href="https://bench-portal.pages.dev/games/extra-second-2d/"><img src="https://bench-portal.pages.dev/games/extra-second-2d/cover.webp" alt="车站月台上的旅客和红气球" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/four-engine-paper-plane-split/"><img src="https://bench-portal.pages.dev/games/four-engine-paper-plane-split/cover.webp" alt="同一座山谷和纸飞机的四种画法" width="224"></a>
+<a href="https://x.com/petergostev/status/2122816629402910859"><img src="https://pbs.twimg.com/amplify_video_thumb/2122816508992565249/img/tPHg84D8Bqzst-DS.jpg" alt="蓝孔雀与冠羽特写" width="224"></a>
+
+<a href="https://bench-portal.pages.dev/games/ink-and-lantern-shadow-theater/"><img src="https://bench-portal.pages.dev/games/ink-and-lantern-shadow-theater/cover.webp" alt="拱桥上方的龙形皮影" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/living-ink-calligraphy-battle/"><img src="https://bench-portal.pages.dev/games/living-ink-calligraphy-battle/cover.webp" alt="卷轴上对峙的墨龙和老虎" width="224"></a>
+
+<a href="https://worldclock.christopherbrown.ai/versions/gpt-6.2-astra.html"><img src="https://raw.githubusercontent.com/christopherrbrown3/world-clock/main/docs/assets/gpt-6.2-astra-inspection.webp" alt="Astra 版 SVG 腕表细节视图" width="320"></a>
+<a href="https://worldclock.christopherbrown.ai/versions/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/christopherrbrown3/world-clock/main/docs/assets/gpt-6.2-sol-inspection.webp" alt="Sol 版 SVG 腕表细节视图" width="320"></a>
 
 <a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-007-daylight-darkroom/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-007-daylight-darkroom/preview.webp" alt="《白昼暗房》中月光下的铁路" width="315"></a>
 <a href="https://hjay1101.github.io/ai-creativity-gallery/experiments/EXP-008-before-whale-fall/"><img src="https://raw.githubusercontent.com/Hjay1101/ai-creativity-gallery/e34fc17e2e00442405be0b63a7a7fe0a2e545f18/experiments/EXP-008-before-whale-fall/preview.webp" alt="《鲸落以前》山坡上的风车" width="315"></a>
@@ -228,6 +257,21 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 仓鼠闹钟（Sol） · KostiKoNeuro | 同一提示词下，Sol 设计了九步机关。作者指出，骨牌还没倒下，红球就先滚了起来，但最后仍能敲响铃铛。 | Sol 6.2 · 作者报告。[演示、提示词与测试记录](https://kostikoneuro.github.io/gpt-6-2-sol-solo/2-goldberg/?lang=en) · [源码](https://github.com/KostiKoNeuro/gpt-6-2-sol-solo/tree/main/2-goldberg) |
 | 维京盾牌手机架（Astra） · DarthJML | 两只支脚把盾牌竖起来，中间留出穿充电线的空隙。 | Astra 6.2 · 作者报告 · [OpenSCAD 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad) · [渲染图与 STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
 | 维京盾牌手机架（Sol） · DarthJML | Sol 把盾牌平放当底座，用两块竖起的支板托住手机。 | Sol 6.2 · 作者报告 · [OpenSCAD 源码](https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad) · [渲染图与 STL](https://darthjml.github.io/viking-fjord-bench/cad-bench/) |
+| Fluxlab 托卡马克 · alesha-pro | Astra 6.2 xhigh · 在反应堆剖面上调节加热功率和燃料供给，观察模拟脉冲期间的磁力线和聚变增益。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/tokamak-fusion-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/tokamak-fusion-astra) |
+| 纹影风洞 · alesha-pro | Astra 6.2 xhigh · 调节马赫数，转动纹影仪的刀口，观察楔形体周围的激波。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/schlieren-tunnel-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/schlieren-tunnel-astra) |
+| Beamline 粒子探测器 · alesha-pro | Astra 6.2 xhigh · 逐帧查看模拟碰撞后的前 25 纳秒。在简化的探测器中调节磁场，观察粒子径迹怎样弯曲。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/cern-collider-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/cern-collider-astra) |
+| 磁流体实验室 · alesha-pro | Astra 6.2 xhigh · 改变磁场和表面张力，观察液面何时冒出尖峰，再对照色散曲线。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/ferrofluid-rosensweig-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/ferrofluid-rosensweig-astra) |
+| 磁通钉扎演示 · alesha-pro | Astra 6.2 xhigh · 用液氮冷却超导体，再用激光加热。切到剖面视图，查看沿轨道运动时被钉扎的磁通。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/quantum-maglev-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/quantum-maglev-astra) |
+| Tensor Terrarium 液冷机箱 · alesha-pro | Astra 6.2 xhigh · 切换 GPU 负载，观察模拟机箱里的风扇转速、冷却液温度和循环流量如何变化。 | 作者自述 · [在线体验](https://bench-portal.pages.dev/games/liquid-cooled-gpu-terrarium-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/liquid-cooled-gpu-terrarium-astra) |
+| uBag 纸袋用料计算器 · Anton Magomedov | 输入纸袋尺寸，对照展开图与 3D 样袋，估算整批订单的胶带用量。展开图仅作示意。 | 混合流程 · Sol 6.2 与 DeepSeek V4.1 Flash · 作者自述 · [在线体验](https://sunpole.github.io/uBag/) · [源码与说明](https://github.com/sunpole/uBag) |
+
+<a href="https://bench-portal.pages.dev/games/tokamak-fusion-astra/"><img src="https://bench-portal.pages.dev/games/tokamak-fusion-astra/cover.webp" alt="托卡马克剖面中发光的等离子体环" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/schlieren-tunnel-astra/"><img src="https://bench-portal.pages.dev/games/schlieren-tunnel-astra/cover.webp" alt="菱形楔周围的激波" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/cern-collider-astra/"><img src="https://bench-portal.pages.dev/games/cern-collider-astra/cover.webp" alt="圆筒形探测器内的粒子径迹" width="224"></a>
+
+<a href="https://bench-portal.pages.dev/games/ferrofluid-rosensweig-astra/"><img src="https://bench-portal.pages.dev/games/ferrofluid-rosensweig-astra/cover.webp" alt="圆盘上竖起的黑色磁流体尖峰" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/quantum-maglev-astra/"><img src="https://bench-portal.pages.dev/games/quantum-maglev-astra/cover.webp" alt="悬浮在轨道上方的超导样品" width="224"></a>
+<a href="https://bench-portal.pages.dev/games/liquid-cooled-gpu-terrarium-astra/"><img src="https://bench-portal.pages.dev/games/liquid-cooled-gpu-terrarium-astra/cover.webp" alt="露出铜管的 GPU 液冷机箱" width="224"></a>
 
 <a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-astra.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-astra-front.png" alt="Astra 的立式盾牌手机架" width="270"></a>
 <a href="https://github.com/DarthJML/viking-fjord-bench/blob/main/cad-bench/gpt-6.2-sol.scad"><img src="https://raw.githubusercontent.com/DarthJML/viking-fjord-bench/4a205549196e1691d2942238c2b0d71399c1e592/cad-bench/gpt-6.2-sol-front.png" alt="Sol 的平放式盾牌底座" width="270"></a>
