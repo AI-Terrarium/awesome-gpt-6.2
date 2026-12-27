@@ -51,6 +51,18 @@
 | Kudowa-Zdrój · Bartosz Kotrys | 混合流程 · 作者自述 | 骑车穿过波兰温泉小镇，或驾驶滑翔机飞越国境。Astra 6.2 拼接地图与激光雷达数据，加入自行车物理模型。作者通过语音助手让 Sol 6.2 调度 Codex 会话。 [在线体验](https://kudowa-zdroj.kotrys.dev/?lang=en) · [作者手记](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) |
 | Templo do Véu · ViktorKav | 混合流程 · 作者自述 | 在地下神殿迎战巨型守卫。Astra 6.2 用 Blender 搭建神殿，Sol 6.2 整合 Tripo 资产并编写游戏代码，Fable 5.2 负责协调和动画收尾。 [在线体验](https://viktorkav.com.br/apoio/templo-do-veu/jogo.html) · [源码与说明](https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md) |
 | Midnight Shift · zhenzhenliu-propel | 混合流程 · 作者自述 | 夜游虚构的新宿街区，或与两名对手竞速。作者注明使用了 GPT-6.2 Astra 和 GPT-6.3 Astra，未细分两者的分工。 [在线体验](https://zhenzhenliu-propel.github.io/midnight-shift/) · [源码与说明](https://github.com/zhenzhenliu-propel/midnight-shift) |
+| Forma 矢量编辑器 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 拖动节点改变花瓣轮廓，或选中重叠的图形，试试合并、相减和取交集。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=086/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/086/sol/01) |
+| Vertex 约束草图 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 给线段设定长度或角度，再拖动顶点，看看草图的其他部分如何随之调整。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=091/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/091/sol/01) |
+| Driftline · dmoliveira | Sol 6.2 xhigh · 作者自述 | 用有限的墨水画出一条通往传送门的路线，让宇航员沿线飞行，看看沿途能收集几颗星。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=066/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/066/sol/01) |
+| 丛林水潭神庙 · alesha-pro | Astra 6.2 xhigh · 作者自述 | 调整抖动强度，细看这座像素风微缩场景如何表现神庙下的瀑布和碧绿水潭。 [在线体验](https://bench-portal.pages.dev/games/pixel-art-sunken-temple-diorama/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/pixel-art-sunken-temple-diorama) |
+| PlayStation VR2 头显重建 · ecliPSVR2 | 混合流程 · 作者自述 | Astra 6.3 负责建模，Astra 6.2 负责后期处理。图册中的尺寸取自数字模型，作者尚未对照实物核验。 [模型、渲染图与图册](https://github.com/ecliPSVR2/3d-model) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=086/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/60a03f2ea503ad87d631a9b28c14403e06e1153a/public/runs/086/sol/01/preview.jpg" alt="矢量编辑器中的笑脸花朵" width="224"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=091/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/60a03f2ea503ad87d631a9b28c14403e06e1153a/public/runs/091/sol/01/preview.jpg" alt="标有尺寸的草图和选中的斜边" width="224"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=066/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/60a03f2ea503ad87d631a9b28c14403e06e1153a/public/runs/066/sol/01/preview.jpg" alt="隔着深谷望向传送门的宇航员" width="224"></a>
+
+<a href="https://bench-portal.pages.dev/games/pixel-art-sunken-temple-diorama/"><img src="https://bench-portal.pages.dev/games/pixel-art-sunken-temple-diorama/cover.webp" alt="丛林中的像素瀑布与石阶" width="224"></a>
+<a href="https://github.com/ecliPSVR2/3d-model"><img src="https://raw.githubusercontent.com/ecliPSVR2/3d-model/bdddf71a9a18bfde1305d4829efb705a387a5247/Model/Renders/overview.png" alt="重建的头显模型正面和侧面" width="224"></a>
 
 <a href="https://kudowa-zdroj.kotrys.dev/?lang=en"><img src="https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg" alt="游戏中的温泉小镇俯瞰图" width="224"></a>
 <a href="https://viktorkav.com.br/apoio/templo-do-veu/jogo.html"><img src="https://viktorkav.com.br/apoio/templo-do-veu/guardiao.webp" alt="剑士迎战神殿守卫" width="224"></a>
