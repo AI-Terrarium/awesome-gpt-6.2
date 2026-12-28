@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-27</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-28</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-196 条 GPT-6.2 案例（Astra 97 · Sol 80 · 混合 19） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+218 条 GPT-6.2 案例（Astra 108 · Sol 90 · 混合 20） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -84,6 +84,14 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/escher-impossible-stairwell/"><img src="https://bench-portal.pages.dev/games/escher-impossible-stairwell/cover.webp" alt="彼此垂直的砂岩楼梯" width="300"></a><br><b>重力圣殿</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>跟着提灯人走上墙壁、穿过天花板。换一条走廊，重力的方向也跟着变。<br><a href="https://bench-portal.pages.dev/games/escher-impossible-stairwell/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/escher-impossible-stairwell">源码与说明</a></td>
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/glassblower-molten-furnace/"><img src="https://bench-portal.pages.dev/games/glassblower-molten-furnace/cover.webp" alt="炉火前的吹管和炽热的玻璃" width="300"></a><br><b>吹玻璃工坊</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>调慢吹管转速，拖动进度条，看看熔融的玻璃怎么变成一只蓝色花瓶。<br><a href="https://bench-portal.pages.dev/games/glassblower-molten-furnace/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/glassblower-molten-furnace">源码与说明</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://html-toys.shuryne.com/works/sky-brick-isles/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/covers/sky-brick-isles/gpt-6.2-astra-max-576.webp" alt="小火车驶过云端积木岛之间的桥梁" width="300"></a><br><b>云海邮班</b><br><sub>Shuryne · Astra 6.2 Max · 作者自述</sub><br>跟着蒸汽火车穿过云间的桥梁，沿途经过三座积木浮岛上的风车、邮局和灯塔。<br><a href="https://html-toys.shuryne.com/works/sky-brick-isles/gpt-6.2-astra-max.html">在线体验</a> · <a href="https://github.com/Shuryne/html-toys/blob/main/public/works/sky-brick-isles/gpt-6.2-astra-max.html">源码</a> · <a href="https://github.com/Shuryne/html-toys/blob/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/assets/toys.js#L158-L164">模型出处</a></td>
+<td width="50%" valign="top"><a href="https://html-toys.shuryne.com/works/koi-pond/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/covers/koi-pond/gpt-6.2-astra-max-576.webp" alt="锦鲤游过苔石环绕的水池" width="300"></a><br><b>听泉池</b><br><sub>Shuryne · Astra 6.2 Max · 作者自述</sub><br>绕着池塘找一找瀑布，再投下鱼食，看锦鲤从睡莲间游过来。<br><a href="https://html-toys.shuryne.com/works/koi-pond/gpt-6.2-astra-max.html">在线体验</a> · <a href="https://github.com/Shuryne/html-toys/blob/main/public/works/koi-pond/gpt-6.2-astra-max.html">源码</a> · <a href="https://github.com/Shuryne/html-toys/blob/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/assets/toys.js#L434-L440">模型出处</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://threeui.com/exuvia"><img src="https://threeui.com/social/pages/landing-pages/exuvia.jpg" alt="雨中机器人面罩上的红光" width="300"></a><br><b>Exuvia</b><br><sub>Meng To · Astra 6.2 xhigh · 作者自述</sub><br>移动指针，引导机器人扫视界面。留意玻璃按钮上慢慢汇聚、滴落的雨水。<br><a href="https://threeui.com/exuvia">在线体验</a> · <a href="https://x.com/MengTo/status/2129137723466539450">作者原帖</a> · <a href="https://github.com/MengTo/Skills">实现方法</a></td>
+<td width="50%" valign="top"><a href="https://threeui.com/cloud-pass"><img src="https://threeui.com/social/pages/landing-pages/cloud-pass.jpg" alt="通向云中城堡的山路" width="300"></a><br><b>Cloud Pass</b><br><sub>Meng To · Astra 6.2 · 作者自述</sub><br>滚动鼠标，扩大骑手周围的鱼眼视野。近处的公路不断循环，远山则缓缓后退。<br><a href="https://threeui.com/cloud-pass">在线体验</a> · <a href="https://x.com/MengTo/status/2125995984400654658">作者原帖</a> · <a href="https://github.com/MengTo/Skills">实现方法</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -147,6 +155,18 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://satsuki-c6s.github.io/ai-3d-films/sl-sol62.html"><img src="https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/d12624e4141edb6447247fc850aa9c2bdf0e4aea/images/sl-sol62.jpg" alt="蒸汽中的车轮与连杆" width="300"></a><br><b>春日蒸汽列车</b><br><sub>satsuki-c6s · Sol 6.2 High · 作者自述</sub><br>蒸汽机车驶出隧道，沿着小河穿过油菜花田。这段 Three.js 短片每 50 秒循环一次。<br><a href="https://satsuki-c6s.github.io/ai-3d-films/sl-sol62.html">在线体验</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films">源码与说明</a></td>
 <td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=003/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/60a03f2ea503ad87d631a9b28c14403e06e1153a/public/runs/003/sol/01/preview.jpg" alt="彩色弹珠、螺旋轨道与链条升降机" width="300"></a><br><b>Marble Works 弹珠机</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>选中一颗弹珠，跟着它乘链条升到高处，再沿螺旋轨道滚下来。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=003/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/003/sol/01">源码与运行记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://liwang2013.github.io/ship-in-a-bottle/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/ship-in-a-bottle/main/screenshots/gpt-6.2-sol-tempest.webp" alt="两支蜡烛之间的玻璃瓶与微型帆船" width="300"></a><br><b>体素瓶中船</b><br><sub>liwang2013 · Sol 6.2 · 作者自述</sub><br>拖动瓶子的一端，让瓶身倾斜，再把瓶里的天气从晴天切换到暴风雨。<br><a href="https://liwang2013.github.io/ship-in-a-bottle/gpt-6.2-sol.html">在线体验</a> · <a href="https://github.com/liwang2013/ship-in-a-bottle/blob/main/gpt-6.2-sol.html">源码</a> · <a href="https://github.com/liwang2013/ship-in-a-bottle">模型出处</a></td>
+<td width="50%" valign="top"><a href="https://liwang2013.github.io/pandora/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/pandora/main/assets/screenshots/gpt-6.2-sol/night.webp" alt="月光下的小溪和发光的植物" width="300"></a><br><b>潘多拉山谷编辑器</b><br><sub>liwang2013 · Sol 6.2 · 作者自述</sub><br>更换随机种子，生成不同的山谷。等到入夜，再去看看发光的森林。<br><a href="https://liwang2013.github.io/pandora/gpt-6.2-sol.html">在线体验</a> · <a href="https://github.com/liwang2013/pandora/blob/main/gpt-6.2-sol.html">源码</a> · <a href="https://github.com/liwang2013/pandora">模型出处</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://liwang2013.github.io/ministry-of-magic/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/ministry-of-magic/main/screenshots/gpt-6.2-sol-atrium.jpg" alt="绿色瓷砖中庭里的金色雕像" width="300"></a><br><b>魔法部</b><br><sub>liwang2013 · Sol 6.2 · 作者自述</sub><br>在 20 世纪 20 年代的巴黎向橱窗施法，再搭地铁穿越到 90 年代的地下中庭。<br><a href="https://liwang2013.github.io/ministry-of-magic/gpt-6.2-sol.html">在线体验</a> · <a href="https://github.com/liwang2013/ministry-of-magic/blob/main/gpt-6.2-sol.html">源码</a> · <a href="https://github.com/liwang2013/ministry-of-magic">模型出处</a></td>
+<td width="50%" valign="top"><a href="https://liwang2013.github.io/super-nintendo/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/super-nintendo/main/screenshots/gpt-6.2-sol.webp" alt="彩色乐园里的高塔、管道与城堡" width="300"></a><br><b>超级任天堂世界</b><br><sub>liwang2013 · Sol 6.2 · 作者自述</sub><br>跳起来顶星星方块，收集五枚金币，再依次踩响三面鼓，打开城堡大门。<br><a href="https://liwang2013.github.io/super-nintendo/gpt-6.2-sol.html">在线体验</a> · <a href="https://github.com/liwang2013/super-nintendo/blob/main/gpt-6.2-sol.html">源码</a> · <a href="https://github.com/liwang2013/super-nintendo">模型出处</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://metrix187.github.io/jelly-animals/models/gpt-6-2-sol/bunny/"><img src="https://raw.githubusercontent.com/Metrix187/jelly-animals/main/models/gpt-6-2-sol/bunny/preview.gif" alt="三只半透明的粉色果冻兔" width="300"></a><br><b>Bunny Jellies</b><br><sub>Metrix187 · Sol 6.2 High · 作者自述</sub><br>抛起果冻兔，调节它落地时的弹性。喂它吃胡萝卜，再关灯看肚子发光。Sol 使用了项目共用的物理引擎。<br><a href="https://metrix187.github.io/jelly-animals/models/gpt-6-2-sol/bunny/">在线体验</a> · <a href="https://github.com/Metrix187/jelly-animals/tree/main/models/gpt-6-2-sol/bunny">源码</a> · <a href="https://github.com/Metrix187/jelly-animals">共用引擎</a></td>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=001/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/e6a34dbc7b6a8291650af349e6a32690b40f4c8b/public/runs/001/sol/01/preview.jpg" alt="透明表盘下的金色齿轮" width="300"></a><br><b>Aurel 机械表</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>放大擒纵机构，暂停齿轮转动，再翻到表背观察机芯。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=001/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/001/sol/01">源码与运行记录</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -194,6 +214,16 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 折纸字母 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 输入一个英文单词，看纸条折成一个个字母，也可以切换到整张字母表。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=144/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/144/sol/01) |
 | 威尼斯的黄昏 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 贡多拉驶过里亚托桥，船尾的涟漪揉碎了水里的倒影。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=010/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/010/sol/01) |
 | 马丘比丘的晨光 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 晨光掠过层层剪纸拼成的梯田，山影也随之移动。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=012/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/012/sol/01) |
+| 岬角余光 · Shuryne | Astra 6.2 Max · 作者自述 | 短短 25 秒，灯塔的草图就变成了一幅海上风暴的油画。灯塔的光束扫过一层层浪尖。 [在线体验](https://html-toys.shuryne.com/works/lighthouse-painting/gpt-6.2-astra-max.html) · [源码](https://github.com/Shuryne/html-toys/blob/main/public/works/lighthouse-painting/gpt-6.2-astra-max.html) · [模型出处](https://github.com/Shuryne/html-toys/blob/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/assets/toys.js#L204-L210) |
+| 潮汐温室 · Shuryne | Astra 6.2 Max · 作者自述 | 沿像素海港横向漫游，看船只驶过玻璃穹顶。三幅预绘图层呈现从黎明到入夜的光影变化。 [在线体验](https://html-toys.shuryne.com/works/solarpunk-city/gpt-6.2-astra-max.html) · [源码](https://github.com/Shuryne/html-toys/blob/main/public/works/solarpunk-city/gpt-6.2-astra-max.html) · [模型出处](https://github.com/Shuryne/html-toys/blob/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/assets/toys.js#L342-L348) |
+| Pelican Promenade · liwang2013 | Astra 6.2 · 作者自述 | 在这段 Canvas 动画里，把慢行切换成冲刺，看戴水手帽的鹈鹕沿海岸加速骑行。 [在线体验](https://liwang2013.github.io/pelican-bicycle/gpt-6.2-astra.html) · [源码](https://github.com/liwang2013/pelican-bicycle/blob/main/gpt-6.2-astra.html) · [模型出处](https://github.com/liwang2013/pelican-bicycle) |
+| Pelican on Wheels · liwang2013 | Sol 6.2 · 作者自述 | 同样是画鹈鹕骑车，Sol 还给 Canvas 动画加了里程表。途中可以切到雨天，也可以按响车铃。 [在线体验](https://liwang2013.github.io/pelican-bicycle/gpt-6.2-sol.html) · [源码](https://github.com/liwang2013/pelican-bicycle/blob/main/gpt-6.2-sol.html) · [模型出处](https://github.com/liwang2013/pelican-bicycle) |
+
+<a href="https://html-toys.shuryne.com/works/lighthouse-painting/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/covers/lighthouse-painting/gpt-6.2-astra-max-576.webp" alt="暮色中灯塔下翻卷的海浪" width="295"></a>
+<a href="https://html-toys.shuryne.com/works/solarpunk-city/gpt-6.2-astra-max.html"><img src="https://raw.githubusercontent.com/Shuryne/html-toys/f3bed07e3b8e271f4ce8631fe886bf446d4250a6/public/covers/solarpunk-city/gpt-6.2-astra-max-576.webp" alt="阳光下的港口、玻璃穹顶与飞艇" width="295"></a>
+
+<a href="https://liwang2013.github.io/pelican-bicycle/gpt-6.2-astra.html"><img src="https://raw.githubusercontent.com/liwang2013/pelican-bicycle/main/screenshots/gpt-6.2-astra.png" alt="戴水手帽的鹈鹕骑车驶向灯塔" width="295"></a>
+<a href="https://liwang2013.github.io/pelican-bicycle/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/pelican-bicycle/main/screenshots/gpt-6.2-sol.png" alt="骑车的鹈鹕、速度表和天气选项" width="295"></a>
 
 <a href="https://bench-portal.pages.dev/games/clockwork-celestial-typewriter/"><img src="https://bench-portal.pages.dev/games/clockwork-celestial-typewriter/cover.webp" alt="阁楼里睡在打字机旁的猫" width="224"></a>
 <a href="https://bench-portal.pages.dev/games/paper-whale-canal/"><img src="https://bench-portal.pages.dev/games/paper-whale-canal/cover.webp" alt="月光下飞过运河的折纸鲸" width="224"></a>
@@ -294,6 +324,11 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 沙摆画线 · alesha-pro | 改变摆锤的初始能量，看黄铜摆锤在沙面上划出花瓣状曲线。抹平沙面就能重画。 | Astra 6.2 xhigh · 作者自述 · [在线体验](https://bench-portal.pages.dev/games/kinetic-sand-pendulum-cathedral/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/kinetic-sand-pendulum-cathedral) |
 | Kinetic 机械臂 · dmoliveira | 启动装配程序，观察机械臂摆放三块积木时，肩、肘、腕三个关节的角度怎样变化。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=041/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/041/sol/01) |
 | Stack Lab 振动台 · dmoliveira | 选定振动频率，逐步增大振幅，观察哪块积木最先失去支撑。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=375/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/375/sol/01) |
+| 陀螺进动 · dmoliveira | 设定转速和倾角，沿球面追踪转轴末端的轨迹，比较每一秒内转轴扫过的角度。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=383/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/383/sol/01) |
+| 弦上的驻波 · dmoliveira | 拖动右侧夹具缩短琴弦，切换前三阶共振模式，观察波节的位置。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=454/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/454/sol/01) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=383/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/e6a34dbc7b6a8291650af349e6a32690b40f4c8b/public/runs/383/sol/01/preview.jpg" alt="橙色陀螺周围的青色轨迹" width="320"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=454/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/e6a34dbc7b6a8291650af349e6a32690b40f4c8b/public/runs/454/sol/01/preview.jpg" alt="振动的弦和三幅振型图" width="320"></a>
 
 <a href="https://bench-portal.pages.dev/games/newton-prism-lab/"><img src="https://bench-portal.pages.dev/games/newton-prism-lab/cover.webp" alt="棱镜将白光分成彩色光带" width="224"></a>
 <a href="https://bench-portal.pages.dev/games/kerr-black-hole-astra/"><img src="https://bench-portal.pages.dev/games/kerr-black-hole-astra/cover.webp" alt="黑洞周围弯曲的光带" width="224"></a>
