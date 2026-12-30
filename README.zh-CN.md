@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-29</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-30</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-241 条 GPT-6.2 案例（Astra 117 · Sol 103 · 混合 21） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+263 条 GPT-6.2 案例（Astra 124 · Sol 118 · 混合 21） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -104,6 +104,18 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/"><img src="https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/cover.webp" alt="火山海床上方的巨鱿" width="300"></a><br><b>深海潜水球</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>切到舱内视角，发出声呐脉冲，在海底热液喷口上方寻找巨鱿。<br><a href="https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/bioluminescent-abyss-bathysphere">源码与说明</a></td>
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/storm-in-bottle/"><img src="https://bench-portal.pages.dev/games/storm-in-bottle/cover.webp" alt="玻璃瓶里在风浪中颠簸的三桅船" width="300"></a><br><b>瓶中风暴</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>摇一摇玻璃瓶，浪头从三桅船底下涌过，桌上的光斑也随之晃动。<br><a href="https://bench-portal.pages.dev/games/storm-in-bottle/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/storm-in-bottle">源码与说明</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/kintsugi-alchemist-monolith/"><img src="https://bench-portal.pages.dev/games/kintsugi-alchemist-monolith/cover.webp" alt="池面上方镶着金边的青瓷碎片" width="300"></a><br><b>金缮庭院</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>青瓷瓶在庭院水池上方碎成四十片。碎片重新拼合时，金线沿着裂纹连成一片。<br><a href="https://bench-portal.pages.dev/games/kintsugi-alchemist-monolith/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/kintsugi-alchemist-monolith">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/miniature-terracotta-train/"><img src="https://bench-portal.pages.dev/games/miniature-terracotta-train/cover.webp" alt="亮着车灯的小火车驶过雪谷" width="300"></a><br><b>午夜高山小火车</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>沿着工作台上的微缩铁路，看绿色蒸汽机车驶出隧道，开上七孔高架桥。<br><a href="https://bench-portal.pages.dev/games/miniature-terracotta-train/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/miniature-terracotta-train">源码与说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/cyber-bonsai-circuit-tree/"><img src="https://bench-portal.pages.dev/games/cyber-bonsai-circuit-tree/cover.webp" alt="电路板上的青铜树根和两支发光的电子管" width="300"></a><br><b>电路盆景</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>沿着青铜树干往上看，光脉冲从电路板一路传到枝头的梅花。<br><a href="https://bench-portal.pages.dev/games/cyber-bonsai-circuit-tree/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/cyber-bonsai-circuit-tree">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/"><img src="https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/cover.webp" alt="相邻两台显像管显示器上的彩条和霓虹公路" width="300"></a><br><b>午夜录像室</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>回到 1994 年的录像剪辑室，调节录像机的磁迹，或按下消磁键，看波纹扫过屏幕。<br><a href="https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/vhs-crt-arcade-corner-90s">源码与说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/sunlit-vase-caustics/"><img src="https://bench-portal.pages.dev/games/sunlit-vase-caustics/cover.webp" alt="光线穿过插着玫瑰的玻璃瓶，落在木桌上" width="300"></a><br><b>窗边的花瓶</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>轻推带竖纹的玻璃花瓶，桌上的光斑跟着水波晃动，渐渐平静下来。<br><a href="https://bench-portal.pages.dev/games/sunlit-vase-caustics/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/sunlit-vase-caustics">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/"><img src="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/cover.webp" alt="蓝金色拱门在铺着花砖的大厅里反复映现" width="300"></a><br><b>无尽镜宫</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>飞过铺着花砖的长廊，调整折叠角度，看一道拱门如何在镜中不断重复。<br><a href="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/hyperbolic-mirror-kaleidoscope-palace">源码与说明</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -183,6 +195,18 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://liwang2013.github.io/christmas-snow-globe/v2/gpt-6.2-sol.html"><img src="https://raw.githubusercontent.com/liwang2013/christmas-snow-globe/b3f178e81764171420c1fca160424ed23610385c/screenshots/v2/gpt-6.2-sol-night.webp" alt="水晶球里，雪橇飞过亮着灯的小木屋" width="300"></a><br><b>圣诞水晶球</b><br><sub>liwang2013 · Sol 6.2 xhigh · 作者自述</sub><br>摇动水晶球，让雪花飞舞起来。再从清晨切到夜晚，看木屋亮起灯。<br><a href="https://liwang2013.github.io/christmas-snow-globe/v2/gpt-6.2-sol.html">体验第二版</a> · <a href="https://github.com/liwang2013/christmas-snow-globe/blob/main/v2/gpt-6.2-sol.html">源码</a> · <a href="https://github.com/liwang2013/christmas-snow-globe">同题提示词</a></td>
 <td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=201/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/8338c73df634eb5cd609089109be9c72fe3b0f3c/public/runs/201/sol/01/preview.jpg" alt="交叠的光圈叶片与转角滑块" width="300"></a><br><b>机械光圈</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>转动调节环，观察叶片如何交叠，比较光圈直径和面积的变化曲线。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=201/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/201/sol/01">源码与运行记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://satsuki-c6s.github.io/ai-3d-films/sky-sol62.html"><img src="https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/c5541468e26f1a96e2b170023e7fa6b23e43d041/images/sky-sol62.jpg" alt="云层上方的浮岛和穹顶高塔" width="300"></a><br><b>空中都市</b><br><sub>satsuki-c6s · Sol 6.2 High · 作者自述</sub><br>鸟群掠过浮空城的穹顶，云间还有一头游动的巨鲸。<br><a href="https://satsuki-c6s.github.io/ai-3d-films/sky-sol62.html">在线体验</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films/blob/main/sky-sol62.html">源码</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films">制作说明</a></td>
+<td width="50%" valign="top"><a href="https://satsuki-c6s.github.io/ai-3d-films/umi-sol62.html"><img src="https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/c5541468e26f1a96e2b170023e7fa6b23e43d041/images/umi-sol62.jpg" alt="发光水母群中的黄色潜水艇" width="300"></a><br><b>深海</b><br><sub>satsuki-c6s · Sol 6.2 High · 作者自述</sub><br>黄色潜水艇照亮成群的水母，随后镜头里出现了一个庞然大物。<br><a href="https://satsuki-c6s.github.io/ai-3d-films/umi-sol62.html">在线体验</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films/blob/main/umi-sol62.html">源码</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films">制作说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://satsuki-c6s.github.io/ai-3d-films/taki-sol62.html"><img src="https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/c5541468e26f1a96e2b170023e7fa6b23e43d041/images/taki-sol62.jpg" alt="戴斗笠的人面对瀑布，身旁是红叶" width="300"></a><br><b>瀑布下的剑客</b><br><sub>satsuki-c6s · Sol 6.2 High · 作者自述</sub><br>剑客在瀑布前静坐。在这段 50 秒的短片里，跟着一片枫叶穿过水雾。<br><a href="https://satsuki-c6s.github.io/ai-3d-films/taki-sol62.html">在线体验</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films/blob/main/taki-sol62.html">源码</a> · <a href="https://github.com/satsuki-c6s/ai-3d-films">制作说明</a></td>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=178/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/178/sol/01/preview.jpg" alt="六根木条咬合成的木锁" width="300"></a><br><b>六木锁</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>转动木锁，找出作为锁钥的枫木条。抽出它，再逐一拆下其余木条。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=178/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/178/sol/01">源码与运行记录</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=200/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/200/sol/01/preview.jpg" alt="撑开的绿伞和伞面下的骨架" width="300"></a><br><b>折叠伞</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>从伞下往上看，拖动滑块，观察伞骨怎样向中杆收拢。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=200/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/200/sol/01">源码与运行记录</a></td>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=202/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/202/sol/01/preview.jpg" alt="连杆连接着活塞和绿色飞轮" width="300"></a><br><b>微型蒸汽机</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>暂停飞轮，拖动滑块让曲柄转一圈，看看活塞在哪两个位置换向。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=202/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/202/sol/01">源码与运行记录</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -239,6 +263,17 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 穿环 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 一条织带穿过六枚浮动的金环。暂停画面，沿着金边看织带如何前后穿插。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=161/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/161/sol/01) |
 | 一间房，四段人生 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 切换四个年份，看同一间屋子从画室变成听广播的客厅、摆满唱片的收藏室，最后成了婴儿房。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=167/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/167/sol/01) |
 | 园丁的秘密 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 园丁提壶给玫瑰浇水，墙上的影子却张开剪刀，对准了花茎。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=168/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/168/sol/01) |
+| 给你一个橙子 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 从孩子的视角望去，柜台两边的果篮高高堆起。一只小手伸向柜台上的橙子。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=127/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/127/sol/01) |
+| 归来 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 一只狐狸捧着雏菊在站台等车。六格动画没用一句对白，讲完了一场重逢。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=164/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/164/sol/01) |
+| 五次潮汐 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 第一天，海水冲来一只罗盘。在五天之间切换，从潮水留下的物件里拼出一艘船的故事。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=166/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/166/sol/01) |
+| 最后一个脚印 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 脚印在结冰的湖心戛然而止。沿时间往回走，看看冰面上的红绸从何而来。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=173/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/173/sol/01) |
+| 豌豆图谱 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 隐藏植物图谱上的标注，对照豆荚里的豌豆、放大的种子和种子纵切面。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=132/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/132/sol/01) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=127/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/127/sol/01/preview.jpg" alt="条纹遮阳篷下，孩子从两只果篮之间伸出手" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=164/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/164/sol/01/preview.jpg" alt="六格漫画里在车站重逢的两只狐狸" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=166/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/166/sol/01/preview.jpg" alt="浪花边的黄铜罗盘" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=173/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/173/sol/01/preview.jpg" alt="灯塔光束下，冰封的湖面上留着一串靴印" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=132/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/132/sol/01/preview.jpg" alt="剖开的豆荚和种子纵切面" width="295"></a>
 
 <a href="https://dmoliveira.github.io/renderfolio/?detail=128/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/8338c73df634eb5cd609089109be9c72fe3b0f3c/public/runs/128/sol/01/preview.jpg" alt="剪纸森林里，鹿站在夕阳映照的河湾旁" width="295"></a>
 <a href="https://dmoliveira.github.io/renderfolio/?detail=131/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/8338c73df634eb5cd609089109be9c72fe3b0f3c/public/runs/131/sol/01/preview.jpg" alt="深蓝色松林、雪中木屋和一轮红日" width="295"></a>
@@ -357,6 +392,13 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | Flux Lab 磁场实验 · dmoliveira | 拖动两块条形磁铁，或翻转磁极，观察模拟铁屑如何重新排列。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=109/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/109/sol/01) |
 | 刹车实验 · dmoliveira | 让两辆小车分别急刹和缓刹，逐帧比较车上哪件物体滑得最远。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=389/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/389/sol/01) |
 | 八块模拟电路板的拼板设计 · Qinyun-Shiyu | Sol 6.2 把八块电路板拼成一版，生成制板文件。团队分板后逐块做了台架测试。 | 混合流程，早期 GPT 模型和 Gemini 也参与了设计 · 作者自述 · [设计分工](https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench#ai-design-workflow) · [实测结果](https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench#measured-results) |
+| 时间膨胀 · dmoliveira | 把相对速度调到光速的八成。实验室的钟走过 20 秒，运动的钟只走过 12 秒，右侧时空图画出了两条世界线。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=098/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/098/sol/01) |
+| 房间共振 · dmoliveira | 在驻波图上拖动声源和听音位置，把墙面材料从混凝土换成泡沫，比较模拟声级的变化。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=100/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/100/sol/01) |
+| 体素拆解实验室 · alesha-pro | 切掉模型桥的一处支撑，看看哪些方块会一起落下。撤销这一步，再换个位置试试。 | Astra 6.2 xhigh · 作者自述 · [在线体验](https://bench-portal.pages.dev/games/teardown-voxel-demolition-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/teardown-voxel-demolition-astra) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=098/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/098/sol/01/preview.jpg" alt="分别显示 20 秒和 12 秒的时钟与时空图" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=100/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/100/sol/01/preview.jpg" alt="房间声压图上的扬声器与麦克风标记" width="295"></a>
+<a href="https://bench-portal.pages.dev/games/teardown-voxel-demolition-astra/"><img src="https://bench-portal.pages.dev/games/teardown-voxel-demolition-astra/cover.webp" alt="微缩灯塔散成一块块体素" width="295"></a>
 
 <a href="https://dmoliveira.github.io/renderfolio/?detail=099/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/8338c73df634eb5cd609089109be9c72fe3b0f3c/public/runs/099/sol/01/preview.jpg" alt="两条洛伦兹轨迹和下方的间距曲线" width="295"></a>
 <a href="https://dmoliveira.github.io/renderfolio/?detail=109/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/8338c73df634eb5cd609089109be9c72fe3b0f3c/public/runs/109/sol/01/preview.jpg" alt="两块磁铁周围沿磁场排列的铁屑" width="295"></a>

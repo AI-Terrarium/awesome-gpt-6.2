@@ -68,6 +68,11 @@
 | 高斯泼溅雪山场景 · u/eddietree | Astra 6.2 · 作者自述 | 一个披着红斗篷的人沿雪坡往上走，山脊上矗立着一座深色建筑。作者在评论中说，他让 Astra 用高斯泼溅渲染这个场景。 [录屏与作者说明](https://www.reddit.com/r/aigamedev/comments/1xz49b4/realtime_gaussian_splats/) |
 | Droid Inspector · nikitasor980-cloud | Sol 6.2 · 作者自述 | 离线查看传感器读数，测试触控和振动，导出文本报告。作者说明，这些测试只用于初步检查设备。 [安卓源码与说明](https://github.com/nikitasor980-cloud/Droid-Inspector) |
 | 虚构案件研读 · wjed | 在 Codex 中指定 Sol 6.2 · 实际模型快照未核实 | 读一份虚构的案情记录，判断顾客为什么砸碎商店橱窗，再把自己的分析与模型当时的回答作比较。 [在线体验](https://wjed.github.io/openai-demo/Demo.html) · [源码](https://github.com/wjed/openai-demo) · [运行记录](https://github.com/wjed/openai-demo/blob/main/app/example/direct-run.json) |
+| Strata 材质编辑器 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 连接噪声和颜色节点，在球体、立方体和圆环上对比同一种材质。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=085/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/085/sol/01) |
+| Trace 调试器 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 单步进入递归求阶乘的函数，选择一个栈帧，查看这次调用的局部变量。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=093/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/093/sol/01) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=085/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/085/sol/01/preview.jpg" alt="材质节点图和带紫色大理石纹的球体" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=093/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/093/sol/01/preview.jpg" alt="暂停的阶乘程序、变量和调用栈" width="295"></a>
 
 <a href="https://rlorca.github.io/mall-action/gpt-6.2-astra-xhigh/"><img src="https://raw.githubusercontent.com/rlorca/mall-action/77081c07eefab7f0f04406745b6420c33b46372a/docs/mall.png" alt="夕阳下，特工站在玩具店上方的天台上" width="250"></a>
 <a href="https://rlorca.github.io/mall-action/gpt-6.2-sol-xhigh/"><img src="https://raw.githubusercontent.com/rlorca/mall-action/d0f69a40d46479c5030813357c0a25881c49354c/docs/mall.png" alt="特工乘坐两排商店之间的电梯" width="250"></a>
