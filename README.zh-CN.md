@@ -1,6 +1,6 @@
 # Awesome GPT-6.2
 
-<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2026-12-30</sub>
+<sub><a href="README.md">English</a> · 简体中文 · Last Updated 2027-01-01</sub>
 
 [**Terrarium 作品库**](https://github.com/AI-Terrarium/terrarium) · [在线作品](https://terraium.ai/) · [源码档案](https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works)
 
@@ -10,7 +10,7 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 
 <a href="https://github.com/AI-Terrarium/terrarium"><img src="https://raw.githubusercontent.com/AI-Terrarium/terrarium/main/assets/banner.webp" alt="Terrarium 作品库中的 3D 游戏与交互世界" width="768"></a>
 
-263 条 GPT-6.2 案例（Astra 124 · Sol 118 · 混合 21） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
+287 条 GPT-6.2 案例（Astra 130 · Sol 136 · 混合 21） · [全部 Astra 3D](#3d--astra-62) · [创意编程](#创意编程) · [科学与工程](#科学与工程) · [社区作品](COMMUNITY.zh-CN.md)
 
 ## 模型表现
 
@@ -116,6 +116,18 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/sunlit-vase-caustics/"><img src="https://bench-portal.pages.dev/games/sunlit-vase-caustics/cover.webp" alt="光线穿过插着玫瑰的玻璃瓶，落在木桌上" width="300"></a><br><b>窗边的花瓶</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>轻推带竖纹的玻璃花瓶，桌上的光斑跟着水波晃动，渐渐平静下来。<br><a href="https://bench-portal.pages.dev/games/sunlit-vase-caustics/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/sunlit-vase-caustics">源码与说明</a></td>
 <td width="50%" valign="top"><a href="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/"><img src="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/cover.webp" alt="蓝金色拱门在铺着花砖的大厅里反复映现" width="300"></a><br><b>无尽镜宫</b><br><sub>alesha-pro · Astra 6.2 xhigh · 作者自述</sub><br>飞过铺着花砖的长廊，调整折叠角度，看一道拱门如何在镜中不断重复。<br><a href="https://bench-portal.pages.dev/games/hyperbolic-mirror-kaleidoscope-palace/">在线体验</a> · <a href="https://github.com/alesha-pro/bench-portal/tree/main/games/hyperbolic-mirror-kaleidoscope-palace">源码与说明</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/sanxingdui-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/sanxingdui.jpg" alt="暗色展柜里的青铜神树和面具" width="300"></a><br><b>三星堆青铜神树</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>在青铜树枝间找齐九只神鸟，再看二号祭祀坑的地层剖面。<br><a href="https://lab.finiyang.com/play/sanxingdui-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/sanxingdui">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/dunhuang-mogao-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/dunhuang-mogao.jpg" alt="九层楼与楼后大佛的剖面" width="300"></a><br><b>莫高窟第 96 窟</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>把九层楼向外移开，看看整尊坐佛在洞窟里占了多大空间。<br><a href="https://lab.finiyang.com/play/dunhuang-mogao-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/dunhuang-mogao">源码与说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/west-lake-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/west-lake.jpg" alt="湖面上的木拱桥和船" width="300"></a><br><b>宋式贯木虹桥</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>从湖边全景切到分解图，看看木梁怎样交错咬合，不用铁钉就能搭成桥拱。<br><a href="https://lab.finiyang.com/play/west-lake-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/west-lake">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/xuankong-temple-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/xuankong-temple.jpg" alt="悬崖上的寺院和角落里的横梁示意图" width="300"></a><br><b>恒山悬空寺</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>把寺院从岩壁上移开，看看支撑楼阁的横梁有多长一截嵌在山里。<br><a href="https://lab.finiyang.com/play/xuankong-temple-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/xuankong-temple">源码与说明</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/potala-palace-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/potala-palace.jpg" alt="雪山前的白墙与金顶" width="300"></a><br><b>布达拉宫</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>沿着山坡上的折梯一路向上，再切开红宫，看看里面的鎏金灵塔。<br><a href="https://lab.finiyang.com/play/potala-palace-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/potala-palace">源码与说明</a></td>
+<td width="50%" valign="top"><a href="https://lab.finiyang.com/play/kowloon-walled-astra/"><img src="https://raw.githubusercontent.com/finiking/model-lab/28027379ce50291e3546401c5c951c7e81ea38fc/previews/kowloon-walled.jpg" alt="掠过密集楼群的客机" width="300"></a><br><b>九龙城寨</b><br><sub>Fini Yang · Astra 6.2 xhigh · 作者自述</sub><br>客机低飞，准备在启德机场降落。到楼下的霓虹招牌间找找那家烧腊店。<br><a href="https://lab.finiyang.com/play/kowloon-walled-astra/">在线体验</a> · <a href="https://github.com/finiking/model-lab/tree/main/specimens/kowloon-walled">源码与说明</a></td>
+</tr>
 </table>
 
 ## 3D · Sol 6.2
@@ -207,6 +219,14 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 <td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=200/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/200/sol/01/preview.jpg" alt="撑开的绿伞和伞面下的骨架" width="300"></a><br><b>折叠伞</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>从伞下往上看，拖动滑块，观察伞骨怎样向中杆收拢。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=200/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/200/sol/01">源码与运行记录</a></td>
 <td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=202/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/202/sol/01/preview.jpg" alt="连杆连接着活塞和绿色飞轮" width="300"></a><br><b>微型蒸汽机</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>暂停飞轮，拖动滑块让曲柄转一圈，看看活塞在哪两个位置换向。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=202/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/202/sol/01">源码与运行记录</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=294/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/294/sol/01/preview.jpg" alt="钟楼间的大齿轮和一旁的小机械师" width="300"></a><br><b>齿轮城 Brasshaven</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>从检修口搭上转动的大齿轮，去对面的工坊。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=294/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/294/sol/01">源码与运行记录</a></td>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=299/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/299/sol/01/preview.jpg" alt="停靠在微缩山间车站的红色列车" width="300"></a><br><b>阿尔卑斯模型铁路</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>先从桌边看小火车绕山行驶，快进站时再切到车内视角。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=299/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/299/sol/01">源码与运行记录</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=296/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/296/sol/01/preview.jpg" alt="穿过松林山谷的蓝色溪流" width="300"></a><br><b>从山泉到河口</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>从山泉顺流而下，一直走到河口。再逆流而上，回到农田上游的急流。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=296/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/296/sol/01">源码与运行记录</a></td>
+<td width="50%" valign="top"><a href="https://dmoliveira.github.io/renderfolio/?detail=303/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/303/sol/01/preview.jpg" alt="木桌上的玻璃瓶和瓶里亮着灯的房屋" width="300"></a><br><b>瓶中小城</b><br><sub>dmoliveira · Sol 6.2 xhigh · 作者自述</sub><br>绕着怀表旁的玻璃瓶转一圈，再穿过瓶壁，走进里面的小城。<br><a href="https://dmoliveira.github.io/renderfolio/?detail=303/sol/01">在线体验</a> · <a href="https://github.com/dmoliveira/renderfolio/tree/main/public/runs/303/sol/01">源码与运行记录</a></td>
+</tr>
 </table>
 
 还有两款可交互作品，一款来自 Astra 的发布前测试，另一款由 Sol 和 Fable 共同制作。[雪国邮局和地毯赛车](COMMUNITY.zh-CN.md#可交互作品)
@@ -268,6 +288,17 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 五次潮汐 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 第一天，海水冲来一只罗盘。在五天之间切换，从潮水留下的物件里拼出一艘船的故事。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=166/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/166/sol/01) |
 | 最后一个脚印 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 脚印在结冰的湖心戛然而止。沿时间往回走，看看冰面上的红绸从何而来。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=173/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/173/sol/01) |
 | 豌豆图谱 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 隐藏植物图谱上的标注，对照豆荚里的豌豆、放大的种子和种子纵切面。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=132/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/132/sol/01) |
+| 铁皮机器人 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 这个纸偶是从机器人原画中裁出来的。拖动关节就能给它摆姿势。慢放挥手动作，看看手臂绕着哪里转。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=357/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/357/sol/01) |
+| 四色试印 Inkproof · dmoliveira | Sol 6.2 xhigh · 作者自述 | 为日落水彩画选好四种油墨，再切换抖动效果，看看天空的渐变有什么不同。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=359/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/359/sol/01) |
+| 水彩河谷 Riverlight · dmoliveira | Sol 6.2 xhigh · 作者自述 | 同一幅水彩画里，河流、树林和远山以不同速度移动。拖动分界线，对照原画看景深变化。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=370/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/370/sol/01) |
+| 门廊镂空模板 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 把门廊照片转成黑白镂空模板，标出会掉落的小块，再加宽连接它们的纸条。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=368/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/368/sol/01) |
+| 纹饰修复 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 挪动残缺花饰的对称轴，让镜像补出的花瓣在接缝处对齐。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=373/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/373/sol/01) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=357/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/357/sol/01/preview.jpg" alt="方格纸上标出关节的红色机器人" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=359/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/359/sol/01/preview.jpg" alt="黄昏河景的水彩原画与四色样张" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=370/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/370/sol/01/preview.jpg" alt="分屏对照水彩河谷的原画与分层效果" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=368/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/368/sol/01/preview.jpg" alt="雕花木门和对应的黑白镂空图" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=373/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/373/sol/01/preview.jpg" alt="半幅金色花饰与补全后的圆形图案" width="295"></a>
 
 <a href="https://dmoliveira.github.io/renderfolio/?detail=127/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/127/sol/01/preview.jpg" alt="条纹遮阳篷下，孩子从两只果篮之间伸出手" width="295"></a>
 <a href="https://dmoliveira.github.io/renderfolio/?detail=164/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/164/sol/01/preview.jpg" alt="六格漫画里在车站重逢的两只狐狸" width="295"></a>
@@ -395,6 +426,17 @@ GPT-6.2 的 3D 作品、同题评测和公开源码。Terrarium 收录更多模�
 | 时间膨胀 · dmoliveira | 把相对速度调到光速的八成。实验室的钟走过 20 秒，运动的钟只走过 12 秒，右侧时空图画出了两条世界线。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=098/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/098/sol/01) |
 | 房间共振 · dmoliveira | 在驻波图上拖动声源和听音位置，把墙面材料从混凝土换成泡沫，比较模拟声级的变化。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=100/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/100/sol/01) |
 | 体素拆解实验室 · alesha-pro | 切掉模型桥的一处支撑，看看哪些方块会一起落下。撤销这一步，再换个位置试试。 | Astra 6.2 xhigh · 作者自述 · [在线体验](https://bench-portal.pages.dev/games/teardown-voxel-demolition-astra/) · [源码与说明](https://github.com/alesha-pro/bench-portal/tree/main/games/teardown-voxel-demolition-astra) |
+| 曲柄滑块机构 · dmoliveira | 分别调节连杆长度和曲柄半径，对照活塞行程与曲柄直径，再看一圈内的速度变化。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=395/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/395/sol/01) |
+| 滑轮组 · dmoliveira | 用不同股数的承重绳把同一重物提升一米，看看理想滑轮组省了多少力，又要多拉多长的绳子。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=396/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/396/sol/01) |
+| 链传动 · dmoliveira | 改变从动链轮的齿数，对照仿真转速和按齿数比算出的转速。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=397/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/397/sol/01) |
+| 悬索桥实验室 · dmoliveira | 调整卡车过桥的速度，看看桥面的最大挠度与虚线所示的各位置静载挠度相差多少。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=398/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/398/sol/01) |
+| 两组双摆 · dmoliveira | 让两组双摆的初始角度略有不同，沿着轨迹观察下方两个摆球何时分开、何时又靠近。 | Sol 6.2 xhigh · 作者自述 · [在线体验](https://dmoliveira.github.io/renderfolio/?detail=400/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/400/sol/01) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=395/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/395/sol/01/preview.jpg" alt="曲柄、活塞和下方的位移与速度曲线" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=396/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/396/sol/01/preview.jpg" alt="滑轮组吊起 40 千克的重物" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=397/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/397/sol/01/preview.jpg" alt="链条绕过一大一小两个链轮" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=398/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/398/sol/01/preview.jpg" alt="悬索桥上的黄色卡车和下方的挠度曲线" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=400/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/400/sol/01/preview.jpg" alt="两组双摆留下的青色与橙色轨迹" width="295"></a>
 
 <a href="https://dmoliveira.github.io/renderfolio/?detail=098/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/098/sol/01/preview.jpg" alt="分别显示 20 秒和 12 秒的时钟与时空图" width="295"></a>
 <a href="https://dmoliveira.github.io/renderfolio/?detail=100/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/100/sol/01/preview.jpg" alt="房间声压图上的扬声器与麦克风标记" width="295"></a>

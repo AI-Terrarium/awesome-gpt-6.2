@@ -70,6 +70,16 @@
 | 虚构案件研读 · wjed | 在 Codex 中指定 Sol 6.2 · 实际模型快照未核实 | 读一份虚构的案情记录，判断顾客为什么砸碎商店橱窗，再把自己的分析与模型当时的回答作比较。 [在线体验](https://wjed.github.io/openai-demo/Demo.html) · [源码](https://github.com/wjed/openai-demo) · [运行记录](https://github.com/wjed/openai-demo/blob/main/app/example/direct-run.json) |
 | Strata 材质编辑器 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 连接噪声和颜色节点，在球体、立方体和圆环上对比同一种材质。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=085/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/085/sol/01) |
 | Trace 调试器 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 单步进入递归求阶乘的函数，选择一个栈帧，查看这次调用的局部变量。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=093/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/093/sol/01) |
+| 物理画板 Tumble · dmoliveira | Sol 6.2 xhigh · 作者自述 | 用销钉把木条固定成跷跷板，让球落在一端。重置后换个支点再试。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=119/sol/02) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/119/sol/02) |
+| 织物平铺工具 Weave · dmoliveira | Sol 6.2 xhigh · 作者自述 | 把斜拍的地毯照片与四行四列的平铺图对照，打开辅助线检查接缝。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=355/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/355/sol/01) |
+| 森林冒险精灵动画预览 · dmoliveira | Sol 6.2 xhigh · 作者自述 | 逐帧查看小狐狸的跳跃动作，把提取出的姿势和原始精灵图对照。 [在线体验](https://dmoliveira.github.io/renderfolio/?detail=343/sol/01) · [源码与运行记录](https://github.com/dmoliveira/renderfolio/tree/main/public/runs/343/sol/01) |
+| upper-flow · Blender 手部绑定 · u/FirmAstronaut9858 | Sol 6.2 · 作者自述 | 对比插件更新手部工具前后，四个模型分别怎样让渔妇握住钓竿。最右列是 Sol 的两次渲染。 [前后对照](https://github.com/AnamKwon/upper-flow) · [作者原帖](https://www.reddit.com/r/codex/comments/1yx7quw/i_logged_how_stronger_models_do_visual_work/) |
+
+<a href="https://dmoliveira.github.io/renderfolio/?detail=119/sol/02"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/119/sol/02/preview.jpg" alt="方格画布上的小球、跷跷板和一排多米诺骨牌" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=355/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/355/sol/01/preview.jpg" alt="地毯照片与蓝色连续纹样" width="295"></a>
+<a href="https://dmoliveira.github.io/renderfolio/?detail=343/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/9eac9c5b061de7a5cb9a3dd4da9a1682d5515163/public/runs/343/sol/01/preview.jpg" alt="林中的小狐狸和下方的动画帧序列" width="295"></a>
+
+<a href="https://github.com/AnamKwon/upper-flow"><img src="https://raw.githubusercontent.com/AnamKwon/upper-flow/main/docs/img/hands-before-after.jpg" alt="四组握竿手势对比，最右列为 GPT-6.2 Sol" width="540"></a>
 
 <a href="https://dmoliveira.github.io/renderfolio/?detail=085/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/085/sol/01/preview.jpg" alt="材质节点图和带紫色大理石纹的球体" width="295"></a>
 <a href="https://dmoliveira.github.io/renderfolio/?detail=093/sol/01"><img src="https://raw.githubusercontent.com/dmoliveira/renderfolio/4cbbdce5c3af53df9cdae4529465afd1b4d2bd66/public/runs/093/sol/01/preview.jpg" alt="暂停的阶乘程序、变量和调用栈" width="295"></a>
